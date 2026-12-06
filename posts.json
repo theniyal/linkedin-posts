@@ -18,6 +18,15 @@
   "firstComment": null
  },
  {
+  "id": "short02",
+  "type": "short",
+  "dueAt": "2026-12-08T13:00:00+05:00",
+  "text": "When a client sends me a long list of features, my first question is always the same: what does a new user need to do in their first five minutes?\n\nThat answer usually decides the whole layout.",
+  "image": null,
+  "altText": null,
+  "firstComment": null
+ },
+ {
   "id": "day02",
   "type": "main",
   "dueAt": "2026-12-08T19:00:00+05:00",
@@ -27,7 +36,7 @@
   "firstComment": null
  },
  {
-  "id": "short02",
+  "id": "short03",
   "type": "short",
   "dueAt": "2026-12-09T13:00:00+05:00",
   "text": "Most dashboards I'm asked to improve don't need more charts. They need fewer, and one sentence at the top that says what changed.",
@@ -45,6 +54,15 @@
   "firstComment": null
  },
  {
+  "id": "short04",
+  "type": "short",
+  "dueAt": "2026-12-10T13:00:00+05:00",
+  "text": "How do you name your Figma frames?\n\nI use the screen name plus its state, like \"Invoices / Empty\" or \"Invoices / Error\". It makes handoff much easier for developers.",
+  "image": null,
+  "altText": null,
+  "firstComment": null
+ },
+ {
   "id": "day04",
   "type": "main",
   "dueAt": "2026-12-10T19:00:00+05:00",
@@ -54,7 +72,7 @@
   "firstComment": null
  },
  {
-  "id": "short03",
+  "id": "short05",
   "type": "short",
   "dueAt": "2026-12-11T13:00:00+05:00",
   "text": "A quick review trick: step back from your screen and squint.\n\nWhatever still stands out is your real hierarchy. If it's the sidebar, something is off.",
@@ -72,12 +90,30 @@
   "firstComment": null
  },
  {
+  "id": "short06",
+  "type": "short",
+  "dueAt": "2026-12-12T13:00:00+05:00",
+  "text": "Weekend question: which app do you use every day without ever thinking about its design?\n\nThose are usually the best-designed ones.",
+  "image": null,
+  "altText": null,
+  "firstComment": null
+ },
+ {
   "id": "day06",
   "type": "main",
   "dueAt": "2026-12-12T19:00:00+05:00",
   "text": "Clients don't only get screens from me. Next to each change, I write down the problem it solves.\n\nSay users can't find how to start a new contract. The change is making that the only primary button in the top bar, and the note next to it explains why, so nobody has to guess later.\n\nIt helps founders explain the design to their team. It helps developers understand the intent. And feedback turns into \"does this fix the problem?\" instead of a debate about colors.\n\n#UXDesign #ProductDesign #DesignProcess",
   "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day06.jpg",
   "altText": "Every change comes with a written reason — graphic by Daniyal, UI/UX designer",
+  "firstComment": null
+ },
+ {
+  "id": "short07",
+  "type": "short",
+  "dueAt": "2026-12-13T13:00:00+05:00",
+  "text": "When a brief says \"make it modern\", I ask what isn't working today.\n\nThe real answer is often \"it's hard to use\", and that's a very different project.",
+  "image": null,
+  "altText": null,
   "firstComment": null
  },
  {
@@ -90,7 +126,7 @@
   "firstComment": "If you prefer to order on Fiverr: https://www.fiverr.com/the_niyal"
  },
  {
-  "id": "short04",
+  "id": "short08",
   "type": "short",
   "dueAt": "2026-12-14T13:00:00+05:00",
   "text": "A client once asked why I don't send three design options.\n\nIn my experience, three options means three half-finished ideas and three rounds of feedback. I send one, with the reasoning behind it, and we iterate from there.",
@@ -108,6 +144,15 @@
   "firstComment": null
  },
  {
+  "id": "short09",
+  "type": "short",
+  "dueAt": "2026-12-15T13:00:00+05:00",
+  "text": "A small habit: before I design a dashboard, I ask the client which number they check first every morning.\n\nThat number goes top left.",
+  "image": null,
+  "altText": null,
+  "firstComment": null
+ },
+ {
   "id": "day09",
   "type": "main",
   "dueAt": "2026-12-15T19:00:00+05:00",
@@ -117,7 +162,7 @@
   "firstComment": null
  },
  {
-  "id": "short05",
+  "id": "short10",
   "type": "short",
   "dueAt": "2026-12-16T13:00:00+05:00",
   "text": "If a landing page needs a tooltip to explain what the product does, the headline needs another pass.",
@@ -135,6 +180,15 @@
   "firstComment": null
  },
  {
+  "id": "short11",
+  "type": "short",
+  "dueAt": "2026-12-17T13:00:00+05:00",
+  "text": "Good microcopy saves design time. A button that says \"Save changes\" instead of \"Submit\" answers a question before anyone has to ask it.",
+  "image": null,
+  "altText": null,
+  "firstComment": null
+ },
+ {
   "id": "day11",
   "type": "main",
   "dueAt": "2026-12-17T19:00:00+05:00",
@@ -144,7 +198,7 @@
   "firstComment": null
  },
  {
-  "id": "short06",
+  "id": "short12",
   "type": "short",
   "dueAt": "2026-12-18T13:00:00+05:00",
   "text": "Three shortcuts that usually cost more dev time later: designing screens before the flow is mapped, skipping empty and error states, and only checking the layout at 1920px.",
@@ -162,12 +216,30 @@
   "firstComment": null
  },
  {
+  "id": "short13",
+  "type": "short",
+  "dueAt": "2026-12-19T13:00:00+05:00",
+  "text": "Something I check on every landing page: can you tell what the product costs, or at least where to find out, without scrolling to the footer?",
+  "image": null,
+  "altText": null,
+  "firstComment": null
+ },
+ {
   "id": "day13",
   "type": "main",
   "dueAt": "2026-12-19T19:00:00+05:00",
   "text": "Pulse is a CRM, and the client sent me HTML wireframes to turn into a finished design.\n\nI treat wireframes as a list of requirements rather than a layout to copy. The client's Figma branding sets the visual rules. For icons I used Lucide at a 1.5 stroke, which gives a lighter, more iOS-like feel. And instead of adding colors to separate sections, I used soft card shadows.\n\nDesktop came first. Mobile is next.\n\n#CRM #UIUX #SaaS",
   "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day13.jpg",
   "altText": "From client wireframe to finished UI — graphic by Daniyal, UI/UX designer",
+  "firstComment": null
+ },
+ {
+  "id": "short14",
+  "type": "short",
+  "dueAt": "2026-12-20T13:00:00+05:00",
+  "text": "A tip for founders working with a designer: send screenshots of the parts of your product that annoy you most.\n\nThey're more useful than any mood board.",
+  "image": null,
+  "altText": null,
   "firstComment": null
  },
  {
@@ -180,7 +252,7 @@
   "firstComment": null
  },
  {
-  "id": "short07",
+  "id": "short15",
   "type": "short",
   "dueAt": "2026-12-21T13:00:00+05:00",
   "text": "My average response time on Fiverr is about an hour.\n\nI've seen slow replies stall more projects than weak designs.",
@@ -198,6 +270,15 @@
   "firstComment": null
  },
  {
+  "id": "short16",
+  "type": "short",
+  "dueAt": "2026-12-22T13:00:00+05:00",
+  "text": "Loading states are part of the design. A skeleton screen that matches the final layout feels faster than a spinner, even when it takes the same time.",
+  "image": null,
+  "altText": null,
+  "firstComment": null
+ },
+ {
   "id": "day16",
   "type": "main",
   "dueAt": "2026-12-22T19:00:00+05:00",
@@ -207,7 +288,7 @@
   "firstComment": null
  },
  {
-  "id": "short08",
+  "id": "short17",
   "type": "short",
   "dueAt": "2026-12-23T13:00:00+05:00",
   "text": "If I can't explain why I changed something in a design, I change it back.",
@@ -225,12 +306,30 @@
   "firstComment": null
  },
  {
+  "id": "short18",
+  "type": "short",
+  "dueAt": "2026-12-24T13:00:00+05:00",
+  "text": "A mobile check I do on every project: can the main action be reached with one thumb, without stretching?\n\nIf not, it probably needs to move.",
+  "image": null,
+  "altText": null,
+  "firstComment": null
+ },
+ {
   "id": "day18",
   "type": "main",
   "dueAt": "2026-12-24T19:00:00+05:00",
   "text": "The Solarchainn dashboard has seven sections on desktop. Fitting them on a phone was the main decision of the mobile version.\n\nA hamburger menu would have hidden everything behind one tap. Instead, four main sections sit in a bottom nav, where your thumb already is. The fifth tab, More, opens a drawer with the rest.\n\nColors, charts and icons stayed exactly the same as desktop. Only the layout changed.\n\n#MobileDesign #ResponsiveDesign #UIUX",
   "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day18.jpg",
   "altText": "Seven sections, one thumb — graphic by Daniyal, UI/UX designer",
+  "firstComment": null
+ },
+ {
+  "id": "short19",
+  "type": "short",
+  "dueAt": "2026-12-25T13:00:00+05:00",
+  "text": "Taking a break from design talk today. Merry Christmas to everyone celebrating. I hope you get a proper rest.",
+  "image": null,
+  "altText": null,
   "firstComment": null
  },
  {
@@ -243,12 +342,30 @@
   "firstComment": null
  },
  {
+  "id": "short20",
+  "type": "short",
+  "dueAt": "2026-12-26T13:00:00+05:00",
+  "text": "Question for developers who work with designers: what's one thing you wish every Figma file had?",
+  "image": null,
+  "altText": null,
+  "firstComment": null
+ },
+ {
   "id": "day20",
   "type": "main",
   "dueAt": "2026-12-26T19:00:00+05:00",
   "text": "Every client file I hand over has the same five pages:\n\n1. Cover, with the project name, version and status\n2. Foundations: colors, text styles and spacing\n3. Components, with their variants and states\n4. Screens, desktop first and then mobile\n5. Handoff: notes, flows and the reasons behind key decisions\n\nThe goal is that a developer can find anything without messaging me.\n\n#Figma #DesignSystem #DesignHandoff",
   "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day20.jpg",
   "altText": "The five pages in every file I hand over — graphic by Daniyal, UI/UX designer",
+  "firstComment": null
+ },
+ {
+  "id": "short21",
+  "type": "short",
+  "dueAt": "2026-12-27T13:00:00+05:00",
+  "text": "A screen is finished when a new user can answer one question without help: what should I do here?",
+  "image": null,
+  "altText": null,
   "firstComment": null
  },
  {
@@ -261,7 +378,7 @@
   "firstComment": null
  },
  {
-  "id": "short09",
+  "id": "short22",
   "type": "short",
   "dueAt": "2026-12-28T13:00:00+05:00",
   "text": "What was the best UX decision your team made this year?\n\nMine was making \"one primary action per screen\" a rule on every project.",
@@ -279,6 +396,15 @@
   "firstComment": null
  },
  {
+  "id": "short23",
+  "type": "short",
+  "dueAt": "2026-12-29T13:00:00+05:00",
+  "text": "Icons without labels look clean in Figma and confuse people in real use. If there's room for a word, add the word.",
+  "image": null,
+  "altText": null,
+  "firstComment": null
+ },
+ {
   "id": "day23",
   "type": "main",
   "dueAt": "2026-12-29T19:00:00+05:00",
@@ -288,7 +414,7 @@
   "firstComment": null
  },
  {
-  "id": "short10",
+  "id": "short24",
   "type": "short",
   "dueAt": "2026-12-30T13:00:00+05:00",
   "text": "One question worth asking any designer you're thinking of hiring: why did you make this change?\n\nYou'll learn a lot from the answer.",
@@ -306,12 +432,30 @@
   "firstComment": null
  },
  {
+  "id": "short25",
+  "type": "short",
+  "dueAt": "2026-12-31T13:00:00+05:00",
+  "text": "Planning a redesign for 2027? Start by writing down the three tasks your users do most, and design those first.\n\nEverything else can wait for version two.",
+  "image": null,
+  "altText": null,
+  "firstComment": null
+ },
+ {
   "id": "day25",
   "type": "main",
   "dueAt": "2026-12-31T19:00:00+05:00",
   "text": "When an interface feels flat, the first instinct is often to add color: a blue card, a green card, a purple card. Then nothing stands out, including the brand color.\n\nOn the Pulse CRM redesign we went the other way. A calm, neutral palette, soft shadows to separate the cards, and the brand color kept for actions and important states.\n\nThat's my last post of 2026. Thanks for reading along this month.\n\n#UIDesign #VisualDesign #SaaS",
   "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day25.jpg",
   "altText": "Try depth before adding color — graphic by Daniyal, UI/UX designer",
+  "firstComment": null
+ },
+ {
+  "id": "short26",
+  "type": "short",
+  "dueAt": "2027-01-01T13:00:00+05:00",
+  "text": "The first week of the year is a good time to look at your product's onboarding with fresh eyes.\n\nSign up as a new user and write down every moment you hesitate.",
+  "image": null,
+  "altText": null,
   "firstComment": null
  },
  {
@@ -324,12 +468,30 @@
   "firstComment": null
  },
  {
+  "id": "short27",
+  "type": "short",
+  "dueAt": "2027-01-02T13:00:00+05:00",
+  "text": "If your dashboard has charts your team never looks at, it's worth asking whether they need to be there at all.",
+  "image": null,
+  "altText": null,
+  "firstComment": null
+ },
+ {
   "id": "day27",
   "type": "main",
   "dueAt": "2027-01-02T19:00:00+05:00",
   "text": "The Overseas Moms Club is a global membership community for mothers living abroad. Their tagline is \"Motherhood has no borders.\"\n\nThe brief asked for a site that feels like a real lifestyle brand: premium, editorial and warm, feminine without being pink.\n\nThe hardest part was the membership page. There are four tiers, and the client was clear that the entry tier should never feel second-class. Most pricing pages read as cheap, better, best. This one needed every member to feel they belong.\n\nThe project covers 10 pages, each designed for desktop and mobile, with CMS templates ready for Webflow.\n\n#WebDesign #MembershipSite #UIUX",
   "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day27.jpg",
   "altText": "Four membership tiers, none of them second-class — graphic by Daniyal, UI/UX designer",
+  "firstComment": null
+ },
+ {
+  "id": "short28",
+  "type": "short",
+  "dueAt": "2027-01-03T13:00:00+05:00",
+  "text": "A question I ask before every project: who will use this most, and what are they doing right before they open it?\n\nThe answer changes more design decisions than any style guide.",
+  "image": null,
+  "altText": null,
   "firstComment": null
  },
  {
@@ -342,7 +504,7 @@
   "firstComment": "Order on Fiverr: https://www.fiverr.com/the_niyal"
  },
  {
-  "id": "short11",
+  "id": "short29",
   "type": "short",
   "dueAt": "2027-01-04T13:00:00+05:00",
   "text": "I have room for a couple of new SaaS or dashboard projects this month. If your product works but feels dated, send me a message.",
@@ -357,6 +519,15 @@
   "text": "I've designed dark interfaces for a crypto dashboard, a SaaS product for beatmakers and a chess game. The same few rules come up every time:\n\n- Use a near-black like #121214 instead of pure black\n- Use off-white text, around #EDEDED, instead of pure white\n- Make raised surfaces lighter, because shadows barely show on dark backgrounds\n- Tone down saturated brand colors so they don't glow\n- Check contrast again, since it breaks in new places\n\nTreat dark mode as its own palette rather than an inverted light theme.\n\n#DarkMode #UIDesign #ProductDesign",
   "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day29.jpg",
   "altText": "Dark mode needs its own palette — graphic by Daniyal, UI/UX designer",
+  "firstComment": null
+ },
+ {
+  "id": "short30",
+  "type": "short",
+  "dueAt": "2027-01-05T13:00:00+05:00",
+  "text": "30 days of sharing my design work here. Thank you to everyone who commented, messaged or shared.\n\nWhat would you like me to write about next?",
+  "image": null,
+  "altText": null,
   "firstComment": null
  },
  {

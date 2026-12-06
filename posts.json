@@ -14,7 +14,7 @@
     "dueAt": "2026-12-07T19:00:00+05:00",
     "text": "After 1,500+ projects on Fiverr, I've posted almost none of them here. That changes today.\n\nI've been designing for about six years: dashboards, web apps, mobile apps and websites for clients in very different industries. Along the way that became a Top Rated badge and 1,036 reviews with a 4.9 average.\n\nOver the next month I'll share real projects, what I changed and why, and the small UX rules I use on every job.\n\nIf you're building a product, what's one design question you'd like me to cover?\n\n#UIUX #UXDesign #ProductDesign",
     "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day01.jpg",
-    "altText": "1,500+ projects in. Time to start sharing them. — graphic by Daniyal, UI/UX designer",
+    "altText": "1,500+ projects in. Time to start sharing them.. Graphic by Daniyal, UI/UX designer",
     "firstComment": null
   },
   {
@@ -32,7 +32,7 @@
     "dueAt": "2026-12-08T19:00:00+05:00",
     "text": "A client sent me their crypto-mining dashboard with one condition: make it better, but don't remove anything.\n\nThat was Solarchainn. Their users check balances, contracts, transactions and referrals, and all of it had to stay.\n\nSo instead of cutting, I worked on structure. Seven screens redesigned (Overview, Transactions, Wallet, New Contract, Team & Referrals, Settings and Support), every data point kept, and the hierarchy rebuilt around it. Then a responsive version, mobile first and then tablet.\n\nThe client approved it and we moved on to their marketing website.\n\nCrowded dashboards usually have the right data in the wrong order.\n\nHave you ever had to redesign something without removing a single feature? How did you approach it?\n\n#DashboardDesign #UIUX #ProductDesign",
     "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day02.jpg",
-    "altText": "A dashboard redesign that kept every number — graphic by Daniyal, UI/UX designer",
+    "altText": "A dashboard redesign that kept every number. Graphic by Daniyal, UI/UX designer",
     "firstComment": null
   },
   {
@@ -50,7 +50,7 @@
     "dueAt": "2026-12-09T19:00:00+05:00",
     "text": "\"$48,210\" on a dashboard tells you almost nothing. Is that good? Better than last month?\n\nWhen I redesign a dashboard, every number gets two small additions: how much it changed, and what it's compared to. \"+12.4% vs last month\" takes almost no space and answers the question before anyone opens a spreadsheet. A small sparkline helps when the trend matters more than the total.\n\nIt's one of the quickest improvements you can make to a dashboard you already have.\n\nWhich number on your dashboard has nothing to compare it to right now?\n\n#DashboardDesign #UXDesign #ProductDesign",
     "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day03.jpg",
-    "altText": "Give every KPI something to compare against — graphic by Daniyal, UI/UX designer",
+    "altText": "Give every KPI something to compare against. Graphic by Daniyal, UI/UX designer",
     "firstComment": null
   },
   {
@@ -68,7 +68,7 @@
     "dueAt": "2026-12-10T19:00:00+05:00",
     "text": "Before I hand off any dashboard, I run the same five checks:\n\n1. Each screen has one primary action.\n2. Empty, loading and error states are designed, not left for the developer to guess.\n3. Every number has a comparison.\n4. Numbers in tables are right-aligned.\n5. The layout still works on a 1280px laptop, not only on my monitor.\n\nThe last one catches me more often than I'd like to admit.\n\nWhich of these gets skipped most often on your team?\n\n#UXDesign #UIUX #ProductDesign",
     "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day04.jpg",
-    "altText": "The five checks before I hand off a dashboard — graphic by Daniyal, UI/UX designer",
+    "altText": "The five checks before I hand off a dashboard. Graphic by Daniyal, UI/UX designer",
     "firstComment": null
   },
   {
@@ -86,7 +86,7 @@
     "dueAt": "2026-12-11T19:00:00+05:00",
     "text": "This review came from a landing page project with almost no time on the clock.\n\nFast projects go well for me when three things happen early. We agree on the one goal of the page before I open Figma. I share progress while there's still time to change direction. And I hand off a clean file even when we're rushing.\n\nWhat's the tightest deadline you've shipped a design on, and what made it work?\n\n#LandingPage #WebDesign #UIUX",
     "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day05.jpg",
-    "altText": "A landing page on a tight deadline — graphic by Daniyal, UI/UX designer",
+    "altText": "A landing page on a tight deadline. Graphic by Daniyal, UI/UX designer",
     "firstComment": null
   },
   {
@@ -104,7 +104,7 @@
     "dueAt": "2026-12-12T19:00:00+05:00",
     "text": "My clients don't only get screens. Next to each change, there's a short note explaining the problem it solves.\n\nSay users can't find how to start a new contract. The change is making that the only filled button in the top bar, and the note explains why, so nobody has to guess later.\n\nIt helps founders explain the design to their team. It helps developers understand the intent. And feedback becomes \"does this fix the problem?\" instead of a debate about colors.\n\nHow do you document design decisions today: notes in Figma, a separate doc, or not at all?\n\n#UXDesign #ProductDesign #DesignProcess",
     "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day06.jpg",
-    "altText": "Every change comes with a written reason — graphic by Daniyal, UI/UX designer",
+    "altText": "Every change comes with a written reason. Graphic by Daniyal, UI/UX designer",
     "firstComment": null
   },
   {
@@ -122,7 +122,7 @@
     "dueAt": "2026-12-13T19:00:00+05:00",
     "text": "For anyone new here, this is what I design:\n\n- Dashboards and admin panels\n- Web apps, including redesigns that keep your product's logic intact\n- Landing pages and marketing sites\n- Mobile app UI with clickable prototypes\n- Email templates for Klaviyo or HTML\n\nYou get organized Figma files with components and styles, desktop and mobile versions, and a short reason for every design decision. I usually reply within an hour.\n\nIf one of these is on your list, send me a message with a link and I'll tell you what I'd change first. You can also find me on Fiverr as the_niyal.\n\nWhich of these is your team working on right now?\n\n#UIUX #ProductDesign #Freelance",
     "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day07.jpg",
-    "altText": "What I design — graphic by Daniyal, UI/UX designer",
+    "altText": "What I design. Graphic by Daniyal, UI/UX designer",
     "firstComment": null
   },
   {
@@ -140,7 +140,7 @@
     "dueAt": "2026-12-14T19:00:00+05:00",
     "text": "Show your homepage to someone for five seconds, then hide it. Can they tell you what the product does?\n\nThat's the first test I run when I review a landing page. Then I ask three questions:\n\n1. What is this product?\n2. Who is it for?\n3. What should I click?\n\nIf they can't answer all three, the headline or the button needs work, usually before anything else on the page.\n\nTry it with a friend and a timer today. Which of the three did they get wrong?\n\n#LandingPage #WebDesign #Conversion",
     "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day08.jpg",
-    "altText": "Three questions your hero section should answer — graphic by Daniyal, UI/UX designer",
+    "altText": "Three questions your hero section should answer. Graphic by Daniyal, UI/UX designer",
     "firstComment": null
   },
   {
@@ -158,7 +158,7 @@
     "dueAt": "2026-12-15T19:00:00+05:00",
     "text": "Cards inside cards inside cards. That was the main problem with this dashboard.\n\ndidaktiQ is an AI platform for teachers. It helps them plan lessons, create materials and correct student work. The brief was short: less cluttered, and less like every other AI product.\n\nBecause everything sat in its own box, everything looked equally important. I kept their brand (their green, Fredoka and Inter) and used only the information already on the screen, but dropped the nested boxes and used spacing and type to group things instead.\n\nI delivered two directions: a light layered version and one with a dark sidebar.\n\nFor a tool teachers open every day, which would you pick: light or dark sidebar?\n\n#DashboardDesign #EdTech #UIUX",
     "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day09.jpg",
-    "altText": "Fewer containers, a calmer dashboard — graphic by Daniyal, UI/UX designer",
+    "altText": "Fewer containers, a calmer dashboard. Graphic by Daniyal, UI/UX designer",
     "firstComment": null
   },
   {
@@ -176,7 +176,7 @@
     "dueAt": "2026-12-16T19:00:00+05:00",
     "text": "Open almost any settings page and you'll find Save, Export, Share and Invite all styled as the same filled button.\n\nI give every client the same rule: one filled button per view, for the action that matters most. Secondary actions get an outline, and everything else is a text button.\n\nPeople find the next step faster, and your analytics get cleaner because users stop clicking the wrong thing.\n\nHow many filled buttons are on the main screen of your product right now?\n\n#UIDesign #ProductDesign #UXTips",
     "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day10.jpg",
-    "altText": "One filled button per view — graphic by Daniyal, UI/UX designer",
+    "altText": "One filled button per view. Graphic by Daniyal, UI/UX designer",
     "firstComment": null
   },
   {
@@ -194,7 +194,7 @@
     "dueAt": "2026-12-17T19:00:00+05:00",
     "text": "Most redesigns don't grow out of control because of design. They grow because nobody set rules on day one.\n\nThese are the five rules I explain on the first call of every redesign:\n\n1. I don't invent features. New features are a product decision.\n2. I don't drop data. If users relied on it, it stays.\n3. I work inside your brand's colors and fonts.\n4. Every change comes with a written reason.\n5. Mobile gets its own layout and navigation.\n\nThey keep a redesign from quietly turning into a rebuild.\n\nWhich of these would be hardest to keep on your current project?\n\n#ProductDesign #UIUX #UXDesign",
     "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day11.jpg",
-    "altText": "Five rules I set on every redesign — graphic by Daniyal, UI/UX designer",
+    "altText": "Five rules I set on every redesign. Graphic by Daniyal, UI/UX designer",
     "firstComment": null
   },
   {
@@ -212,7 +212,7 @@
     "dueAt": "2026-12-18T19:00:00+05:00",
     "text": "I read through my 1,036 Fiverr reviews. Very few of them mention colors or fonts.\n\nThey talk about deadlines, revisions and communication. That changed how I work: I reply within about an hour, share progress early, explain each change, and hand off files developers can use without asking me questions.\n\nThe design gets someone to hire you once. How the project feels decides whether they come back.\n\nIf you've hired a freelancer more than once, what made you go back to them?\n\n#Freelance #UIUX #ClientExperience",
     "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day12.jpg",
-    "altText": "4.9 from 1,036 reviews — graphic by Daniyal, UI/UX designer",
+    "altText": "4.9 from 1,036 reviews. Graphic by Daniyal, UI/UX designer",
     "firstComment": null
   },
   {
@@ -230,7 +230,7 @@
     "dueAt": "2026-12-19T19:00:00+05:00",
     "text": "The client sent HTML wireframes. I treated them as a list of requirements, not a layout to copy.\n\nPulse is a CRM. The client's Figma branding set the visual rules. For icons I used Lucide at a 1.5 stroke for a lighter, more iOS-like feel. And instead of adding colors to separate sections, I used soft card shadows.\n\nDesktop came first. Mobile is next.\n\nWhen a client gives you wireframes, how closely do you follow them?\n\n#CRM #UIUX #ProductDesign",
     "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day13.jpg",
-    "altText": "From client wireframe to finished UI — graphic by Daniyal, UI/UX designer",
+    "altText": "From client wireframe to finished UI. Graphic by Daniyal, UI/UX designer",
     "firstComment": null
   },
   {
@@ -248,7 +248,7 @@
     "dueAt": "2026-12-20T19:00:00+05:00",
     "text": "Free mini reviews this week: show me one screen, and I'll send back three fixes.\n\nIf there's a screen in your product you're not happy with, describe it in the comments, or send me a message with a screenshot if it's private. I'll reply with three specific changes you can pass to your designer or developer.\n\nNo sales pitch. I'll do the first 10.\n\nWhich screen would you send?\n\n#UXAudit #ProductDesign #UIUX",
     "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day14.jpg",
-    "altText": "Send me a screen. I’ll send back three fixes. — graphic by Daniyal, UI/UX designer",
+    "altText": "Send me a screen. I’ll send back three fixes.. Graphic by Daniyal, UI/UX designer",
     "firstComment": null
   },
   {
@@ -266,7 +266,7 @@
     "dueAt": "2026-12-21T19:00:00+05:00",
     "text": "The first screen a new user sees is usually empty. It's also usually the least designed screen in the product.\n\nNo projects, no data, just \"No results found.\"\n\nI design that state first now. It needs three things: what will appear here, why it's useful, and one button to create the first item. For example: \"No projects yet. Projects keep your files, tasks and team in one place,\" with a Create project button underneath.\n\nWhat does the empty state in your product say right now?\n\n#UXDesign #Onboarding #ProductDesign",
     "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day15.jpg",
-    "altText": "Design the empty state first — graphic by Daniyal, UI/UX designer",
+    "altText": "Design the empty state first. Graphic by Daniyal, UI/UX designer",
     "firstComment": null
   },
   {
@@ -284,7 +284,7 @@
     "dueAt": "2026-12-22T19:00:00+05:00",
     "text": "91 frames, and not one new feature.\n\nPayUp is a platform for running football clubs. The client asked for a full redesign with one strict rule: design only. No changes to logic, fields, actions or features.\n\nI started with a design system (colors, type and components) and then built 91+ frames across desktop and mobile. Where it helped, I surfaced or grouped data that already existed so screens were easier to read.\n\nThat rule meant the developers could ship the new interface without touching the backend.\n\nWould you take on a redesign where you can't change a single feature?\n\n#Redesign #DesignSystem #UIUX",
     "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day16.jpg",
-    "altText": "91 frames and not one new feature — graphic by Daniyal, UI/UX designer",
+    "altText": "91 frames and not one new feature. Graphic by Daniyal, UI/UX designer",
     "firstComment": null
   },
   {
@@ -302,7 +302,7 @@
     "dueAt": "2026-12-23T19:00:00+05:00",
     "text": "Look at the two tables in the image. Which column can you compare at a glance?\n\nWhen amounts are left-aligned with different decimals, $1,240.5 sits next to $86 and you have to read each one. Right-aligned, with the same decimals and tabular figures, the whole column scans instantly.\n\nMy table defaults: text on the left, numbers on the right, the same decimals in a column, and headers aligned with their data.\n\nWhat's the most common table mistake you see in dashboards?\n\n#DashboardDesign #UIDesign #DataDesign",
     "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day17.jpg",
-    "altText": "Align numbers to the right — graphic by Daniyal, UI/UX designer",
+    "altText": "Align numbers to the right. Graphic by Daniyal, UI/UX designer",
     "firstComment": null
   },
   {
@@ -320,7 +320,7 @@
     "dueAt": "2026-12-24T19:00:00+05:00",
     "text": "Seven sections on desktop. How do you fit them on a phone?\n\nThat was the main decision for the Solarchainn mobile version. A hamburger menu would have hidden everything behind one tap. Instead, four main sections sit in a bottom nav, where your thumb already is, and the fifth tab, More, opens a drawer with the rest.\n\nColors, charts and icons stayed exactly the same as desktop. Only the layout changed.\n\nBottom nav or hamburger menu: which do you prefer in the apps you use every day?\n\n#MobileDesign #ResponsiveDesign #UIUX",
     "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day18.jpg",
-    "altText": "Seven sections, one thumb — graphic by Daniyal, UI/UX designer",
+    "altText": "Seven sections, one thumb. Graphic by Daniyal, UI/UX designer",
     "firstComment": null
   },
   {
@@ -338,7 +338,7 @@
     "dueAt": "2026-12-25T19:00:00+05:00",
     "text": "Merry Christmas to everyone celebrating.\n\nA short thank-you today. This review came from a US client after we finished the Zipix mobile app, a fairly complex app designed in Figma with a clickable prototype.\n\nProjects like that only work when the client is involved and honest about what isn't working. So thank you to everyone who sent \"can we try one more thing?\" this year. It made the work better.\n\nWhat's the most useful piece of feedback you got on your work this year?\n\n#MobileAppDesign #UIUX #Freelance",
     "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day19.jpg",
-    "altText": "Thank you to every client this year — graphic by Daniyal, UI/UX designer",
+    "altText": "Thank you to every client this year. Graphic by Daniyal, UI/UX designer",
     "firstComment": null
   },
   {
@@ -356,7 +356,7 @@
     "dueAt": "2026-12-26T19:00:00+05:00",
     "text": "Every Figma file I hand over has the same five pages:\n\n1. Cover, with the project name, version and status\n2. Foundations: colors, text styles and spacing\n3. Components, with their variants and states\n4. Screens, desktop first and then mobile\n5. Handoff: notes, flows and the reasons behind key decisions\n\nThe goal is that a developer can find anything without messaging me.\n\nDevelopers: which of these pages saves you the most time, and which one do you never open?\n\n#Figma #DesignSystem #DesignHandoff",
     "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day20.jpg",
-    "altText": "The five pages in every file I hand over — graphic by Daniyal, UI/UX designer",
+    "altText": "The five pages in every file I hand over. Graphic by Daniyal, UI/UX designer",
     "firstComment": null
   },
   {
@@ -374,7 +374,7 @@
     "dueAt": "2026-12-27T19:00:00+05:00",
     "text": "My first direction for this chess app came out too childish. Here's what we kept instead.\n\nOuk Chaktrang is Cambodian chess, and the app needed to feel like a real game rather than a template. The second direction was darker and sleeker, with a \"Night\" theme across Home, Board, Play Online and the Waiting Room.\n\nTwo decisions shaped the Home screen. Play Online became the main action, since most players want a real opponent, and Play vs Bot moved to second place. And every screen had to work in both English and Khmer, which quickly shows you which layouts only work in one language.\n\nHave you designed for two languages at once? What broke first?\n\n#GameUI #MobileAppDesign #UIUX",
     "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day21.jpg",
-    "altText": "A chess app that feels like a real game — graphic by Daniyal, UI/UX designer",
+    "altText": "A chess app that feels like a real game. Graphic by Daniyal, UI/UX designer",
     "firstComment": null
   },
   {
@@ -392,7 +392,7 @@
     "dueAt": "2026-12-28T19:00:00+05:00",
     "text": "Very different industries this year, and almost every brief asked for the same thing.\n\nDashboards: Solarchainn (crypto mining), Pulse CRM and didaktiQ (AI for teachers)\nWeb apps: PayUp (football club management)\nWebsites: The Overseas Moms Club, Sonoo, Ranko and LabCoat Agents\nMobile and game UI: Ouk Chaktrang, TrustDriver, hync and RightHere\nEmail: co-branded campaigns for Lenovo reseller partners and Klaviyo templates for Ember House\n\nThe common request: take something that already works and make it easier to understand.\n\nWhat was the biggest project you worked on this year?\n\n#YearInReview #UIUX #Freelance",
     "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day22.jpg",
-    "altText": "Projects I worked on this year — graphic by Daniyal, UI/UX designer",
+    "altText": "Projects I worked on this year. Graphic by Daniyal, UI/UX designer",
     "firstComment": null
   },
   {
@@ -410,7 +410,7 @@
     "dueAt": "2026-12-29T19:00:00+05:00",
     "text": "Six things I wish someone had told me when I started designing six years ago:\n\n1. Ask why until you reach the business problem behind the brief.\n2. Send one well-reasoned design instead of three rushed options.\n3. Fast replies win more work than a polished portfolio.\n4. Write down the reason for each change. It saves every review meeting.\n5. Design the empty state early. Every new user sees it.\n6. Hand off files you'd be happy to receive. Developers remember.\n\nWhich of these took you longest to learn?\n\n#DesignCareer #UIUX #Freelance",
     "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day23.jpg",
-    "altText": "Notes I’d send my first-year self — graphic by Daniyal, UI/UX designer",
+    "altText": "Notes I’d send my first-year self. Graphic by Daniyal, UI/UX designer",
     "firstComment": null
   },
   {
@@ -428,7 +428,7 @@
     "dueAt": "2026-12-30T19:00:00+05:00",
     "text": "Placeholder text disappears the moment you start typing. On a long form, people forget which field they're in.\n\nMy form defaults:\n- A label above every field, always visible\n- Placeholder only for an example, like \"e.g. john@company.com\"\n- Helper text below for rules, like \"At least 8 characters\"\n- Errors next to the field, not in a banner at the top\n\nForms are where sign-ups and payments happen, so boring and clear is the goal.\n\nWhat's the most frustrating form you've filled in recently?\n\n#FormDesign #UXDesign #Conversion",
     "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day24.jpg",
-    "altText": "Keep form labels visible — graphic by Daniyal, UI/UX designer",
+    "altText": "Keep form labels visible. Graphic by Daniyal, UI/UX designer",
     "firstComment": null
   },
   {
@@ -446,7 +446,7 @@
     "dueAt": "2026-12-31T19:00:00+05:00",
     "text": "When an interface feels flat, the first instinct is to add color. That usually makes it worse.\n\nA blue card, a green card, a purple card, and suddenly nothing stands out, including the brand color.\n\nOn the Pulse CRM redesign we went the other way: a calm, neutral palette, soft shadows to separate the cards, and the brand color kept for actions and important states.\n\nThat's my last post of 2026. Thanks for reading along this month.\n\nTo separate sections, what do you reach for first: shadows, borders or color?\n\n#UIDesign #VisualDesign #ProductDesign",
     "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day25.jpg",
-    "altText": "Try depth before adding color — graphic by Daniyal, UI/UX designer",
+    "altText": "Try depth before adding color. Graphic by Daniyal, UI/UX designer",
     "firstComment": null
   },
   {
@@ -464,7 +464,7 @@
     "dueAt": "2027-01-01T19:00:00+05:00",
     "text": "Happy New Year.\n\nIf I had to pick one design rule for 2027, it would be to choose clear over clever. A headline that says what the product does. An icon with a label next to it. A button that says \"Create account\" instead of \"Let's go!\".\n\nNobody gets extra points for making users think.\n\nWhat's your one design rule for 2027?\n\n#UXDesign #ProductDesign",
     "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day26.jpg",
-    "altText": "Choose clear over clever — graphic by Daniyal, UI/UX designer",
+    "altText": "Choose clear over clever. Graphic by Daniyal, UI/UX designer",
     "firstComment": null
   },
   {
@@ -482,7 +482,7 @@
     "dueAt": "2027-01-02T19:00:00+05:00",
     "text": "Four membership tiers. The client's one rule: the entry tier must never feel second-class.\n\nThe Overseas Moms Club is a global membership community for mothers living abroad. The brief asked for a site that feels like a real lifestyle brand: premium, editorial and warm, feminine without being pink.\n\nMost pricing pages read as cheap, better, best. This one needed every member to feel they belong, whichever tier they picked.\n\nThe project covers 10 pages, each designed for desktop and mobile, with CMS templates ready for Webflow.\n\nHow would you make an entry-level plan feel just as welcome as the premium one?\n\n#WebDesign #MembershipSite #UIUX",
     "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day27.jpg",
-    "altText": "Four membership tiers, none of them second-class — graphic by Daniyal, UI/UX designer",
+    "altText": "Four membership tiers, none of them second-class. Graphic by Daniyal, UI/UX designer",
     "firstComment": null
   },
   {
@@ -500,7 +500,7 @@
     "dueAt": "2027-01-03T19:00:00+05:00",
     "text": "I have openings for new projects in January.\n\nIf any of these are on your list for 2027, I'd like to hear about it:\n- A dashboard or admin panel that has grown messy\n- A web app that works well but looks dated\n- A landing page that needs to convert better\n- A mobile app UI with a clickable prototype\n\nSend me a message with your product link or brief, and I'll reply with what I'd change first and how I'd approach it. You can also order on Fiverr, where I'm the_niyal.\n\nWhat's the first design project on your list this year?\n\n#UIUX #ProductDesign #HireADesigner",
     "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day28.jpg",
-    "altText": "Booking projects for January — graphic by Daniyal, UI/UX designer",
+    "altText": "Booking projects for January. Graphic by Daniyal, UI/UX designer",
     "firstComment": null
   },
   {
@@ -518,7 +518,7 @@
     "dueAt": "2027-01-04T19:00:00+05:00",
     "text": "Dark mode isn't your light theme with the colors flipped.\n\nI've designed dark interfaces for a crypto dashboard, a product for beatmakers and a chess game. The same rules come up every time:\n\n- Use a near-black like #121214 instead of pure black\n- Use off-white text, around #EDEDED, instead of pure white\n- Make raised surfaces lighter, because shadows barely show on dark backgrounds\n- Tone down saturated brand colors so they don't glow\n- Check contrast again, since it breaks in new places\n\nDo you use dark mode in the apps you work in all day, or switch it off?\n\n#DarkMode #UIDesign #ProductDesign",
     "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day29.jpg",
-    "altText": "Dark mode needs its own palette — graphic by Daniyal, UI/UX designer",
+    "altText": "Dark mode needs its own palette. Graphic by Daniyal, UI/UX designer",
     "firstComment": null
   },
   {
@@ -536,7 +536,7 @@
     "dueAt": "2027-01-05T19:00:00+05:00",
     "text": "Email design is UI design with fewer tools: tables, safe fonts, and Outlook to think about.\n\nFor a series of co-branded Lenovo campaigns, I needed one structure that works for several reseller partners: Vivacity, CITI, Beartech Solutions, Powernode and THM Canada. Each email has one goal and one main button, because most people read it on a phone.\n\nI design these in Figma first and then build the production HTML myself. I do the same for Klaviyo templates.\n\nWhat's the hardest part of email design for you: Outlook, dark mode, or keeping the copy short?\n\n#EmailDesign #EmailMarketing #UIUX",
     "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/day30.jpg",
-    "altText": "One email layout for five brands — graphic by Daniyal, UI/UX designer",
+    "altText": "One email layout for five brands. Graphic by Daniyal, UI/UX designer",
     "firstComment": null
   }
 ]

@@ -245,14 +245,17 @@
   "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/n02.jpg"
  },
  {
-  "id": "short10",
-  "type": "short",
+  "id": "carA",
+  "type": "carousel",
+  "format": "document",
   "dueAt": "2026-12-15T02:00:00+05:00",
-  "text": "Spot the problem: the headline says \"The future of work, reimagined\", and a small tooltip next to it explains what the product actually does.\n\nIf a landing page needs extra help to explain the product, the headline needs another pass. \"Invoicing for small agencies\" is less exciting, but people understand it.\n\nWhat does your product's headline say? Share it below and let's see how clear we can make it.\n\n#LandingPage #Copywriting #WebDesign",
-  "altText": "A landing page with the headline \"The future of work, reimagined\" and a tooltip explaining the product. Below, a clearer headline: Invoicing for small agencies.",
+  "text": "A dashboard can have all the right data and still be hard to read.\n\nFive small fixes, one per page:\n\n1. Start with the one question the screen should answer\n2. Show three numbers, not ten\n3. Give every number a comparison\n4. Make the main number the biggest thing on the screen\n5. Design the empty state for new accounts\n\nSwipe through, and watch the chart get clearer as you go.\n\nWhich of the five is your dashboard missing?\n\n#DashboardDesign #UXDesign #ProductDesign",
+  "document": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/docs/dashboard-fixes.pdf",
+  "docTitle": "Make your dashboard easy to read: 5 fixes",
   "theme": "paper",
-  "firstComment": null,
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/short10.jpg"
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/carA.jpg",
+  "altText": "Carousel: five fixes that make a dashboard easy to read",
+  "firstComment": null
  },
  {
   "id": "n12",
@@ -951,11 +954,21 @@
   "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/n22.jpg"
  },
  {
+  "id": "short10",
+  "type": "short",
+  "dueAt": "2027-01-08T20:00:00+05:00",
+  "text": "Spot the problem: the headline says \"The future of work, reimagined\", and a small tooltip next to it explains what the product actually does.\n\nIf a landing page needs extra help to explain the product, the headline needs another pass. \"Invoicing for small agencies\" is less exciting, but people understand it.\n\nWhat does your product's headline say? Share it below and let's see how clear we can make it.\n\n#LandingPage #Copywriting #WebDesign",
+  "altText": "A landing page with the headline \"The future of work, reimagined\" and a tooltip explaining the product. Below, a clearer headline: Invoicing for small agencies.",
+  "theme": "paper",
+  "firstComment": null,
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/short10.jpg"
+ },
+ {
   "id": "short30",
   "type": "short",
-  "dueAt": "2027-01-08T02:00:00+05:00",
-  "text": "34 days of design lessons here, 92 posts in total.\n\nThank you to everyone who commented, messaged or shared along the way.\n\nFor next month there are three possible themes: A, before-and-after fixes on sample screens. B, quick UX fixes. C, how a design project runs from start to finish.\n\nWhich one would you read: A, B or C?\n\n#UIUX #ProductDesign #Freelance",
-  "altText": "A large number 92 with a grid of 92 small squares, and three topic options: A before-and-after fixes, B quick UX fixes, C how a design project runs.",
+  "dueAt": "2027-01-09T02:00:00+05:00",
+  "text": "35 days of design lessons here, 93 posts in total.\n\nThank you to everyone who commented, messaged or shared along the way.\n\nFor next month there are three possible themes: A, before-and-after fixes on sample screens. B, quick UX fixes. C, how a design project runs from start to finish.\n\nWhich one would you read: A, B or C?\n\n#UIUX #ProductDesign #Freelance",
+  "altText": "A large number 93 with a grid of 93 small squares, and three topic options: A before-and-after fixes, B quick UX fixes, C how a design project runs.",
   "theme": "ink",
   "firstComment": null,
   "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/short30.jpg"

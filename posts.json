@@ -126,8 +126,8 @@
     "id": "day01",
     "type": "main",
     "dueAt": "2026-12-11T20:00:00+05:00",
-    "text": "After 1,500+ projects on Fiverr, I've shared almost none of them here. This month I'm changing that.\n\nI've been designing for about six years: dashboards, web apps, mobile apps and websites for clients in very different industries. Along the way that became a Top Rated badge and 1,036 reviews with a 4.9 average.\n\nOver the coming weeks I'll share real projects, what I changed and why, and the small UX rules I use on every job.\n\nIf you're building a product, what's one design question you'd like me to cover?\n\n#UIUX #UXDesign #ProductDesign",
-    "altText": "1,500+ projects in. Time to start sharing them. Graphic by Daniyal, UI/UX designer",
+    "text": "Hi, I'm Daniyal. I design websites, web apps, dashboards and mobile apps for founders and small teams.\n\nMost of what I know about design, I learned from clients: the button nobody could find, the form people kept giving up on, the dashboard nobody opened. For years I never wrote any of it down.\n\nThat's what I'm sharing here now: small lessons from real projects, and the questions I ask before starting one.\n\nIf you're building something, what's one design question you'd like me to cover?\n\n#UIUX #UXDesign #ProductDesign",
+    "altText": "A grid of small squares, each one a client project, with a card in the middle that says: Each one taught me something small. Tips, questions and real projects.",
     "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/day01.jpg",
     "theme": "lime",
     "firstComment": null

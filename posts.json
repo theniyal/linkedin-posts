@@ -156,11 +156,23 @@
     "id": "n11",
     "type": "tip",
     "dueAt": "2026-12-12T20:00:00+05:00",
-    "text": "Some people go straight to the search bar. Others click through categories until something catches their eye.\n\nMost products have both kinds of users, and good navigation works for each: a search that copes with typos and partial words, and categories named the way customers talk, not the way the team talks internally.\n\nWhich one are you: search first, or browse first?\n\n#UXDesign #Ecommerce #Navigation",
+    "text": "Some people go straight to the search bar. Others click through categories until something catches their eye.\n\nMost products have both kinds of users, and good navigation works for each: a search that copes with typos and partial words, and categories named the way customers talk, not the way the team talks internally.\n\nWhich one are you? Vote below, and share the last site that made finding things hard.\n\n#UXDesign #Ecommerce #Navigation",
     "altText": "Two ways to find a product: a search bar with running shoes size 10 and a list of results, and a grid of categories such as Shoes, Jackets, New in and Sale.",
     "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/n11.jpg",
     "theme": "lime",
-    "firstComment": null
+    "firstComment": null,
+    "native": true,
+    "format": "poll",
+    "poll": {
+      "question": "When you shop online, what do you do first?",
+      "options": [
+        "Search",
+        "Browse categories",
+        "Depends on the store"
+      ],
+      "duration": "1 week"
+    },
+    "note": "Scheduled directly on LinkedIn as a poll. Buffer must skip this entry."
   },
   {
     "id": "short06",

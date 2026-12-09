@@ -6,5 +6,5 @@ Post graphics and the posting schedule (Dec 6, 2026 to Jan 4, 2027) for linkedin
 From Dec 9 there are three posts a day, timed for US audiences:
 10:00 AM, 1:00 PM and 4:00 PM US Eastern (8:00 PM, 11:00 PM and 2:00 AM Pakistan time).
 Christmas Day and New Year's Day have one post each.
-Backgrounds rotate lime, black and white so no two posts in a row share a color.
+Backgrounds rotate lime, black and white so no two posts in a row share a color. Entries marked "native" are LinkedIn polls scheduled directly on LinkedIn, not through Buffer.
 Current graphics are in `images/v3/`.

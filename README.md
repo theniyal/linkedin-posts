@@ -10,7 +10,7 @@ Backgrounds rotate lime, black and white so no two posts in a row share a color.
 Current graphics are in `images/v3/`.
 
 
-## Carousels and case studies (Dec 9)
-- `docs/carNN.pdf`: LinkedIn document carousels, four running series (dashboards, landing pages, onboarding, forms), one every other day. In posts.json they have `type: "carousel"`, `format: "document"`, `document` (PDF URL) and `docTitle`. Post them with the PDF attached as a document, not an image.
-- Case studies (`type: "case"`) are back, twice a week (Mondays and Thursdays).
+## Case studies and carousels (Dec 9)
+- Case studies (`type: "case"`) run twice a week, Mondays and Thursdays.
+- Carousels will be added as `type: "carousel"`, `format: "document"` with a PDF in `docs/`, at most twice a week, only after each design is approved.
 - Every graphic is checked for text contrast (WCAG AA: 4.5:1, or 3:1 for large text) at render time.

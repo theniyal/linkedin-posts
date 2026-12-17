@@ -10,12 +10,12 @@ and 2:00 AM was the weakest slot, so 1:00 PM (the best slot before Dec 9) came b
 Native polls keep the times they were scheduled for on LinkedIn, and the Buffer posts on those days are placed around them.
 Christmas Day and New Year's Day have one post each.
 Backgrounds rotate lime, black and white so no two posts in a row share a color. Entries marked "native" are LinkedIn polls scheduled directly on LinkedIn, not through Buffer.
+Current graphics are in `images/v3/`.
 Polls run at most once a week (Dec 17: last poll is n17 on Dec 24, 8:00 PM Pakistan time).
 
 ## Shareable tech and design posts (Dec 17)
 - Five posts (`viral01` to `viral05`) on button states, AI dashboards, cancel flows, spacing scales and pricing tables, at 5:00 PM on Dec 21, 24, 27, 30 and 31.
 - The five short posts they replaced, and the r04 review, moved to Jan 6 to 10. The recap post stays last, on Jan 10.
-Current graphics are in `images/v3/`.
 
 
 ## Case studies and carousels (Dec 9)

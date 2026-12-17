@@ -310,36 +310,6 @@
   "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/short08.jpg"
  },
  {
-  "id": "day06",
-  "type": "main",
-  "dueAt": "2026-12-16T17:00:00+05:00",
-  "text": "Screens alone don't explain a design. A short note next to each change does.\n\nSay users can't find how to start a new contract. The change is making that the only filled button in the top bar, and the note explains why, so nobody has to guess later.\n\nIt helps founders explain the design to their team. It helps developers understand the intent. And feedback becomes \"does this fix the problem?\" instead of a debate about colors.\n\nHow do you document design decisions today: notes in Figma, a separate doc, or not at all?\n\n#UXDesign #ProductDesign #DesignProcess",
-  "altText": "Every change comes with a written reason. Graphic by Daniyal, UI/UX designer",
-  "theme": "ink",
-  "firstComment": null,
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/day06.jpg"
- },
- {
-  "id": "n08",
-  "type": "tip",
-  "dueAt": "2026-12-16T20:00:00+05:00",
-  "text": "Both pages take the same payment. Only one tells you what you're paying for.\n\nPeople hesitate at checkout when something is missing: the total, what happens after they pay, whether they can cancel. Answering those three on the page itself is one of the simplest fixes there is, and one of the most noticeable.\n\nWhat makes you trust a checkout page, or close it?\n\n#UXDesign #Ecommerce #ConversionRate",
-  "altText": "Two checkout forms. A has card fields and a button that just says Pay. B adds an order summary with a total of $29.00, a Pay $29.00 button, and notes for secure payment and cancel anytime.",
-  "theme": "paper",
-  "firstComment": null,
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/n08.jpg"
- },
- {
-  "id": "day05",
-  "type": "main",
-  "dueAt": "2026-12-17T13:00:00+05:00",
-  "text": "This review came from a landing page project with almost no time on the clock.\n\nFast projects go well when three things happen early. Everyone agrees on the one goal of the page before design starts. Progress is shared while there's still time to change direction. And the file stays clean even when the team is rushing.\n\nWhat's the tightest deadline you've shipped a design on, and what made it work?\n\n#LandingPage #WebDesign #UIUX",
-  "altText": "A landing page on a tight deadline. Graphic by Daniyal, UI/UX designer",
-  "theme": "lime",
-  "firstComment": null,
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/day05.jpg"
- },
- {
   "id": "day09",
   "type": "case",
   "dueAt": "2026-12-17T20:00:00+05:00",
@@ -410,6 +380,16 @@
   "theme": "lime",
   "firstComment": null,
   "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/short16.jpg"
+ },
+ {
+  "id": "n08",
+  "type": "tip",
+  "dueAt": "2026-12-19T17:00:00+05:00",
+  "text": "Both pages take the same payment. Only one tells you what you're paying for.\n\nPeople hesitate at checkout when something is missing: the total, what happens after they pay, whether they can cancel. Answering those three on the page itself is one of the simplest fixes there is, and one of the most noticeable.\n\nWhat makes you trust a checkout page, or close it?\n\n#UXDesign #Ecommerce #ConversionRate",
+  "altText": "Two checkout forms. A has card fields and a button that just says Pay. B adds an order summary with a total of $29.00, a Pay $29.00 button, and notes for secure payment and cancel anytime.",
+  "theme": "paper",
+  "firstComment": null,
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/n08.jpg"
  },
  {
   "id": "day14",
@@ -874,6 +854,16 @@
   "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/r08.jpg"
  },
  {
+  "id": "day06",
+  "type": "main",
+  "dueAt": "2027-01-04T20:00:00+05:00",
+  "text": "Screens alone don't explain a design. A short note next to each change does.\n\nSay users can't find how to start a new contract. The change is making that the only filled button in the top bar, and the note explains why, so nobody has to guess later.\n\nIt helps founders explain the design to their team. It helps developers understand the intent. And feedback becomes \"does this fix the problem?\" instead of a debate about colors.\n\nHow do you document design decisions today: notes in Figma, a separate doc, or not at all?\n\n#UXDesign #ProductDesign #DesignProcess",
+  "altText": "Every change comes with a written reason. Graphic by Daniyal, UI/UX designer",
+  "theme": "ink",
+  "firstComment": null,
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/day06.jpg"
+ },
+ {
   "id": "short13",
   "type": "short",
   "dueAt": "2027-01-05T13:00:00+05:00",
@@ -962,6 +952,16 @@
   "theme": "paper",
   "firstComment": null,
   "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/short10.jpg"
+ },
+ {
+  "id": "day05",
+  "type": "main",
+  "dueAt": "2027-01-08T17:00:00+05:00",
+  "text": "This review came from a landing page project with almost no time on the clock.\n\nFast projects go well when three things happen early. Everyone agrees on the one goal of the page before design starts. Progress is shared while there's still time to change direction. And the file stays clean even when the team is rushing.\n\nWhat's the tightest deadline you've shipped a design on, and what made it work?\n\n#LandingPage #WebDesign #UIUX",
+  "altText": "A landing page on a tight deadline. Graphic by Daniyal, UI/UX designer",
+  "theme": "lime",
+  "firstComment": null,
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/day05.jpg"
  },
  {
   "id": "short30",

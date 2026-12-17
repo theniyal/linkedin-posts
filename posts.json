@@ -402,28 +402,6 @@
   "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/day14.jpg"
  },
  {
-  "id": "n17",
-  "type": "tip",
-  "dueAt": "2026-12-20T02:00:00+05:00",
-  "text": "Same orders, two layouts.\n\nTables are faster when people compare things, like scanning a column of amounts or dates. Cards work better when each item is looked at on its own, or on a phone. Many products pick one layout for everything. It's usually better to decide per screen, based on what people do there.\n\nFor a long list of orders or invoices, which is easier for you? Vote below.\n\n#UIDesign #UXDesign #DashboardDesign",
-  "altText": "The same five orders shown as a table with columns for order, customer, date, amount and status, and as a stack of cards.",
-  "theme": "paper",
-  "firstComment": null,
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/n17.jpg",
-  "native": true,
-  "format": "poll",
-  "poll": {
-   "question": "For a long list of orders or invoices, which is easier?",
-   "options": [
-    "Table",
-    "Cards",
-    "Depends on the device"
-   ],
-   "duration": "1 week"
-  },
-  "note": "Scheduled directly on LinkedIn as a poll. Buffer must skip this entry."
- },
- {
   "id": "r03",
   "type": "review",
   "dueAt": "2026-12-20T13:00:00+05:00",
@@ -464,14 +442,14 @@
   "firstComment": null
  },
  {
-  "id": "short17",
-  "type": "short",
+  "id": "viral01",
+  "type": "tip",
   "dueAt": "2026-12-21T17:00:00+05:00",
-  "text": "A useful rule: if you can't explain why something changed in a design, change it back.\n\nIt keeps redesigns honest. \"It looks better\" isn't a reason a developer or founder can work with. \"People couldn't find the export button\" is.\n\nDo you write down the reason behind your design changes, or keep it in your head?\n\n#DesignProcess #ProductDesign #UXDesign",
-  "altText": "A design change log. Export moved to the top bar and overdue amounts in bold are kept with clear reasons. Rounder cards and a new header color are undone because there was no clear reason.",
+  "text": "A button in a design file usually has one state. In the browser it needs six.\n\nDefault, hover, pressed, focus, loading and disabled. When only the first one is designed, developers fill in the rest on their own, and every screen ends up slightly different.\n\nDesigning all six once, as a component, settles the question for every screen after it. Focus is the one most often left out, and it's the one keyboard users depend on.\n\nDevelopers, which state is missing most often in the files you get?\n\n#UIDesign #DesignSystems #FrontendDevelopment",
+  "altText": "One lime \"Save changes\" button shown in six states: default, hover, pressed, focus with a white ring, loading with a spinner, and disabled with a note saying \"Add a project name to save\".",
   "theme": "ink",
   "firstComment": null,
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/short17.jpg"
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/viral01.jpg"
  },
  {
   "id": "day12",
@@ -554,24 +532,36 @@
   "firstComment": null
  },
  {
-  "id": "short21",
-  "type": "short",
+  "id": "viral02",
+  "type": "tip",
   "dueAt": "2026-12-24T17:00:00+05:00",
-  "text": "A screen is finished when a new user can answer one question without help: what should I do here?\n\nIf the answer takes more than a few seconds, the screen needs work, however good it looks.\n\nThink of the last product you signed up for. Which screen made you stop and wonder what to do next?\n\n#UXDesign #Onboarding #ProductDesign",
-  "altText": "A busy app screen with four filled buttons that all look equally important, and a user with a speech bubble asking: What should I do here?",
+  "text": "AI can generate a full dashboard in seconds now. Drawing it was never the hard part.\n\nAsk for \"a dashboard for a gym owner\" and you get every metric it can think of: revenue, visits, peak hours, class sizes, all in neat little tiles.\n\nAsk the owner what they do with it each morning, and the answer might be one thing: find the members who stopped coming and bring them back. That one answer changes the whole screen.\n\nThe tools keep getting faster. Knowing which question a screen should answer is still a design decision.\n\nHas AI changed how you design, or mostly how fast?\n\n#AI #ProductDesign #UXDesign",
+  "altText": "A prompt reading \"Make a dashboard for a gym owner\". On the left, a generated dashboard with twelve small chart tiles. On the right, a designed screen that says 12 members haven't come in for 2 weeks, with a Send a reminder button and two numbers below.",
   "theme": "ink",
   "firstComment": null,
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/short21.jpg"
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/viral02.jpg"
  },
  {
-  "id": "r04",
-  "type": "review",
+  "id": "n17",
+  "type": "tip",
   "dueAt": "2026-12-24T20:00:00+05:00",
-  "text": "Returning clients say more than any portfolio. Thankful for this one from a US client.\n\nClients rarely come back for a color palette. They come back because the last project felt easy: quick replies, clear updates, and files their developers could use straight away.\n\nWhat's one thing a freelancer did that made you hire them again?\n\n#Freelance #ClientFeedback #UIUX",
-  "altText": "A five-star Fiverr review from a returning landing page client in the United States: Always a pleasure working with Daniyal. He provides the best Figma design services bar none.",
+  "text": "Same orders, two layouts.\n\nTables are faster when people compare things, like scanning a column of amounts or dates. Cards work better when each item is looked at on its own, or on a phone. Many products pick one layout for everything. It's usually better to decide per screen, based on what people do there.\n\nFor a long list of orders or invoices, which is easier for you? Vote below.\n\n#UIDesign #UXDesign #DashboardDesign",
+  "altText": "The same five orders shown as a table with columns for order, customer, date, amount and status, and as a stack of cards.",
   "theme": "paper",
   "firstComment": null,
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/r04.jpg"
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/n17.jpg",
+  "native": true,
+  "format": "poll",
+  "poll": {
+   "question": "For a long list of orders or invoices, which is easier?",
+   "options": [
+    "Table",
+    "Cards",
+    "Depends on the device"
+   ],
+   "duration": "1 week"
+  },
+  "note": "Scheduled directly on LinkedIn as a poll. Buffer must skip this entry."
  },
  {
   "id": "day19",
@@ -624,14 +614,14 @@
   "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/n16.jpg"
  },
  {
-  "id": "short22",
-  "type": "short",
+  "id": "viral03",
+  "type": "tip",
   "dueAt": "2026-12-27T17:00:00+05:00",
-  "text": "What was the best UX decision your team made this year?\n\nA strong candidate: making \"one primary action per screen\" a rule on every project. It settles more design debates than almost any other guideline.\n\nWhat's yours? Small ones count too.\n\n#UXDesign #UIDesign #ProductDesign",
-  "altText": "A pinned note that reads: One primary action per screen. Below it, a toolbar with a text button, an outline button and one filled button.",
+  "text": "\"No thanks, I don't like saving money.\"\n\nMost of us have clicked a link like this while trying to cancel something. It might keep a few people for one more month. It's also the part of the product they remember when a friend asks whether it's worth paying for.\n\nA cancel screen that respects people does three things: says what happens next, says what they keep, and makes both choices equally easy to find. People who leave on good terms are the ones who come back.\n\nWhat's the worst cancel flow you've been through? Name the pattern, not the company.\n\n#UXDesign #DarkPatterns #ProductDesign",
+  "altText": "Two cancel screens. A says \"Wait, you're leaving?\" with a big \"Keep my perks\" button and a small link reading \"No thanks, I don't like saving money\". B says \"Cancel your Pro plan?\", explains that Pro stays active until Jan 31 and projects stay saved, and shows Keep plan and Cancel plan buttons of the same size.",
   "theme": "paper",
   "firstComment": null,
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/short22.jpg"
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/viral03.jpg"
  },
  {
   "id": "r05",
@@ -714,14 +704,14 @@
   "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/n18.jpg"
  },
  {
-  "id": "short25",
-  "type": "short",
+  "id": "viral04",
+  "type": "tip",
   "dueAt": "2026-12-30T17:00:00+05:00",
-  "text": "Planning a redesign for 2027? Start by writing down the three tasks your users do most, and design those first.\n\nEverything else can wait for version two. Redesigns that try to fix every screen at once tend to ship late and change less than they promised.\n\nWhat are the three tasks in your product?\n\n#Redesign #ProductDesign #UXDesign",
-  "altText": "Planning notes titled Redesign 2027. Design first: create an invoice, see what’s overdue, send a payment reminder. Version two: settings, themes, integrations, report exports, custom fields.",
+  "text": "\"Can you make that gap a bit bigger?\" usually means the file has no spacing rules.\n\nA spacing scale fixes that. Pick a short list of values, mostly multiples of 8, and use only those. Designers stop nudging pixels, developers stop guessing, and screens built months apart still look like the same product.\n\nThe scale in the image is a common starting point. The exact numbers matter less than everyone using the same ones.\n\nKeep it for your next project. Do you work on a 4-point or an 8-point grid, and why?\n\n#DesignSystems #UIDesign #WebDevelopment",
+  "altText": "A spacing scale with values 4, 8, 12, 16, 24, 32, 48 and 64, each drawn as a measured gap with where it's used: icon to its label, inside small buttons and tags, label to its input field, padding inside a card, between related groups, between sections of a form, and between page sections on mobile and desktop.",
   "theme": "paper",
   "firstComment": null,
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/short25.jpg"
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/viral04.jpg"
  },
  {
   "id": "day29",
@@ -744,14 +734,14 @@
   "firstComment": null
  },
  {
-  "id": "short28",
-  "type": "short",
+  "id": "viral05",
+  "type": "tip",
   "dueAt": "2026-12-31T17:00:00+05:00",
-  "text": "A question worth asking before every project: who will use this most, and what are they doing right before they open it?\n\nA dashboard checked between meetings needs different decisions than one used for a full afternoon of work. The answer changes more design decisions than any style guide.\n\nWhat are your users usually doing right before they open your product?\n\n#UXResearch #UXDesign #ProductDesign",
-  "altText": "A user profile card for a clinic receptionist: right before, on the phone with a patient; has one free hand and ten seconds; needs to find today’s booking fast. Next to it, a phone with a large search field.",
+  "text": "Plenty of pricing pages lose people at the comparison, not the price.\n\nA table with rows and rows of ticks asks visitors to do the work. Three small changes make the choice obvious:\n- One line under each plan saying who it's for\n- Three differences per plan, not every feature\n- One plan marked as the usual pick\n\nSame plans, same prices. Visitors just don't have to do the maths anymore.\n\nFounders, how many rows does your pricing table have right now?\n\n#PricingPage #UXDesign #SaaS",
+  "altText": "The same three plans shown twice. A is a feature table with rows of ticks and dashes. B shows three plan cards, Starter $12, Team $29 marked Most popular, and Business $59, each with who it's for and three differences.",
   "theme": "paper",
   "firstComment": null,
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/short28.jpg"
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/viral05.jpg"
  },
  {
   "id": "day25",
@@ -914,9 +904,19 @@
   "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/n01.jpg"
  },
  {
+  "id": "r04",
+  "type": "review",
+  "dueAt": "2027-01-06T20:00:00+05:00",
+  "text": "Returning clients say more than any portfolio. Thankful for this one from a US client.\n\nClients rarely come back for a color palette. They come back because the last project felt easy: quick replies, clear updates, and files their developers could use straight away.\n\nWhat's one thing a freelancer did that made you hire them again?\n\n#Freelance #ClientFeedback #UIUX",
+  "altText": "A five-star Fiverr review from a returning landing page client in the United States: Always a pleasure working with Daniyal. He provides the best Figma design services bar none.",
+  "theme": "paper",
+  "firstComment": null,
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/r04.jpg"
+ },
+ {
   "id": "n24",
   "type": "tip",
-  "dueAt": "2027-01-06T20:00:00+05:00",
+  "dueAt": "2027-01-07T13:00:00+05:00",
   "text": "Most designs are reviewed on a big monitor. Many customers see them on a phone, on the go, with one hand.\n\nBefore a redesign, check the analytics: what share of visits comes from phones, and on which pages. On some websites it's more than half. Those pages deserve to be designed for the phone first, and reviewed on a phone too.\n\nDo you know what share of your visitors are on a phone?\n\n#MobileDesign #WebDesign #UXDesign",
   "altText": "Two bar charts. The design was reviewed 100% on a laptop. Customers on an example site saw it 68% on a phone and 32% on a laptop.",
   "theme": "ink",
@@ -926,7 +926,7 @@
  {
   "id": "day30",
   "type": "case",
-  "dueAt": "2027-01-07T13:00:00+05:00",
+  "dueAt": "2027-01-07T17:00:00+05:00",
   "text": "Email design is UI design with fewer tools: no modern CSS, mostly tables, safe fonts, and Outlook to think about.\n\nA series of co-branded Lenovo campaigns needed one structure that works for several reseller partners: Vivacity, CITI, Beartech Solutions, Powernode and THM Canada.\n\nWhat made one layout work for five brands:\n\n- One goal and one main button per email\n- Brand color and logo as the only things that change\n- Designed for phones first, since that's where most emails get read\n- Designed in Figma, then built as production HTML\n\nDo you design your emails as carefully as your product screens?\n\n#EmailDesign #EmailMarketing #UIUX",
   "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/day30.jpg",
   "altText": "One co-branded email layout repeated for five Lenovo reseller partners, each with its own colour and logo.",
@@ -936,7 +936,7 @@
  {
   "id": "n22",
   "type": "tip",
-  "dueAt": "2027-01-07T17:00:00+05:00",
+  "dueAt": "2027-01-07T20:00:00+05:00",
   "text": "The best form field is the one people don't have to fill in.\n\nIf you can detect the country, pick the most common option, or remember the last choice, do it, and let people change it if they want. Every sensible default is one less decision.\n\nWhat do you have to type again every single time in an app you use?\n\n#UXDesign #FormDesign #ProductDesign",
   "altText": "A new invoice form where four of six fields are already filled in: country detected as United States, currency USD, due date Net 30 as usual, and tax 0% as last used.",
   "theme": "lime",
@@ -954,9 +954,29 @@
   "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/short10.jpg"
  },
  {
+  "id": "short17",
+  "type": "short",
+  "dueAt": "2027-01-08T17:00:00+05:00",
+  "text": "A useful rule: if you can't explain why something changed in a design, change it back.\n\nIt keeps redesigns honest. \"It looks better\" isn't a reason a developer or founder can work with. \"People couldn't find the export button\" is.\n\nDo you write down the reason behind your design changes, or keep it in your head?\n\n#DesignProcess #ProductDesign #UXDesign",
+  "altText": "A design change log. Export moved to the top bar and overdue amounts in bold are kept with clear reasons. Rounder cards and a new header color are undone because there was no clear reason.",
+  "theme": "ink",
+  "firstComment": null,
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/short17.jpg"
+ },
+ {
+  "id": "short22",
+  "type": "short",
+  "dueAt": "2027-01-08T20:00:00+05:00",
+  "text": "What was the best UX decision your team made this year?\n\nA strong candidate: making \"one primary action per screen\" a rule on every project. It settles more design debates than almost any other guideline.\n\nWhat's yours? Small ones count too.\n\n#UXDesign #UIDesign #ProductDesign",
+  "altText": "A pinned note that reads: One primary action per screen. Below it, a toolbar with a text button, an outline button and one filled button.",
+  "theme": "paper",
+  "firstComment": null,
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/short22.jpg"
+ },
+ {
   "id": "day05",
   "type": "main",
-  "dueAt": "2027-01-08T17:00:00+05:00",
+  "dueAt": "2027-01-09T13:00:00+05:00",
   "text": "This review came from a landing page project with almost no time on the clock.\n\nFast projects go well when three things happen early. Everyone agrees on the one goal of the page before design starts. Progress is shared while there's still time to change direction. And the file stays clean even when the team is rushing.\n\nWhat's the tightest deadline you've shipped a design on, and what made it work?\n\n#LandingPage #WebDesign #UIUX",
   "altText": "A landing page on a tight deadline. Graphic by Daniyal, UI/UX designer",
   "theme": "lime",
@@ -964,11 +984,41 @@
   "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/day05.jpg"
  },
  {
+  "id": "short25",
+  "type": "short",
+  "dueAt": "2027-01-09T17:00:00+05:00",
+  "text": "Planning a redesign for 2027? Start by writing down the three tasks your users do most, and design those first.\n\nEverything else can wait for version two. Redesigns that try to fix every screen at once tend to ship late and change less than they promised.\n\nWhat are the three tasks in your product?\n\n#Redesign #ProductDesign #UXDesign",
+  "altText": "Planning notes titled Redesign 2027. Design first: create an invoice, see what’s overdue, send a payment reminder. Version two: settings, themes, integrations, report exports, custom fields.",
+  "theme": "paper",
+  "firstComment": null,
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/short25.jpg"
+ },
+ {
+  "id": "short21",
+  "type": "short",
+  "dueAt": "2027-01-09T20:00:00+05:00",
+  "text": "A screen is finished when a new user can answer one question without help: what should I do here?\n\nIf the answer takes more than a few seconds, the screen needs work, however good it looks.\n\nThink of the last product you signed up for. Which screen made you stop and wonder what to do next?\n\n#UXDesign #Onboarding #ProductDesign",
+  "altText": "A busy app screen with four filled buttons that all look equally important, and a user with a speech bubble asking: What should I do here?",
+  "theme": "ink",
+  "firstComment": null,
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/short21.jpg"
+ },
+ {
+  "id": "short28",
+  "type": "short",
+  "dueAt": "2027-01-10T17:00:00+05:00",
+  "text": "A question worth asking before every project: who will use this most, and what are they doing right before they open it?\n\nA dashboard checked between meetings needs different decisions than one used for a full afternoon of work. The answer changes more design decisions than any style guide.\n\nWhat are your users usually doing right before they open your product?\n\n#UXResearch #UXDesign #ProductDesign",
+  "altText": "A user profile card for a clinic receptionist: right before, on the phone with a patient; has one free hand and ten seconds; needs to find today’s booking fast. Next to it, a phone with a large search field.",
+  "theme": "paper",
+  "firstComment": null,
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/short28.jpg"
+ },
+ {
   "id": "short30",
   "type": "short",
-  "dueAt": "2027-01-08T20:00:00+05:00",
-  "text": "35 days of design lessons here, 93 posts in total.\n\nThank you to everyone who commented, messaged or shared along the way.\n\nFor next month there are three possible themes: A, before-and-after fixes on sample screens. B, quick UX fixes. C, how a design project runs from start to finish.\n\nWhich one would you read: A, B or C?\n\n#UIUX #ProductDesign #Freelance",
-  "altText": "A large number 93 with a grid of 93 small squares, and three topic options: A before-and-after fixes, B quick UX fixes, C how a design project runs.",
+  "dueAt": "2027-01-10T20:00:00+05:00",
+  "text": "36 days of design lessons here, 98 posts in total.\n\nThank you to everyone who commented, messaged or shared along the way.\n\nFor next month there are three possible themes: A, before-and-after fixes on sample screens. B, quick UX fixes. C, how a design project runs from start to finish.\n\nWhich one would you read: A, B or C?\n\n#UIUX #ProductDesign #Freelance",
+  "altText": "A large number 98 with a grid of 98 small squares, and three topic options: A before-and-after fixes, B quick UX fixes, C how a design project runs.",
   "theme": "ink",
   "firstComment": null,
   "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v3/short30.jpg"

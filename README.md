@@ -1,7 +1,7 @@
 # LinkedIn posts: Daniyal (theniyal)
 
-Post graphics and the posting schedule (Dec 6, 2026 to Jan 8, 2027) for linkedin.com/in/theniyal.
-`posts.json` lists all 93 posts in order with time (Pakistan time, +05:00), caption, image, alt text and background color.
+Post graphics and the posting schedule (Dec 6, 2026 to Jan 10, 2027) for linkedin.com/in/theniyal.
+`posts.json` lists all 98 posts in order with time (Pakistan time, +05:00), caption, image, alt text and background color.
 
 From Dec 12 there are three posts a day at 1:00 PM, 5:00 PM and 8:00 PM Pakistan time
 (8 AM, 12 PM and 3 PM London; 3 AM, 7 AM and 10 AM US Eastern).
@@ -10,6 +10,11 @@ and 2:00 AM was the weakest slot, so 1:00 PM (the best slot before Dec 9) came b
 Native polls keep the times they were scheduled for on LinkedIn, and the Buffer posts on those days are placed around them.
 Christmas Day and New Year's Day have one post each.
 Backgrounds rotate lime, black and white so no two posts in a row share a color. Entries marked "native" are LinkedIn polls scheduled directly on LinkedIn, not through Buffer.
+Polls run at most once a week (Dec 17: last poll is n17 on Dec 24, 8:00 PM Pakistan time).
+
+## Shareable tech and design posts (Dec 17)
+- Five posts (`viral01` to `viral05`) on button states, AI dashboards, cancel flows, spacing scales and pricing tables, at 5:00 PM on Dec 21, 24, 27, 30 and 31.
+- The five short posts they replaced, and the r04 review, moved to Jan 6 to 10. The recap post stays last, on Jan 10.
 Current graphics are in `images/v3/`.
 
 

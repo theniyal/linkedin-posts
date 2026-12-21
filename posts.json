@@ -476,7 +476,7 @@
     "type": "main",
     "dueAt": "2026-12-22T17:00:00+05:00",
     "text": "Most redesigns don't grow out of control because of design. They grow because nobody set rules on day one.\n\nFive rules worth agreeing on in the first call of any redesign:\n\n1. No invented features. New features are a product decision.\n2. No dropped data. If users relied on it, it stays.\n3. Work inside the brand's colors and fonts.\n4. Every change comes with a written reason.\n5. Mobile gets its own layout and navigation.\n\nThey keep a redesign from quietly turning into a rebuild.\n\nWhich of these would be hardest to keep on your current project?\n\n#ProductDesign #UIUX #UXDesign",
-    "altText": "Five rules I set on every redesign. Graphic by Daniyal, UI/UX designer",
+    "altText": "A list titled Redesign rules with five switched-on toggles: don't invent new features, don't drop existing data, stay inside the brand, write a reason for every change, give mobile its own layout.",
     "theme": "ink",
     "firstComment": null,
     "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/day11.jpg"

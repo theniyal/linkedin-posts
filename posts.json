@@ -1409,5 +1409,194 @@
   "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj43.jpg",
   "altText": "Two notifications. A says You have three new messages and twelve tasks due in the next five days. B says 3 new messages and 12 tasks due in the next 5 days, with the numbers in bold.",
   "firstComment": null
+ },
+ {
+  "id": "lj44",
+  "type": "tip",
+  "dueAt": "2027-01-25T13:00:00+05:00",
+  "text": "A spinner that says \"Loading...\" for 40 seconds leaves people wondering whether it's stuck, whether they can leave, and how long it will take.\n\nFor anything longer than a few seconds, say what's happening, show progress, and estimate the time left. If people can leave and come back, tell them, and send a notification when it's done.\n\nWhat's the longest wait in your product?\n\n#UXDesign #ProductDesign #SaaS",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj44.jpg",
+  "altText": "Two import screens. A shows a spinner and Loading. B shows Importing 240 contacts with a progress bar at 149 of 240, about 30 seconds left, and a note that people can leave the page and get an email when it is done.",
+  "firstComment": null
+ },
+ {
+  "id": "lj45",
+  "type": "tip",
+  "dueAt": "2027-01-25T17:00:00+05:00",
+  "text": "Changing one number shouldn't mean opening a full edit page with twelve fields, saving, and finding the way back to the list.\n\nFor quick changes, let people click the value and edit it right there, with Enter to save and Escape to cancel. Keep the full edit page for big changes. It saves a few clicks every time, and those add up fast in tools people use all day.\n\nWhich value in your product do people change most often?\n\n#SaaS #UXDesign #ProductDesign",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj45.jpg",
+  "altText": "Two table rows for Northwind. A has an Edit button that opens a new page with 12 fields. B shows the amount turned into an input with $1,450 typed and confirm and cancel buttons in place.",
+  "firstComment": null
+ },
+ {
+  "id": "lj46",
+  "type": "tip",
+  "dueAt": "2027-01-25T20:00:00+05:00",
+  "text": "A visitor in Berlin sees \"$49 a month\" and starts wondering: is tax included, what will the bank charge to convert it, what will the statement say?\n\nShowing the price in their own currency, with tax included where that's the local norm, removes those questions before they turn into a closed tab. Add a small switcher for people who want something else.\n\nWhere do most of your visitors come from?\n\n#PricingPage #SaaS #Ecommerce",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj46.jpg",
+  "altText": "Two pricing cards for a visitor in Berlin. A shows $49 per month with questions about tax and conversion fees. B shows €45 per month, VAT included, with an EUR currency switcher.",
+  "firstComment": null
+ },
+ {
+  "id": "lj47",
+  "type": "tip",
+  "dueAt": "2027-01-26T13:00:00+05:00",
+  "text": "\"Save 20%\" asks people to do maths before they decide. Many won't.\n\n\"Save $118 a year\" is the same offer, but it's a number people can picture and compare with what they'd spend it on. Show the monthly equivalent and the amount billed once a year, so nobody is surprised by the charge.\n\nHow does your pricing page show the yearly discount?\n\n#PricingPage #SaaS #ConversionRate",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj47.jpg",
+  "altText": "Two pricing cards with Yearly selected, showing $39 per month billed $470 once a year. A has a Save 20% badge. B has a Save $118 a year badge.",
+  "firstComment": null
+ },
+ {
+  "id": "lj48",
+  "type": "tip",
+  "dueAt": "2027-01-26T17:00:00+05:00",
+  "text": "When every bar in a chart has its own color, the chart looks lively but says nothing in particular.\n\nMake everything grey, then color the one bar, line or number that carries the message, and add a short label explaining it. People get the point in a second, and the rest of the data is still there for anyone who wants to look closer.\n\nWhat's the one thing your main chart should say?\n\n#DataVisualization #DashboardDesign #Analytics",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj48.jpg",
+  "altText": "Two bar charts of monthly revenue from October to March. A uses a different color for every bar. B makes all bars grey except December in lime, labeled new pricing, plus 48 percent.",
+  "firstComment": null
+ },
+ {
+  "id": "lj49",
+  "type": "tip",
+  "dueAt": "2027-01-26T20:00:00+05:00",
+  "text": "When someone clicks into a search box, they often want something they've looked for before.\n\nShowing recent searches and a few popular ones the moment the box gets focus turns many searches into a single tap. Let people clear their history, and keep the list short.\n\nWhat do people search for most in your product?\n\n#SearchUX #UXDesign #SaaS",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj49.jpg",
+  "altText": "Two focused search boxes. A shows an empty dropdown. B shows Recent searches, Invoice 2041 and Northwind, and Popular searches, VAT report and Payroll run.",
+  "firstComment": null
+ },
+ {
+  "id": "lj50",
+  "type": "tip",
+  "dueAt": "2027-01-27T13:00:00+05:00",
+  "text": "Seven fields in one list look like a wall. The same seven fields in three short groups, contact, company and billing, look like three small tasks.\n\nGroup related fields under a clear heading, with a bit more space between groups than between fields. People can see the structure at a glance, and it's easier to spot what's missing.\n\nWhich form in your product would benefit from headings?\n\n#FormDesign #UXDesign #UIDesign",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj50.jpg",
+  "altText": "Two forms with the same seven fields. A is one long list. B groups them under Contact details, Company and Billing headings.",
+  "firstComment": null
+ },
+ {
+  "id": "lj51",
+  "type": "tip",
+  "dueAt": "2027-01-27T17:00:00+05:00",
+  "text": "Actions that only appear when the mouse hovers over a row, like rename, duplicate and delete, work fine on a laptop. On a phone they simply never show up.\n\nA small menu button that's always visible works with a tap and with a mouse. It takes a little space, and it saves people from hunting for actions that are there but invisible.\n\nDoes your product hide any actions behind hover?\n\n#MobileDesign #UXDesign #ResponsiveDesign",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj51.jpg",
+  "altText": "Two phone lists of documents. A has no visible actions because they only appear on hover. B has a menu button on each row, with Rename, Duplicate and Delete open on the first.",
+  "firstComment": null
+ },
+ {
+  "id": "lj52",
+  "type": "tip",
+  "dueAt": "2027-01-27T20:00:00+05:00",
+  "text": "\"Solutions, Platform, Resources, Company\" is how a company sees itself. Customers arrive thinking \"invoicing\", \"payroll\" and \"how much does it cost\".\n\nNavigation labels that match what people came for get them to the right page on the first click. Support tickets and sales calls are a good place to find the exact words they use.\n\nWhat are the labels in your top menu right now?\n\n#WebDesign #UXWriting #InformationArchitecture",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj52.jpg",
+  "altText": "Two website headers for Ledgerly. A has Solutions, Platform, Resources and Company. B has Invoicing, Payroll, Pricing and Help.",
+  "firstComment": null
+ },
+ {
+  "id": "lj53",
+  "type": "tip",
+  "dueAt": "2027-01-28T13:00:00+05:00",
+  "text": "Icons collected from three different sets make a product feel stitched together, even if nobody can say exactly why: one is filled, one is thin, one has square corners.\n\nPick one icon set and stick to its rules: the same grid, stroke weight, corner style and fill. When an icon is missing, draw it to match or choose a set that has it.\n\nHow many icon sets does your product use?\n\n#DesignSystems #IconDesign #UIDesign",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj53.jpg",
+  "altText": "Two rows of six icons. A mixes filled and outline icons with different stroke weights, corner styles and sizes. B shows the same six icons in one consistent outline style.",
+  "firstComment": null
+ },
+ {
+  "id": "lj54",
+  "type": "tip",
+  "dueAt": "2027-01-28T17:00:00+05:00",
+  "text": "\"Tuesday at 3:00 PM\" is clear until people in different cities read it. Then someone joins an hour early, or misses the call.\n\nShow times in the reader's own time zone, say which zone that is, and add the other person's time when it helps. It's one line of text and it prevents a lot of awkward apologies.\n\nDoes your product show times in the user's time zone?\n\n#UXDesign #ProductDesign #RemoteWork",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj54.jpg",
+  "altText": "Two meeting invitations for a design review. A says Tue 14 Jan, 3:00 PM. B says 3:00 PM your time, Lahore, and adds that it is 10:00 AM in London for Omar.",
+  "firstComment": null
+ },
+ {
+  "id": "lj55",
+  "type": "tip",
+  "dueAt": "2027-01-28T20:00:00+05:00",
+  "text": "Being asked to create an account before paying is one of the most common reasons people abandon a checkout. They came to buy one thing, not to sign up.\n\nOffer guest checkout first and sign in second. After the purchase, offer to save their details with one click. Many people say yes at that point, because they've already got what they wanted.\n\nDoes your store require an account to buy?\n\n#Ecommerce #Checkout #ConversionRate",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj55.jpg",
+  "altText": "Two checkout steps. A says Create an account to continue, with email, password and confirm password fields. B offers Continue as guest first, Sign in second, and a note about saving details after paying.",
+  "firstComment": null
+ },
+ {
+  "id": "lj56",
+  "type": "tip",
+  "dueAt": "2027-01-29T13:00:00+05:00",
+  "text": "On mobile checkouts, the order summary often collapses to save space, and the total goes with it. People reach the payment step without seeing how much they're about to pay.\n\nKeep the total visible in the collapsed summary, and put the amount on the Pay button too. People pay with more confidence when the number is never out of sight.\n\nCan people see the total on every step of your mobile checkout?\n\n#Ecommerce #MobileDesign #Checkout",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj56.jpg",
+  "altText": "Two phone payment screens. A has a collapsed order summary with no total and a Pay now button. B shows the total of $107.78 in the collapsed summary and a Pay $107.78 button.",
+  "firstComment": null
+ },
+ {
+  "id": "lj57",
+  "type": "tip",
+  "dueAt": "2027-01-29T17:00:00+05:00",
+  "text": "Clicking \"Copy\" and seeing nothing change leaves people unsure, so they click again, paste to check, or copy it manually.\n\nA button that changes to \"Copied\" with a check for two seconds removes the doubt. The same goes for any action without a visible result: saved, added, sent, followed. Small feedback makes a product feel solid.\n\nWhich small action in your product gives no feedback?\n\n#UXDesign #Microinteractions #ProductDesign",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj57.jpg",
+  "altText": "Two invite link fields. A has a Copy button that does not change. B shows the button changed to Copied with a check, switching back after 2 seconds.",
+  "firstComment": null
+ },
+ {
+  "id": "lj58",
+  "type": "tip",
+  "dueAt": "2027-01-29T20:00:00+05:00",
+  "text": "Plenty of visitors arrive straight on a product page from search or an ad. With only a back button, they have no idea where they are or what else the store has.\n\nA breadcrumb trail like Home, Men, Shoes, Running shows where the page lives and gives one click access to the wider category. It's small, cheap and helps search engines too.\n\nHow do people move from a product page to similar products on your site?\n\n#Ecommerce #WebDesign #UXDesign",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj58.jpg",
+  "altText": "Two product pages for Trail runner 4. A has no navigation context. B shows breadcrumbs: Home, Men, Shoes, Running, Trail runner 4.",
+  "firstComment": null
+ },
+ {
+  "id": "lj59",
+  "type": "tip",
+  "dueAt": "2027-01-30T13:00:00+05:00",
+  "text": "A new account usually opens on an empty dashboard: $0, 0 invoices, no data yet. It's hard to imagine how the product helps when there's nothing to look at.\n\nSample data, clearly labeled and easy to clear, shows what the dashboard will look like once it's in use. People understand the value before doing any setup work.\n\nWhat does a brand new account in your product look like?\n\n#Onboarding #SaaS #DashboardDesign",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj59.jpg",
+  "altText": "Two new account dashboards. A shows $0, 0 invoices, 0 overdue and No data yet. B shows sample data with $24,860 revenue and a chart, under a banner saying This is sample data with a Clear it link.",
+  "firstComment": null
+ },
+ {
+  "id": "lj60",
+  "type": "tip",
+  "dueAt": "2027-01-30T17:00:00+05:00",
+  "text": "In a wide table, scrolling right to see later months pushes the client names off screen. People end up reading numbers without knowing whose they are.\n\nFreezing the first column keeps every row labeled while the rest scrolls, on desktop and especially on mobile. A soft shadow on its edge shows that the table continues.\n\nDo the wide tables in your product keep their labels in view?\n\n#DashboardDesign #UXDesign #SaaS",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj60.jpg",
+  "altText": "Two wide tables scrolled to March, April and May. In A the client names have scrolled away. In B the Client column stays frozen on the left.",
+  "firstComment": null
+ },
+ {
+  "id": "lj61",
+  "type": "tip",
+  "dueAt": "2027-01-30T20:00:00+05:00",
+  "text": "Writing a careful bio, pressing Save, and only then hearing \"must be under 160 characters\" means starting the editing all over again.\n\nA character counter while typing lets people shape their text as they go. Make it stand out as the limit gets close, and say how many characters are left rather than only how many are used.\n\nWhich field in your product has a hidden limit?\n\n#FormDesign #UXDesign #UXWriting",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj61.jpg",
+  "altText": "Two bio fields. A shows an error after saving that the bio must be under 160 characters. B shows a live counter at 148 of 160 with 12 characters left.",
+  "firstComment": null
+ },
+ {
+  "id": "lj62",
+  "type": "tip",
+  "dueAt": "2027-01-31T13:00:00+05:00",
+  "text": "Asking for a phone number with no explanation makes people wonder whether sales calls are coming. Some leave, some type a fake number.\n\nOne short line under the label, like \"only for the courier on delivery day\", answers the doubt right where it appears. It works for date of birth, company size and anything else people might hesitate to share.\n\nWhich field in your forms makes people hesitate?\n\n#FormDesign #UXDesign #Trust",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj62.jpg",
+  "altText": "Two delivery forms with a phone number field. A has no explanation. B adds a line saying it is only for the courier on delivery day and never for marketing.",
+  "firstComment": null
+ },
+ {
+  "id": "lj63",
+  "type": "tip",
+  "dueAt": "2027-01-31T17:00:00+05:00",
+  "text": "Two people editing the same plan without knowing it is how changes get lost and decisions get made twice.\n\nSmall signs of presence fix most of it: avatars of who's in the document, a named cursor where each person is working, and highlights on what they're selecting. People coordinate naturally when they can see each other.\n\nDoes your product show when teammates are working on the same thing?\n\n#ProductDesign #SaaS #Collaboration",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj63.jpg",
+  "altText": "A shared document called Q1 launch plan with three avatars and 3 editing at the top, and named cursors for Omar and Maya in the text.",
+  "firstComment": null
+ },
+ {
+  "id": "lj64",
+  "type": "tip",
+  "dueAt": "2027-01-31T20:00:00+05:00",
+  "text": "\"2027-01-14T09:42:17Z\" is how a database stores time. Nobody reads it that way.\n\nIn activity feeds and lists, relative times like \"2 hours ago\" and \"yesterday\" are faster to understand. Keep the exact date and time on hover for when it matters, and switch to full dates once things are more than a week old.\n\nHow does your product show when things happened?\n\n#UXWriting #UXDesign #ProductDesign",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj64.jpg",
+  "altText": "Two activity feeds. A shows raw timestamps like 2027-01-14T09:42:17Z. B shows 2 hours ago with a tooltip of Tue 14 Jan, 9:42 AM, and Yesterday.",
+  "firstComment": null
  }
 ]

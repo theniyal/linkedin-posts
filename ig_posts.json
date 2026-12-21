@@ -350,7 +350,7 @@
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig32-06.jpg",
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig32-07.jpg"
   ],
-  "caption": "Every state a tab bar needs, one per slide.\n\nTabs are navigation, so their main job is to answer \"where am I?\" at a glance. That means one clearly selected tab, hover feedback, a focus ring for keyboard users, and a reason when a tab is disabled.\n\nOne more rule: tab labels should be short nouns, and the content below should change without reloading the page.\n\n#uidesign #designsystem #uxdesign #navigation #figma #accessibility #uitips #productdesign",
+  "caption": "Every state a tab bar needs, one per slide.\n\nTabs are navigation, so their main job is to show people where they are at a glance. That means one clearly selected tab, hover feedback, a focus ring for keyboard users, and a reason when a tab is disabled.\n\nOne more rule: tab labels should be short nouns, and the content below should change without reloading the page.\n\n#uidesign #designsystem #uxdesign #navigation #figma #accessibility #uitips #productdesign",
   "altText": "Carousel showing five tab bar states: default, hover, selected, focus and disabled with a reason, plus a summary slide."
  },
  {
@@ -430,7 +430,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig40-01.jpg"
   ],
-  "caption": "Breakpoints worth designing for, in real screen widths.\n\n360 for smaller Android phones, around 390 for recent iPhones, 768 for tablets in portrait, 1024 for small laptops and tablets in landscape, 1280 for most laptops, and 1440 for large screens, where the content width should stop growing.\n\nDesign the layout so it works between these widths too, not just at them.\n\nSave this for your next responsive project.\n\n#responsivedesign #webdesign #uidesign #breakpoints #figma #frontend #uxdesign #designtips",
+  "caption": "Breakpoints worth designing for, in actual screen widths.\n\n360 for smaller Android phones, around 390 for recent iPhones, 768 for tablets in portrait, 1024 for small laptops and tablets in landscape, 1280 for most laptops, and 1440 for large screens, where the content width should stop growing.\n\nDesign the layout so it works between these widths too, not just at them.\n\nSave this for your next responsive project.\n\n#responsivedesign #webdesign #uidesign #breakpoints #figma #frontend #uxdesign #designtips",
   "altText": "Cheat sheet of breakpoints: 360, 390, 768, 1024, 1280 and 1440, with the devices each one covers."
  },
  {
@@ -457,7 +457,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig42-01.jpg"
   ],
-  "caption": "A list of orders is loading. Spinner or skeleton?\n\nComment A or B before reading on.\n\nB for content like lists, feeds and dashboards. A skeleton shows the shape of what's coming, so the page feels faster and nothing jumps when the data arrives. Spinners still make sense for short actions, like saving or submitting.\n\nMatch the skeleton to the real layout, or it causes the same jump it was meant to prevent.\n\n#uxdesign #uidesign #loadingstate #skeletonscreen #productdesign #webapp #designtips #frontend",
+  "caption": "A list of orders is loading. Spinner or skeleton?\n\nComment A or B before reading on.\n\nB for content like lists, feeds and dashboards. A skeleton shows the shape of what's coming, so the page feels faster and nothing jumps when the data arrives. Spinners still make sense for short actions, like saving or submitting.\n\nMatch the skeleton to the actual layout, or it causes the same jump it was meant to prevent.\n\n#uxdesign #uidesign #loadingstate #skeletonscreen #productdesign #webapp #designtips #frontend",
   "altText": "Two loading states for an orders list. A shows a single spinner. B shows a skeleton of four list rows."
  }
 ]

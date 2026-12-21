@@ -922,5 +922,244 @@
   ],
   "caption": "An inbox icon with lots of unread messages. How should the badge look?\n\nComment A or B before reading on.\n\nB. Past 99, the exact number stops being useful in a badge, and a long number covers the icon and breaks the layout. \"99+\" says \"a lot\" in a fixed width. The exact count can live inside the inbox, where there is room for it.\n\nFor some apps, a simple dot is enough.\n\n#uidesign #mobiledesign #uxdesign #notifications #appdesign #designtips #uitips #productdesign",
   "altText": "Two inbox icons. A has a wide red badge reading 1,284 that covers the icon. B has a compact red badge reading 99 plus."
+ },
+ {
+  "id": "ig85",
+  "dueAt": "2027-01-19T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig85-01.jpg"
+  ],
+  "caption": "Icon stroke weight by size.\n\nAbout 1.5 for 16px icons, 1.75 at 20px, 2 at 24px, and 2 to 2.5 for anything 32px and bigger. Thin strokes on big icons look fragile, and thick strokes on small icons fill in and turn into blobs.\n\nThe easy check: an icon should look about as bold as the text next to it.\n\n#icondesign #uidesign #designsystem #figma #uxdesign #iconography #designtips #uitips",
+  "altText": "Cheat sheet of icon stroke weights: 1.5 for 16px, 1.75 for 20px, 2 for 24px, 2 to 2.5 for 32px and up."
+ },
+ {
+  "id": "ig86",
+  "dueAt": "2027-01-19T17:00:00+05:00",
+  "kind": "carousel",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig86-01.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig86-02.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig86-03.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig86-04.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig86-05.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig86-06.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig86-07.jpg"
+  ],
+  "caption": "Every state an accordion needs, one per slide.\n\nAccordions are great for FAQs and long settings, where people only need one or two answers. They are a poor fit for content everyone needs, because hidden text often goes unread.\n\nWrite each row as the question people actually ask, and make the whole row clickable, not just the chevron.\n\n#uidesign #designsystem #uxdesign #figma #webdesign #faq #uitips #productdesign",
+  "altText": "Carousel showing five accordion states for a shipping FAQ: collapsed, hover, expanded with the answer, focus and disabled, plus a summary slide."
+ },
+ {
+  "id": "ig87",
+  "dueAt": "2027-01-19T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig87-01.jpg"
+  ],
+  "caption": "A text editor with five formatting tools. Which toolbar is faster to learn?\n\nComment A or B before reading on.\n\nB. Only a handful of icons are understood everywhere, like search and close. Most others need a guess or a hover. Short labels remove the guessing, and they help people find a tool by reading instead of scanning shapes.\n\nIcon only toolbars can work for experts, but give every icon a tooltip and an accessible name.\n\n#uidesign #uxdesign #icons #usability #productdesign #saas #designtips #accessibility",
+  "altText": "Two editor toolbars. A shows five icons only. B shows the same icons with labels: Bold, Link, Image, List and Quote."
+ },
+ {
+  "id": "ig88",
+  "dueAt": "2027-01-20T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig88-01.jpg"
+  ],
+  "caption": "Dark mode elevation: higher surfaces get lighter.\n\nShadows barely show on dark backgrounds, so elevation is shown with lighter greys instead. Start with a dark grey like #121212 rather than pure black, then add a little white for each layer: about 5 percent for cards, 9 for app bars, 12 for menus and 16 for dialogs.\n\nThese steps come from Material Design and keep dark interfaces easy to read.\n\n#darkmode #uidesign #materialdesign #designsystem #darkui #figma #uxdesign #designtips",
+  "altText": "Cheat sheet of dark mode elevation colors: background #121212, cards #1E1E1E, app bars #272727, menus #2E2E2E, dialogs #383838."
+ },
+ {
+  "id": "ig89",
+  "dueAt": "2027-01-20T17:00:00+05:00",
+  "kind": "palette",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig89-01.jpg"
+  ],
+  "caption": "Midnight Gold: a five color palette for finance, luxury and hospitality brands.\n\nA blue black midnight and a soft onyx for backgrounds, a deep gold for actions, champagne for highlights, and a warm ivory for text. Gold reads as premium when it's used sparingly, so keep it for the one thing that matters on each screen.\n\nEvery text pairing is contrast checked. Save it for your next brand.\n\n#colorpalette #branding #uidesign #luxurybranding #fintech #darkui #designresources #figma",
+  "altText": "Bento grid of the Midnight Gold palette: Midnight, Onyx, Gold, Champagne and Ivory with hex codes, a type sample, a small card using the colors, and contrast checks."
+ },
+ {
+  "id": "ig90",
+  "dueAt": "2027-01-20T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig90-01.jpg"
+  ],
+  "caption": "A checkout step with three shipping options. Dropdown or radio buttons?\n\nComment A or B before reading on.\n\nB. With only a few options, radios show every choice, price and delivery time at once, so people can compare without opening anything. A dropdown hides the alternatives, and some people never see that express or pickup exist.\n\nSwitch to a dropdown when the list grows past six or seven options.\n\n#formdesign #checkout #uxdesign #uidesign #ecommerce #usability #productdesign #designtips",
+  "altText": "Two shipping pickers. A is a dropdown showing Standard $4.99. B shows three radio options with delivery times and prices: Standard, Express and Pickup."
+ },
+ {
+  "id": "ig91",
+  "dueAt": "2027-01-21T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig91-01.jpg"
+  ],
+  "caption": "Which image format to use, and when.\n\nSVG for icons, logos and simple illustrations, because they stay sharp at any size. PNG for screenshots and anything with transparency. JPG for photos when compatibility matters. WebP and AVIF for photos on websites, where they make files noticeably smaller at the same quality.\n\nSmaller images load faster, and faster pages keep more visitors.\n\n#webdesign #graphicdesign #frontend #webperformance #uidesign #designtips #imageoptimization #figma",
+  "altText": "Cheat sheet of image formats: SVG for icons and logos, PNG for screenshots and transparency, JPG for photos, WebP for web photos, AVIF for big hero images."
+ },
+ {
+  "id": "ig92",
+  "dueAt": "2027-01-21T17:00:00+05:00",
+  "kind": "carousel",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig92-01.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig92-02.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig92-03.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig92-04.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig92-05.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig92-06.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig92-07.jpg"
+  ],
+  "caption": "Every state a tooltip needs, one per slide.\n\nTooltips are for short labels and hints, mostly on icon buttons. Show them on hover after a short delay and on keyboard focus, flip them when they hit the edge of the screen, and keep them to one short line.\n\nOne rule above all: never put something people need in a tooltip. Phones have no hover.\n\n#uidesign #designsystem #uxdesign #figma #accessibility #tooltips #uitips #productdesign",
+  "altText": "Carousel showing five tooltip states: trigger button, on hover, on keyboard focus, flipped near the screen edge, and a long text example that should be a popover, plus a summary slide."
+ },
+ {
+  "id": "ig93",
+  "dueAt": "2027-01-21T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig93-01.jpg"
+  ],
+  "caption": "A website with five main pages. Should the menu be visible on desktop?\n\nComment A or B before reading on.\n\nB. On a wide screen there is room for the links, and visible navigation tells people what the site offers before they click anything. Hiding it behind a menu icon on desktop adds a step and makes key pages like Pricing easy to miss.\n\nSave the menu icon for small screens, where space is tight.\n\n#webdesign #uxdesign #navigation #uidesign #landingpage #usability #designtips #saas",
+  "altText": "Two desktop headers for a site called Lumen. A shows only a menu icon. B shows Product, Pricing, Customers and Docs links and a Sign up button."
+ },
+ {
+  "id": "ig94",
+  "dueAt": "2027-01-22T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig94-01.jpg"
+  ],
+  "caption": "App icon and favicon sizes to export.\n\nFavicon: 32 by 32, plus an SVG version for sharp browser tabs. Apple touch icon: 180 by 180 for when someone saves your site to an iPhone home screen. Web apps on Android: 192 and 512. Google Play: 512 by 512. App Store: 1024 by 1024, with no transparency.\n\nDesign the icon at the largest size, then check it at 32. Fine details disappear first.\n\n#appicon #favicon #uidesign #branding #appdesign #webdesign #designtips #logodesign",
+  "altText": "Cheat sheet of icon sizes: favicon 32 by 32, Apple touch icon 180 by 180, Android and web app 192 and 512, Google Play 512 by 512, App Store 1024 by 1024."
+ },
+ {
+  "id": "ig95",
+  "dueAt": "2027-01-22T17:00:00+05:00",
+  "kind": "palette",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig95-01.jpg"
+  ],
+  "caption": "Cherry Cola: a five color palette for food, drinks and entertainment brands.\n\nA deep cola brown and a dark syrup for backgrounds, cherry red for actions, a soft blush for highlights, and a creamy foam white for text. Red builds energy and appetite, so it suits ordering, events and nightlife.\n\nEvery text pairing is contrast checked. Save it for your next brand.\n\n#colorpalette #branding #uidesign #foodapp #restaurantbranding #darkui #designresources #figma",
+  "altText": "Bento grid of the Cherry Cola palette: Cola, Syrup, Cherry, Blush and Foam with hex codes, a type sample, a small card using the colors, and contrast checks."
+ },
+ {
+  "id": "ig96",
+  "dueAt": "2027-01-22T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig96-01.jpg"
+  ],
+  "caption": "An online store with 4,000 products. Search icon or a visible search bar?\n\nComment A or B before reading on.\n\nB. In big catalogs, many people go straight to search, and those visitors often buy more. A visible bar invites them in, and the placeholder can even say how much there is to find. A small icon is easy to miss and adds a tap.\n\nSmall stores with a dozen products can get away with the icon.\n\n#ecommerce #uxdesign #searchux #webdesign #uidesign #conversion #shopify #designtips",
+  "altText": "Two store headers for Northwind. A has a small search icon next to the bag. B has a wide search bar that says Search 4,000 products."
+ },
+ {
+  "id": "ig97",
+  "dueAt": "2027-01-23T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig97-01.jpg"
+  ],
+  "caption": "Font sizes that stay readable on screens.\n\nBody text: 16 on mobile, which also stops iPhones zooming into form fields, and 16 to 18 on desktop. Secondary text: around 14. Captions and labels: 12 at the very smallest. Buttons: 14 to 16.\n\nIf you catch yourself going below 12 to fit something in, the layout needs to change, not the text.\n\n#typography #uidesign #accessibility #mobiledesign #webdesign #readability #designtips #figma",
+  "altText": "Cheat sheet of minimum font sizes: 16 for body on mobile, 16 to 18 for body on desktop, 14 for secondary text, 12 for captions and labels, 14 to 16 for buttons."
+ },
+ {
+  "id": "ig98",
+  "dueAt": "2027-01-23T17:00:00+05:00",
+  "kind": "carousel",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig98-01.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig98-02.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig98-03.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig98-04.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig98-05.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig98-06.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig98-07.jpg"
+  ],
+  "caption": "Every state pagination needs, one per slide.\n\nDefault, hover, current page, the first page and lots of pages. The details that matter: words next to the arrows, big enough tap targets, a faded but fixed Previous button on page 1, and dots when there are too many pages to show.\n\nAlways keep the first and last page visible, so people know how much there is.\n\n#uidesign #designsystem #uxdesign #figma #webdesign #pagination #uitips #productdesign",
+  "altText": "Carousel showing five pagination states: default, hover, current page, first page with Previous faded, and many pages with ellipses, plus a summary slide."
+ },
+ {
+  "id": "ig99",
+  "dueAt": "2027-01-23T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig99-01.jpg"
+  ],
+  "caption": "The last step of a sign up form. Ask people to type their email twice, or show it back?\n\nComment A or B before reading on.\n\nB. A confirm field adds work for everyone and catches little, because most people copy and paste the first field, typo included. Showing the address back on the next screen, with an easy way to change it, catches the mistake at the moment people can see it.\n\nOne field, one clear check.\n\n#formdesign #signup #uxdesign #uidesign #onboarding #usability #productdesign #designtips",
+  "altText": "Two sign up steps. A has Email and Confirm email fields. B shows Check your inbox, we sent a link to sara@studio.co, with a Wrong email? Change it link."
+ },
+ {
+  "id": "ig100",
+  "dueAt": "2027-01-24T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig100-01.jpg"
+  ],
+  "caption": "A focus ring people can actually see.\n\n2 to 3 pixels wide, with a 2 pixel gap from the element so it never blends into the edge, at least 3 to 1 contrast against the background, and the same style on every button, link and field.\n\nRemoving the browser's focus outline without a replacement makes the product unusable for anyone navigating with a keyboard.\n\n#accessibility #a11y #uidesign #webdesign #frontend #designsystem #wcag #designtips",
+  "altText": "Cheat sheet of focus ring specs: 2 to 3px wide, 2px offset, at least 3 to 1 contrast, one consistent style, and never removed without a replacement."
+ },
+ {
+  "id": "ig101",
+  "dueAt": "2027-01-24T17:00:00+05:00",
+  "kind": "carousel",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig101-01.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig101-02.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig101-03.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig101-04.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig101-05.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig101-06.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig101-07.jpg"
+  ],
+  "caption": "Every kind of toast to design, one per slide.\n\nInfo, success, warning, error and toasts with an Undo action. Give each type its own icon as well as its own color, so it reads without relying on color alone, and say something specific: \"Invoice sent to Northwind\" beats \"Success!\".\n\nErrors should stay until closed, and Undo toasts need enough time to react.\n\n#uidesign #designsystem #uxdesign #figma #notifications #microcopy #uitips #productdesign",
+  "altText": "Carousel showing five toast types: info, success, warning, error with Retry, and a toast with Undo, plus a summary slide."
+ },
+ {
+  "id": "ig102",
+  "dueAt": "2027-01-24T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig102-01.jpg"
+  ],
+  "caption": "The payment step of a checkout. How big should the discount code field be?\n\nComment A or B before reading on.\n\nB. A big empty discount field tells everyone without a code that they might be overpaying. Some leave to search for one and never come back. A small \"Have a discount code?\" link is still easy to spot for people who have a code, without sending everyone else away.\n\nIf you run a sale, apply it automatically instead.\n\n#ecommerce #checkout #uxdesign #conversion #uidesign #shopify #productdesign #designtips",
+  "altText": "Two payment steps for an $86 order. A shows a full Discount code field with an Apply button. B shows a small Have a discount code link above the Pay button."
+ },
+ {
+  "id": "ig103",
+  "dueAt": "2027-01-25T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig103-01.jpg"
+  ],
+  "caption": "Email design specs worth remembering.\n\nKeep the layout 600 to 640 wide so it fits every inbox. Body text at 14 to 16. Buttons built in HTML, about 44 tall, so they work when images are blocked. Alt text on every image, and no important text baked into images. And always check dark mode, where logos and colors can change.\n\nTest in Gmail, Outlook and Apple Mail before sending.\n\n#emaildesign #emailmarketing #klaviyo #newsletter #uidesign #marketing #designtips #html",
+  "altText": "Cheat sheet of email design specs: 600 to 640 wide, body text 14 to 16, HTML buttons 44 tall, alt text on every image, and a dark mode check."
+ },
+ {
+  "id": "ig104",
+  "dueAt": "2027-01-25T17:00:00+05:00",
+  "kind": "carousel",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig104-01.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig104-02.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig104-03.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig104-04.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig104-05.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig104-06.jpg"
+  ],
+  "caption": "Every state a progress stepper needs, one per slide.\n\nStarting, in progress, an error in an earlier step, and complete. Show every step from the start, with short names, so people know how long the task is.\n\nIf a step has a problem, flag it in the stepper with a short reason, and let people jump back to it directly.\n\n#uidesign #designsystem #uxdesign #checkout #onboarding #figma #uitips #productdesign",
+  "altText": "Carousel showing four progress stepper states for Details, Address, Payment and Review: starting, in progress, an error on Address saying postcode missing, and complete, plus a summary slide."
+ },
+ {
+  "id": "ig105",
+  "dueAt": "2027-01-25T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig105-01.jpg"
+  ],
+  "caption": "Sorting a list of products. Which sort button is clearer?\n\nComment A or B before reading on.\n\nB. \"Sort\" alone hides the current order, so people can't tell whether they're looking at the newest, the cheapest or the most popular items. Showing the current choice in the button answers that and still opens the same menu.\n\nThe same idea works for filters: show what's applied, not just the word \"Filter\".\n\n#ecommerce #uxdesign #uidesign #productdesign #usability #webdesign #designtips #shopify",
+  "altText": "Two sort controls next to 124 products. A is a button that only says Sort. B says Sort: Newest first."
  }
 ]

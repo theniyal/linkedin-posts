@@ -1,233 +1,463 @@
 [
-  {
-    "id": "ig01",
-    "dueAt": "2026-12-22T13:00:00+05:00",
-    "kind": "cheat",
-    "images": [
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig01-01.jpg"
-    ],
-    "caption": "Six corner radius values that cover almost every component.\n\nWhen every card, button and input picks its own radius, a product starts to feel slightly off without anyone knowing why. A small scale fixes it: 4 for tags and checkboxes, 8 for buttons and inputs, 12 for cards, 16 for sheets, 24 for modals, and fully rounded for pills and avatars.\n\nOne extra rule: an element inside a card gets a smaller radius than the card itself, or the corners look uneven.\n\nSave this for your next design system.\n\n#uidesign #designsystem #figma #uxdesign #uitips #productdesign #webdesign #designtips",
-    "altText": "A cheat sheet of six border radius values, 4, 8, 12, 16, 24 and fully rounded, each with a sample square and where to use it."
-  },
-  {
-    "id": "ig02",
-    "dueAt": "2026-12-22T17:00:00+05:00",
-    "kind": "carousel",
-    "images": [
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig02-01.jpg",
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig02-02.jpg",
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig02-03.jpg",
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig02-04.jpg",
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig02-05.jpg",
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig02-06.jpg",
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig02-07.jpg",
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig02-08.jpg",
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig02-09.jpg"
-    ],
-    "caption": "Every state a button needs, one per slide.\n\nMost design files show the default state and stop there. Developers then guess the rest, and that's where buttons start feeling broken: no focus ring for keyboard users, a grey disabled button with no reason, a loading state that changes width and makes the layout jump.\n\nSwipe through all seven, then check your own design system.\n\n#uidesign #designsystem #uxdesign #figma #buttondesign #accessibility #uitips #productdesign",
-    "altText": "Carousel showing seven button states: default, hover, pressed, focus, disabled with a reason, loading and success, plus a summary slide."
-  },
-  {
-    "id": "ig03",
-    "dueAt": "2026-12-22T20:00:00+05:00",
-    "kind": "ab",
-    "images": [
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig03-01.jpg"
-    ],
-    "caption": "Same form, same mistake, two error messages. Which would you ship?\n\nComment A or B before reading on.\n\nB is the one that helps. \"Invalid input\" tells people something is wrong but not what to do. A good error message says what happened and how to fix it, in the words people use, right next to the field.\n\nThree checks for any error message: does it name the problem, does it say how to fix it, and does it avoid blaming the person?\n\n#uxwriting #uxdesign #uidesign #formdesign #microcopy #productdesign #usability #designtips",
-    "altText": "Two password fields with the same error. A says Invalid input. B says Use at least 8 characters, you have 4."
-  },
-  {
-    "id": "ig04",
-    "dueAt": "2026-12-23T13:00:00+05:00",
-    "kind": "cheat",
-    "images": [
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig04-01.jpg"
-    ],
-    "caption": "How big should a tap target be? Three numbers cover it.\n\n24 by 24 CSS pixels is the minimum in WCAG 2.2 (level AA). 44 by 44 points is Apple's recommended minimum. 48 by 48 dp is Material Design's. Leave at least 8 between targets so a thumb doesn't hit the neighbor.\n\nThe icon can stay small. It's the tappable area around it that needs the size.\n\nSave this for your next mobile review.\n\n#mobiledesign #uxdesign #accessibility #uidesign #appdesign #a11y #designtips #productdesign",
-    "altText": "Cheat sheet of tap target sizes: 24 by 24 for WCAG 2.2 minimum, 44 by 44 for Apple, 48 by 48 for Material, and 8 or more between targets."
-  },
-  {
-    "id": "ig05",
-    "dueAt": "2026-12-23T17:00:00+05:00",
-    "kind": "palette",
-    "images": [
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig05-01.jpg"
-    ],
-    "caption": "Deep Ocean: a five color palette for dark dashboards and fintech.\n\nTwo dark navies for backgrounds and surfaces, one strong blue for actions, a soft blue for highlights, and an off white for text. Every text pairing is contrast checked, so it works for body copy, not just headlines.\n\nSave it for your next dark UI.\n\n#colorpalette #uidesign #darkui #dashboarddesign #fintech #designresources #webdesign #figma",
-    "altText": "Bento grid of the Deep Ocean palette: Abyss, Deep, Signal, Glow and Foam with hex codes, a type sample, a small finance card using the colors, and contrast checks."
-  },
-  {
-    "id": "ig06",
-    "dueAt": "2026-12-23T20:00:00+05:00",
-    "kind": "ab",
-    "images": [
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig06-01.jpg"
-    ],
-    "caption": "A new user opens the invoices page for the first time. Which empty state would you ship?\n\nComment A or B before reading on.\n\nB. An empty state is often the first screen someone sees, so it should do three jobs: say what goes here, why it's empty, and what to do next. \"No data\" does none of them.\n\nEmpty states are some of the cheapest screens to improve in any product.\n\n#uxdesign #uidesign #emptystate #productdesign #saasdesign #uxwriting #designtips #webapp",
-    "altText": "Two empty invoice pages. A says No data. B says No invoices yet, explains what will appear, and has a Create invoice button."
-  },
-  {
-    "id": "ig07",
-    "dueAt": "2026-12-24T13:00:00+05:00",
-    "kind": "cheat",
-    "images": [
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig07-01.jpg"
-    ],
-    "caption": "A type scale for mobile apps: six sizes, each with one clear job.\n\n12 for captions and timestamps, 14 for labels and secondary text, 16 for body, 20 for subheadings, 24 for section titles and 32 for the page title.\n\nIf a screen uses more than four of these at once, it usually has a hierarchy problem, not a font problem.\n\nSave this for your next app.\n\n#typography #mobiledesign #uidesign #appdesign #designsystem #figma #uxdesign #designtips",
-    "altText": "Cheat sheet of a mobile type scale: 12, 14, 16, 20, 24 and 32 with what each size is for."
-  },
-  {
-    "id": "ig08",
-    "dueAt": "2026-12-24T17:00:00+05:00",
-    "kind": "carousel",
-    "images": [
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig08-01.jpg",
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig08-02.jpg",
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig08-03.jpg",
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig08-04.jpg",
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig08-05.jpg",
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig08-06.jpg",
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig08-07.jpg",
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig08-08.jpg"
-    ],
-    "caption": "Every state an input field needs, one per slide.\n\nForms usually break in the states nobody designed: a label that vanishes once typing starts, an error that only says \"invalid\", a disabled field with no reason.\n\nSix states to design every time: default, focus, filled, error, disabled and success. Swipe through, then check the forms in your product.\n\n#formdesign #uidesign #uxdesign #designsystem #figma #accessibility #uitips #productdesign",
-    "altText": "Carousel showing six input field states: default, focus, filled, error with a fix, disabled and success, plus a summary slide."
-  },
-  {
-    "id": "ig09",
-    "dueAt": "2026-12-24T20:00:00+05:00",
-    "kind": "ab",
-    "images": [
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig09-01.jpg"
-    ],
-    "caption": "Someone just selected 3 files and pressed delete. Which dialog is safer?\n\nComment A or B before reading on.\n\nB. \"Are you sure?\" with an OK button makes people read the question twice. A better delete dialog names exactly what will be deleted, says who it affects, and labels the buttons with the action itself: \"Delete files\" and \"Keep files\", not OK and Cancel.\n\nThe red button only appears where something can't be undone.\n\n#uxdesign #uidesign #uxwriting #dialogdesign #productdesign #microcopy #designtips #usability",
-    "altText": "Two delete dialogs. A says Are you sure with Cancel and OK. B says Delete 3 files, names them, and has Keep files and a red Delete files button."
-  },
-  {
-    "id": "ig10",
-    "dueAt": "2026-12-25T13:00:00+05:00",
-    "kind": "cheat",
-    "images": [
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig10-01.jpg"
-    ],
-    "caption": "Four shadows, and none of them muddy.\n\nMuddy shadows usually come from three things: too dark, too sharp, or pointing sideways. Keep them soft, low opacity and offset downward, like light from above.\n\nA simple scale: small (0 1px 2px) for inputs and tags, medium (0 4px 12px) for cards, large (0 12px 32px) for popovers, extra large (0 24px 64px) for modals. Black at 8 to 16% opacity, darker for bigger shadows.\n\nSave this for your next design system.\n\n#uidesign #designsystem #figma #shadows #uitips #webdesign #productdesign #designtips",
-    "altText": "Cheat sheet of four shadow sizes, small, medium, large and extra large, with their CSS values and where to use each."
-  },
-  {
-    "id": "ig11",
-    "dueAt": "2026-12-25T17:00:00+05:00",
-    "kind": "palette",
-    "images": [
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig11-01.jpg"
-    ],
-    "caption": "Lime Ink: a five color palette for bold, high contrast product UI.\n\nNear black and graphite for backgrounds and surfaces, lime for the one action that matters, moss for secondary highlights, and chalk for text. Lime only works when it's rare, so keep it to buttons, key numbers and selected states.\n\nEvery text pairing is contrast checked. Save it for your next dark interface.\n\n#colorpalette #uidesign #darkui #designresources #brandcolors #webdesign #figma #productdesign",
-    "altText": "Bento grid of the Lime Ink palette: Ink, Graphite, Lime, Moss and Chalk with hex codes, a type sample, a small stats card using the colors, and contrast checks."
-  },
-  {
-    "id": "ig12",
-    "dueAt": "2026-12-25T20:00:00+05:00",
-    "kind": "ab",
-    "images": [
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig12-01.jpg"
-    ],
-    "caption": "Same plan, same price. Which card would you ship?\n\nComment A or B before reading on.\n\nB. \"$29\" alone leaves people guessing: per month, per year, per user? Guessing at a price feels risky, and risk stops a sign up. Saying the period, how it's billed and whether it can be cancelled removes the doubt right where the decision happens.\n\nClear beats clever on pricing pages, every time.\n\n#pricingpage #uxdesign #uidesign #saasdesign #conversion #landingpage #productdesign #webdesign",
-    "altText": "Two pricing cards for a Pro plan. A shows only $29. B shows $29 per month, billed yearly at $348, cancel anytime."
-  },
-  {
-    "id": "ig13",
-    "dueAt": "2026-12-26T13:00:00+05:00",
-    "kind": "cheat",
-    "images": [
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig13-01.jpg"
-    ],
-    "caption": "Icon sizes that line up with your text.\n\n16 for icons inline with small text, 20 inside buttons and inputs next to 16 body text, 24 for navigation and toolbars, and 32 for empty states and feature sections.\n\nTwo habits that keep icons consistent: draw them all from one set with the same stroke width, and size the tap area separately from the icon itself.\n\nSave this for your next icon audit.\n\n#iconography #uidesign #designsystem #figma #uxdesign #icons #designtips #productdesign",
-    "altText": "Cheat sheet of icon sizes 16, 20, 24 and 32 with a star icon at each size and where to use it."
-  },
-  {
-    "id": "ig14",
-    "dueAt": "2026-12-26T17:00:00+05:00",
-    "kind": "type",
-    "images": [
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig14-01.jpg"
-    ],
-    "caption": "Cal Sans and Inter: a font pairing for modern product brands.\n\nCal Sans is a geometric display face with one weight, made for headlines with a bit of character. Inter is a workhorse built for screens, with weights from regular to bold that stay clear at small sizes.\n\nPair them with a simple rule: Cal Sans only for headlines, Inter for everything else. Tight line height on headlines, 1.5 on body text.\n\nBoth are free. Save this for your next project.\n\n#fontpairing #typography #uidesign #webdesign #fonts #branding #designresources #figma",
-    "altText": "Bento grid of the Cal Sans and Inter font pairing, with large Aa samples of each, a headline and paragraph in use, and suggested sizes."
-  },
-  {
-    "id": "ig15",
-    "dueAt": "2026-12-26T20:00:00+05:00",
-    "kind": "ab",
-    "images": [
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig15-01.jpg"
-    ],
-    "caption": "Someone is creating an account on their phone. Which password field is kinder?\n\nComment A or B before reading on.\n\nB. A show and hide option lets people check what they typed instead of guessing, which matters most on small keyboards. Showing the rules up front, and ticking them off as they're met, beats revealing them one error at a time.\n\nSmall details like these decide whether people finish signing up.\n\n#formdesign #uxdesign #uidesign #signup #mobileux #productdesign #usability #designtips",
-    "altText": "Two password fields. A shows hidden dots only. B shows the typed password with a Hide toggle and two requirements already ticked."
-  },
-  {
-    "id": "ig16",
-    "dueAt": "2026-12-27T13:00:00+05:00",
-    "kind": "cheat",
-    "images": [
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig16-01.jpg"
-    ],
-    "caption": "Text on dark backgrounds needs only three levels.\n\nMaterial Design's dark theme uses white at 87% opacity for high emphasis text, 60% for medium emphasis, and 38% for disabled text. Using opacity instead of hand picked greys keeps every level consistent on any dark surface.\n\nOne caution: 38% is for disabled items only. Anything people need to read should stay at 60% or above.\n\nSave this for your next dark mode.\n\n#darkmode #uidesign #typography #accessibility #designsystem #uxdesign #designtips #figma",
-    "altText": "Cheat sheet of text emphasis on dark backgrounds: high at 87%, medium at 60%, disabled at 38%, with a sample at each level."
-  },
-  {
-    "id": "ig17",
-    "dueAt": "2026-12-27T17:00:00+05:00",
-    "kind": "carousel",
-    "images": [
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig17-01.jpg",
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig17-02.jpg",
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig17-03.jpg",
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig17-04.jpg",
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig17-05.jpg",
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig17-06.jpg",
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig17-07.jpg"
-    ],
-    "caption": "Every state a toggle needs, one per slide.\n\nToggles look simple, which is why their states get skipped: no focus ring, no difference between off and disabled, and labels that don't say what the toggle controls.\n\nOne rule worth remembering: toggles take effect immediately. If a setting only applies after pressing Save, use a checkbox instead.\n\nSwipe through all five and check your settings screens.\n\n#uidesign #designsystem #uxdesign #figma #mobiledesign #accessibility #uitips #productdesign",
-    "altText": "Carousel showing five toggle states: off, on, focus, disabled off and disabled on, plus a summary slide."
-  },
-  {
-    "id": "ig18",
-    "dueAt": "2026-12-27T20:00:00+05:00",
-    "kind": "ab",
-    "images": [
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig18-01.jpg"
-    ],
-    "caption": "A mobile app with four main sections. Which navigation is easier to use?\n\nComment A or B before reading on.\n\nB, for most apps. A bottom tab bar keeps the main sections visible and within thumb reach, and people can see where they are at a glance. A menu button hides everything behind an extra tap in the hardest corner to reach.\n\nMenus still have a place: for long lists of secondary pages, not for the four places people go every day.\n\n#mobiledesign #appdesign #uxdesign #navigation #uidesign #mobileux #productdesign #designtips",
-    "altText": "Two phone screens. A has a menu button in the top corner. B has a bottom tab bar with Home, Search, Orders and Profile."
-  },
-  {
-    "id": "ig19",
-    "dueAt": "2026-12-28T13:00:00+05:00",
-    "kind": "cheat",
-    "images": [
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig19-01.jpg"
-    ],
-    "caption": "Line height, set by the job the text is doing.\n\nHeadlines: around 1.1, so large lines read as one block. Body text: 1.5, so eyes can find the next line. Small text and captions: about 1.4. Buttons and single line labels: 1.0, with padding doing the vertical centering.\n\nOne default line height for everything is why headlines look loose and paragraphs look cramped.\n\nSave this for your next type system.\n\n#typography #uidesign #webdesign #designsystem #figma #uxdesign #designtips #productdesign",
-    "altText": "Cheat sheet of line heights: 1.1 for headlines, 1.5 for body, 1.4 for small text and 1.0 for buttons, each with a sample."
-  },
-  {
-    "id": "ig20",
-    "dueAt": "2026-12-28T17:00:00+05:00",
-    "kind": "palette",
-    "images": [
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig20-01.jpg"
-    ],
-    "caption": "Sunset Clay: a five color palette for warm lifestyle, food and travel brands.\n\nA deep brown black and a clay brown for backgrounds and surfaces, ember orange for actions, apricot for highlights, and sand for text and light sections.\n\nEvery text pairing is contrast checked, so the warmth doesn't cost readability. Save it for your next warm brand.\n\n#colorpalette #branding #uidesign #webdesign #designresources #warmcolors #figma #brandcolors",
-    "altText": "Bento grid of the Sunset Clay palette: Night, Clay, Ember, Apricot and Sand with hex codes, a type sample, a small bookings card using the colors, and contrast checks."
-  },
-  {
-    "id": "ig21",
-    "dueAt": "2026-12-28T20:00:00+05:00",
-    "kind": "ab",
-    "images": [
-      "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig21-01.jpg"
-    ],
-    "caption": "Saving a document failed. Which error toast would you ship?\n\nComment A or B before reading on.\n\nB. \"Error 500\" is for developers. People need to know three things: what didn't work, whether their work is safe, and what they can do now. One line and one action answer all three.\n\nThe best error messages lower the panic before they explain anything.\n\n#uxwriting #uxdesign #uidesign #microcopy #errormessages #productdesign #designtips #usability",
-    "altText": "Two error toasts. A says Error 500 in red. B says Could not save your changes, your edits are kept on this device, with a Retry button."
-  }
+ {
+  "id": "ig01",
+  "dueAt": "2026-12-22T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig01-01.jpg"
+  ],
+  "caption": "Six corner radius values that cover almost every component.\n\nWhen every card, button and input picks its own radius, a product starts to feel slightly off without anyone knowing why. A small scale fixes it: 4 for tags and checkboxes, 8 for buttons and inputs, 12 for cards, 16 for sheets, 24 for modals, and fully rounded for pills and avatars.\n\nOne extra rule: an element inside a card gets a smaller radius than the card itself, or the corners look uneven.\n\nSave this for your next design system.\n\n#uidesign #designsystem #figma #uxdesign #uitips #productdesign #webdesign #designtips",
+  "altText": "A cheat sheet of six border radius values, 4, 8, 12, 16, 24 and fully rounded, each with a sample square and where to use it."
+ },
+ {
+  "id": "ig02",
+  "dueAt": "2026-12-22T17:00:00+05:00",
+  "kind": "carousel",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig02-01.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig02-02.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig02-03.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig02-04.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig02-05.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig02-06.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig02-07.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig02-08.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig02-09.jpg"
+  ],
+  "caption": "Every state a button needs, one per slide.\n\nMost design files show the default state and stop there. Developers then guess the rest, and that's where buttons start feeling broken: no focus ring for keyboard users, a grey disabled button with no reason, a loading state that changes width and makes the layout jump.\n\nSwipe through all seven, then check your own design system.\n\n#uidesign #designsystem #uxdesign #figma #buttondesign #accessibility #uitips #productdesign",
+  "altText": "Carousel showing seven button states: default, hover, pressed, focus, disabled with a reason, loading and success, plus a summary slide."
+ },
+ {
+  "id": "ig03",
+  "dueAt": "2026-12-22T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig03-01.jpg"
+  ],
+  "caption": "Same form, same mistake, two error messages. Which would you ship?\n\nComment A or B before reading on.\n\nB is the one that helps. \"Invalid input\" tells people something is wrong but not what to do. A good error message says what happened and how to fix it, in the words people use, right next to the field.\n\nThree checks for any error message: does it name the problem, does it say how to fix it, and does it avoid blaming the person?\n\n#uxwriting #uxdesign #uidesign #formdesign #microcopy #productdesign #usability #designtips",
+  "altText": "Two password fields with the same error. A says Invalid input. B says Use at least 8 characters, you have 4."
+ },
+ {
+  "id": "ig04",
+  "dueAt": "2026-12-23T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig04-01.jpg"
+  ],
+  "caption": "How big should a tap target be? Three numbers cover it.\n\n24 by 24 CSS pixels is the minimum in WCAG 2.2 (level AA). 44 by 44 points is Apple's recommended minimum. 48 by 48 dp is Material Design's. Leave at least 8 between targets so a thumb doesn't hit the neighbor.\n\nThe icon can stay small. It's the tappable area around it that needs the size.\n\nSave this for your next mobile review.\n\n#mobiledesign #uxdesign #accessibility #uidesign #appdesign #a11y #designtips #productdesign",
+  "altText": "Cheat sheet of tap target sizes: 24 by 24 for WCAG 2.2 minimum, 44 by 44 for Apple, 48 by 48 for Material, and 8 or more between targets."
+ },
+ {
+  "id": "ig05",
+  "dueAt": "2026-12-23T17:00:00+05:00",
+  "kind": "palette",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig05-01.jpg"
+  ],
+  "caption": "Deep Ocean: a five color palette for dark dashboards and fintech.\n\nTwo dark navies for backgrounds and surfaces, one strong blue for actions, a soft blue for highlights, and an off white for text. Every text pairing is contrast checked, so it works for body copy, not just headlines.\n\nSave it for your next dark UI.\n\n#colorpalette #uidesign #darkui #dashboarddesign #fintech #designresources #webdesign #figma",
+  "altText": "Bento grid of the Deep Ocean palette: Abyss, Deep, Signal, Glow and Foam with hex codes, a type sample, a small finance card using the colors, and contrast checks."
+ },
+ {
+  "id": "ig06",
+  "dueAt": "2026-12-23T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig06-01.jpg"
+  ],
+  "caption": "A new user opens the invoices page for the first time. Which empty state would you ship?\n\nComment A or B before reading on.\n\nB. An empty state is often the first screen someone sees, so it should do three jobs: say what goes here, why it's empty, and what to do next. \"No data\" does none of them.\n\nEmpty states are some of the cheapest screens to improve in any product.\n\n#uxdesign #uidesign #emptystate #productdesign #saasdesign #uxwriting #designtips #webapp",
+  "altText": "Two empty invoice pages. A says No data. B says No invoices yet, explains what will appear, and has a Create invoice button."
+ },
+ {
+  "id": "ig07",
+  "dueAt": "2026-12-24T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig07-01.jpg"
+  ],
+  "caption": "A type scale for mobile apps: six sizes, each with one clear job.\n\n12 for captions and timestamps, 14 for labels and secondary text, 16 for body, 20 for subheadings, 24 for section titles and 32 for the page title.\n\nIf a screen uses more than four of these at once, it usually has a hierarchy problem, not a font problem.\n\nSave this for your next app.\n\n#typography #mobiledesign #uidesign #appdesign #designsystem #figma #uxdesign #designtips",
+  "altText": "Cheat sheet of a mobile type scale: 12, 14, 16, 20, 24 and 32 with what each size is for."
+ },
+ {
+  "id": "ig08",
+  "dueAt": "2026-12-24T17:00:00+05:00",
+  "kind": "carousel",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig08-01.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig08-02.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig08-03.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig08-04.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig08-05.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig08-06.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig08-07.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig08-08.jpg"
+  ],
+  "caption": "Every state an input field needs, one per slide.\n\nForms usually break in the states nobody designed: a label that vanishes once typing starts, an error that only says \"invalid\", a disabled field with no reason.\n\nSix states to design every time: default, focus, filled, error, disabled and success. Swipe through, then check the forms in your product.\n\n#formdesign #uidesign #uxdesign #designsystem #figma #accessibility #uitips #productdesign",
+  "altText": "Carousel showing six input field states: default, focus, filled, error with a fix, disabled and success, plus a summary slide."
+ },
+ {
+  "id": "ig09",
+  "dueAt": "2026-12-24T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig09-01.jpg"
+  ],
+  "caption": "Someone just selected 3 files and pressed delete. Which dialog is safer?\n\nComment A or B before reading on.\n\nB. \"Are you sure?\" with an OK button makes people read the question twice. A better delete dialog names exactly what will be deleted, says who it affects, and labels the buttons with the action itself: \"Delete files\" and \"Keep files\", not OK and Cancel.\n\nThe red button only appears where something can't be undone.\n\n#uxdesign #uidesign #uxwriting #dialogdesign #productdesign #microcopy #designtips #usability",
+  "altText": "Two delete dialogs. A says Are you sure with Cancel and OK. B says Delete 3 files, names them, and has Keep files and a red Delete files button."
+ },
+ {
+  "id": "ig10",
+  "dueAt": "2026-12-25T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig10-01.jpg"
+  ],
+  "caption": "Four shadows, and none of them muddy.\n\nMuddy shadows usually come from three things: too dark, too sharp, or pointing sideways. Keep them soft, low opacity and offset downward, like light from above.\n\nA simple scale: small (0 1px 2px) for inputs and tags, medium (0 4px 12px) for cards, large (0 12px 32px) for popovers, extra large (0 24px 64px) for modals. Black at 8 to 16% opacity, darker for bigger shadows.\n\nSave this for your next design system.\n\n#uidesign #designsystem #figma #shadows #uitips #webdesign #productdesign #designtips",
+  "altText": "Cheat sheet of four shadow sizes, small, medium, large and extra large, with their CSS values and where to use each."
+ },
+ {
+  "id": "ig11",
+  "dueAt": "2026-12-25T17:00:00+05:00",
+  "kind": "palette",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig11-01.jpg"
+  ],
+  "caption": "Lime Ink: a five color palette for bold, high contrast product UI.\n\nNear black and graphite for backgrounds and surfaces, lime for the one action that matters, moss for secondary highlights, and chalk for text. Lime only works when it's rare, so keep it to buttons, key numbers and selected states.\n\nEvery text pairing is contrast checked. Save it for your next dark interface.\n\n#colorpalette #uidesign #darkui #designresources #brandcolors #webdesign #figma #productdesign",
+  "altText": "Bento grid of the Lime Ink palette: Ink, Graphite, Lime, Moss and Chalk with hex codes, a type sample, a small stats card using the colors, and contrast checks."
+ },
+ {
+  "id": "ig12",
+  "dueAt": "2026-12-25T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig12-01.jpg"
+  ],
+  "caption": "Same plan, same price. Which card would you ship?\n\nComment A or B before reading on.\n\nB. \"$29\" alone leaves people guessing: per month, per year, per user? Guessing at a price feels risky, and risk stops a sign up. Saying the period, how it's billed and whether it can be cancelled removes the doubt right where the decision happens.\n\nClear beats clever on pricing pages, every time.\n\n#pricingpage #uxdesign #uidesign #saasdesign #conversion #landingpage #productdesign #webdesign",
+  "altText": "Two pricing cards for a Pro plan. A shows only $29. B shows $29 per month, billed yearly at $348, cancel anytime."
+ },
+ {
+  "id": "ig13",
+  "dueAt": "2026-12-26T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig13-01.jpg"
+  ],
+  "caption": "Icon sizes that line up with your text.\n\n16 for icons inline with small text, 20 inside buttons and inputs next to 16 body text, 24 for navigation and toolbars, and 32 for empty states and feature sections.\n\nTwo habits that keep icons consistent: draw them all from one set with the same stroke width, and size the tap area separately from the icon itself.\n\nSave this for your next icon audit.\n\n#iconography #uidesign #designsystem #figma #uxdesign #icons #designtips #productdesign",
+  "altText": "Cheat sheet of icon sizes 16, 20, 24 and 32 with a star icon at each size and where to use it."
+ },
+ {
+  "id": "ig14",
+  "dueAt": "2026-12-26T17:00:00+05:00",
+  "kind": "type",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig14-01.jpg"
+  ],
+  "caption": "Cal Sans and Inter: a font pairing for modern product brands.\n\nCal Sans is a geometric display face with one weight, made for headlines with a bit of character. Inter is a workhorse built for screens, with weights from regular to bold that stay clear at small sizes.\n\nPair them with a simple rule: Cal Sans only for headlines, Inter for everything else. Tight line height on headlines, 1.5 on body text.\n\nBoth are free. Save this for your next project.\n\n#fontpairing #typography #uidesign #webdesign #fonts #branding #designresources #figma",
+  "altText": "Bento grid of the Cal Sans and Inter font pairing, with large Aa samples of each, a headline and paragraph in use, and suggested sizes."
+ },
+ {
+  "id": "ig15",
+  "dueAt": "2026-12-26T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig15-01.jpg"
+  ],
+  "caption": "Someone is creating an account on their phone. Which password field is kinder?\n\nComment A or B before reading on.\n\nB. A show and hide option lets people check what they typed instead of guessing, which matters most on small keyboards. Showing the rules up front, and ticking them off as they're met, beats revealing them one error at a time.\n\nSmall details like these decide whether people finish signing up.\n\n#formdesign #uxdesign #uidesign #signup #mobileux #productdesign #usability #designtips",
+  "altText": "Two password fields. A shows hidden dots only. B shows the typed password with a Hide toggle and two requirements already ticked."
+ },
+ {
+  "id": "ig16",
+  "dueAt": "2026-12-27T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig16-01.jpg"
+  ],
+  "caption": "Text on dark backgrounds needs only three levels.\n\nMaterial Design's dark theme uses white at 87% opacity for high emphasis text, 60% for medium emphasis, and 38% for disabled text. Using opacity instead of hand picked greys keeps every level consistent on any dark surface.\n\nOne caution: 38% is for disabled items only. Anything people need to read should stay at 60% or above.\n\nSave this for your next dark mode.\n\n#darkmode #uidesign #typography #accessibility #designsystem #uxdesign #designtips #figma",
+  "altText": "Cheat sheet of text emphasis on dark backgrounds: high at 87%, medium at 60%, disabled at 38%, with a sample at each level."
+ },
+ {
+  "id": "ig17",
+  "dueAt": "2026-12-27T17:00:00+05:00",
+  "kind": "carousel",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig17-01.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig17-02.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig17-03.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig17-04.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig17-05.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig17-06.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig17-07.jpg"
+  ],
+  "caption": "Every state a toggle needs, one per slide.\n\nToggles look simple, which is why their states get skipped: no focus ring, no difference between off and disabled, and labels that don't say what the toggle controls.\n\nOne rule worth remembering: toggles take effect immediately. If a setting only applies after pressing Save, use a checkbox instead.\n\nSwipe through all five and check your settings screens.\n\n#uidesign #designsystem #uxdesign #figma #mobiledesign #accessibility #uitips #productdesign",
+  "altText": "Carousel showing five toggle states: off, on, focus, disabled off and disabled on, plus a summary slide."
+ },
+ {
+  "id": "ig18",
+  "dueAt": "2026-12-27T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig18-01.jpg"
+  ],
+  "caption": "A mobile app with four main sections. Which navigation is easier to use?\n\nComment A or B before reading on.\n\nB, for most apps. A bottom tab bar keeps the main sections visible and within thumb reach, and people can see where they are at a glance. A menu button hides everything behind an extra tap in the hardest corner to reach.\n\nMenus still have a place: for long lists of secondary pages, not for the four places people go every day.\n\n#mobiledesign #appdesign #uxdesign #navigation #uidesign #mobileux #productdesign #designtips",
+  "altText": "Two phone screens. A has a menu button in the top corner. B has a bottom tab bar with Home, Search, Orders and Profile."
+ },
+ {
+  "id": "ig19",
+  "dueAt": "2026-12-28T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig19-01.jpg"
+  ],
+  "caption": "Line height, set by the job the text is doing.\n\nHeadlines: around 1.1, so large lines read as one block. Body text: 1.5, so eyes can find the next line. Small text and captions: about 1.4. Buttons and single line labels: 1.0, with padding doing the vertical centering.\n\nOne default line height for everything is why headlines look loose and paragraphs look cramped.\n\nSave this for your next type system.\n\n#typography #uidesign #webdesign #designsystem #figma #uxdesign #designtips #productdesign",
+  "altText": "Cheat sheet of line heights: 1.1 for headlines, 1.5 for body, 1.4 for small text and 1.0 for buttons, each with a sample."
+ },
+ {
+  "id": "ig20",
+  "dueAt": "2026-12-28T17:00:00+05:00",
+  "kind": "palette",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig20-01.jpg"
+  ],
+  "caption": "Sunset Clay: a five color palette for warm lifestyle, food and travel brands.\n\nA deep brown black and a clay brown for backgrounds and surfaces, ember orange for actions, apricot for highlights, and sand for text and light sections.\n\nEvery text pairing is contrast checked, so the warmth doesn't cost readability. Save it for your next warm brand.\n\n#colorpalette #branding #uidesign #webdesign #designresources #warmcolors #figma #brandcolors",
+  "altText": "Bento grid of the Sunset Clay palette: Night, Clay, Ember, Apricot and Sand with hex codes, a type sample, a small bookings card using the colors, and contrast checks."
+ },
+ {
+  "id": "ig21",
+  "dueAt": "2026-12-28T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig21-01.jpg"
+  ],
+  "caption": "Saving a document failed. Which error toast would you ship?\n\nComment A or B before reading on.\n\nB. \"Error 500\" is for developers. People need to know three things: what didn't work, whether their work is safe, and what they can do now. One line and one action answer all three.\n\nThe best error messages lower the panic before they explain anything.\n\n#uxwriting #uxdesign #uidesign #microcopy #errormessages #productdesign #designtips #usability",
+  "altText": "Two error toasts. A says Error 500 in red. B says Could not save your changes, your edits are kept on this device, with a Retry button."
+ },
+ {
+  "id": "ig22",
+  "dueAt": "2026-12-29T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig22-01.jpg"
+  ],
+  "caption": "A layout grid for every screen size.\n\nMobile: 4 columns with 16 margins and gutters. Tablet: 8 columns with 24. Desktop: 12 columns with 24 to 32 gutters, and a max content width somewhere between 1200 and 1440 so lines don't stretch across huge monitors.\n\n12 columns divide into halves, thirds and quarters, which is why almost every web layout uses it.\n\nSave this for your next responsive layout.\n\n#webdesign #uidesign #layoutdesign #responsivedesign #gridsystem #figma #uxdesign #designtips",
+  "altText": "Cheat sheet of layout grids: 4 columns on mobile, 8 on tablet, 12 on desktop, with margins and gutters."
+ },
+ {
+  "id": "ig23",
+  "dueAt": "2026-12-29T17:00:00+05:00",
+  "kind": "carousel",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig23-01.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig23-02.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig23-03.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig23-04.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig23-05.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig23-06.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig23-07.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig23-08.jpg"
+  ],
+  "caption": "Every state a checkbox needs, one per slide.\n\nCheckboxes carry important things: terms, consent, bulk actions. Yet most design files show only checked and unchecked.\n\nSix states to design: unchecked, checked, indeterminate for \"select all\", focus for keyboard users, disabled, and error for required boxes. And make the label part of the click area, so people don't have to hit a tiny square.\n\n#uidesign #designsystem #uxdesign #figma #formdesign #accessibility #uitips #productdesign",
+  "altText": "Carousel showing six checkbox states: unchecked, checked, indeterminate, focus, disabled and error, plus a summary slide."
+ },
+ {
+  "id": "ig24",
+  "dueAt": "2026-12-29T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig24-01.jpg"
+  ],
+  "caption": "Same login form, two placements for \"Forgot password?\". Which would you ship?\n\nComment A or B before reading on.\n\nB. People look for it at the moment they get stuck, which is the password field, not after the button. Putting the link right next to the field, at a readable size and contrast, saves a hunt and a failed attempt.\n\nSmall placement choices like this decide how many people get locked out.\n\n#uxdesign #uidesign #loginpage #formdesign #productdesign #usability #designtips #webdesign",
+  "altText": "Two login forms. A has a small grey Forgot password link under the Sign in button. B has it in lime next to the Password label."
+ },
+ {
+  "id": "ig25",
+  "dueAt": "2026-12-30T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig25-01.jpg"
+  ],
+  "caption": "How wide should a paragraph be? Aim for 45 to 75 characters per line.\n\nShorter lines feel choppy because eyes jump back too often. Longer lines make it hard to find the start of the next one, especially on wide screens.\n\nThe easiest fix in code: max-width: 65ch on paragraphs. The ch unit is based on the width of the font's zero, so the line length stays right as the font size changes.\n\nSave this for your next landing page.\n\n#typography #webdesign #uidesign #readability #css #uxdesign #designtips #frontend",
+  "altText": "Cheat sheet of line length: under 45 characters is short, 45 to 75 is ideal, over 90 is long, and max-width 65ch in CSS."
+ },
+ {
+  "id": "ig26",
+  "dueAt": "2026-12-30T17:00:00+05:00",
+  "kind": "palette",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig26-01.jpg"
+  ],
+  "caption": "Forest Mint: a five color palette for health, finance and wellness apps.\n\nA near black pine and a dark moss for backgrounds and surfaces, emerald for actions, mint for highlights and charts, and a soft mist for text and light sections. Green reads as healthy and positive, which suits progress and money.\n\nEvery text pairing is contrast checked. Save it for your next app.\n\n#colorpalette #uidesign #appdesign #healthapp #designresources #darkui #figma #productdesign",
+  "altText": "Bento grid of the Forest Mint palette: Pine, Moss, Emerald, Mint and Mist with hex codes, a type sample, a small card using the colors, and contrast checks."
+ },
+ {
+  "id": "ig27",
+  "dueAt": "2026-12-30T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig27-01.jpg"
+  ],
+  "caption": "Someone searched for \"dashbord\". Which results page helps?\n\nComment A or B before reading on.\n\nB. A dead end makes people think the thing doesn't exist. A helpful no results page repeats what was searched, suggests a fix for typos, and offers somewhere to go next, like popular searches or categories.\n\nTypo tolerance alone rescues a surprising number of searches.\n\n#uxdesign #uidesign #searchux #productdesign #emptystate #ecommerce #designtips #usability",
+  "altText": "Two search results pages for dashbord. A says No results found. B suggests dashboard and shows popular searches."
+ },
+ {
+  "id": "ig28",
+  "dueAt": "2026-12-31T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig28-01.jpg"
+  ],
+  "caption": "Four contrast ratios worth remembering.\n\n4.5 to 1 for body text and 3 to 1 for large text (24px, or about 19px bold) meet WCAG level AA. 3 to 1 also applies to UI parts people need to see: input borders, focus rings, icons and chart lines. 7 to 1 is the stricter AAA level for body text.\n\nLight grey placeholder text and thin grey borders are where most designs fail this.\n\nSave this and check your next design.\n\n#accessibility #a11y #uidesign #wcag #uxdesign #colorcontrast #webdesign #designtips",
+  "altText": "Cheat sheet of WCAG contrast ratios: 4.5 to 1 for body text, 3 to 1 for large text, 3 to 1 for UI parts, 7 to 1 for AAA body text."
+ },
+ {
+  "id": "ig29",
+  "dueAt": "2026-12-31T17:00:00+05:00",
+  "kind": "type",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig29-01.jpg"
+  ],
+  "caption": "Space Grotesk and Inter: a font pairing for tech products and startups.\n\nSpace Grotesk has quirky, technical details that give headlines character without shouting. Inter is built for screens and stays readable down to small labels and numbers.\n\nThe rule that makes any pairing work: one font for headlines, one for everything else, and never more than two.\n\nBoth are free on Google Fonts. Save this for your next project.\n\n#fontpairing #typography #uidesign #webdesign #fonts #startup #designresources #figma",
+  "altText": "Bento grid of the Space Grotesk and Inter font pairing, with large Aa samples, a headline and paragraph in use, and suggested sizes."
+ },
+ {
+  "id": "ig30",
+  "dueAt": "2026-12-31T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig30-01.jpg"
+  ],
+  "caption": "A booking app wants to send reminders. When should it ask for notification permission?\n\nComment A or B before reading on.\n\nB. Asking on first launch, before people know what the app does, is the easiest way to get a \"Don't allow\" that's hard to undo. Asking right after a booking, with a clear reason, connects the permission to something people want.\n\nAsk at the moment the value is obvious, and explain it in one line.\n\n#mobiledesign #uxdesign #appdesign #notifications #uidesign #mobileux #productdesign #designtips",
+  "altText": "Two phones. A shows a system notification permission dialog on first launch. B shows a booking confirmation with a card offering reminders."
+ },
+ {
+  "id": "ig31",
+  "dueAt": "2027-01-01T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig31-01.jpg"
+  ],
+  "caption": "How long should UI animations take? Shorter than most people think.\n\nHovers and toggles: 100 to 150ms. Dropdowns and tooltips: 150 to 250ms. Modals and sheets: 250 to 350ms. Full page transitions: 350 to 500ms.\n\nThe bigger the distance something travels, the longer it can take. Anything over half a second starts to feel like waiting.\n\nSave this for your next prototype.\n\n#motiondesign #uidesign #microinteractions #uxdesign #animation #figma #designtips #productdesign",
+  "altText": "Cheat sheet of animation durations: 100 to 150ms for micro, 150 to 250 for small, 250 to 350 for medium, 350 to 500 for large."
+ },
+ {
+  "id": "ig32",
+  "dueAt": "2027-01-01T17:00:00+05:00",
+  "kind": "carousel",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig32-01.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig32-02.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig32-03.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig32-04.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig32-05.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig32-06.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig32-07.jpg"
+  ],
+  "caption": "Every state a tab bar needs, one per slide.\n\nTabs are navigation, so their main job is to answer \"where am I?\" at a glance. That means one clearly selected tab, hover feedback, a focus ring for keyboard users, and a reason when a tab is disabled.\n\nOne more rule: tab labels should be short nouns, and the content below should change without reloading the page.\n\n#uidesign #designsystem #uxdesign #navigation #figma #accessibility #uitips #productdesign",
+  "altText": "Carousel showing five tab bar states: default, hover, selected, focus and disabled with a reason, plus a summary slide."
+ },
+ {
+  "id": "ig33",
+  "dueAt": "2027-01-01T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig33-01.jpg"
+  ],
+  "caption": "A sign up form asks for a date of birth. Which field is faster?\n\nComment A or B before reading on.\n\nB. For dates people already know, three short text fields are quicker than dropdowns: no scrolling through 31 days or 100 years, and the number keypad opens on mobile. The GOV.UK Design System recommends this pattern for memorable dates.\n\nDate pickers are better for dates people need to choose, like a booking.\n\n#formdesign #uxdesign #uidesign #signup #usability #productdesign #designtips #mobileux",
+  "altText": "Two date of birth fields. A uses three dropdowns for day, month and year. B uses three short text fields filled with 14, 03 and 1995."
+ },
+ {
+  "id": "ig34",
+  "dueAt": "2027-01-02T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig34-01.jpg"
+  ],
+  "caption": "Easing, explained in one sheet.\n\nEase out for anything entering the screen: it starts fast and settles gently, so it feels responsive. Ease in for things leaving: a gentle start and a quick exit. Ease in out for things moving from one place to another on screen.\n\nLinear motion looks mechanical in UI. Save it for spinners and progress bars.\n\nSave this for your next prototype.\n\n#motiondesign #uidesign #animation #uxdesign #microinteractions #figma #designtips #frontend",
+  "altText": "Cheat sheet of easing curves: ease out for entering, ease in for leaving, ease in out for moving, linear only for loaders."
+ },
+ {
+  "id": "ig35",
+  "dueAt": "2027-01-02T17:00:00+05:00",
+  "kind": "palette",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig35-01.jpg"
+  ],
+  "caption": "Plum Night: a five color palette for creative tools, music and nightlife brands.\n\nA purple black and a deep plum for backgrounds and surfaces, violet for actions, lilac for highlights, and a soft haze for text. Purple reads as creative and a little premium, which suits apps people use for fun.\n\nEvery text pairing is contrast checked. Save it for your next dark UI.\n\n#colorpalette #uidesign #darkui #musicapp #designresources #branding #figma #webdesign",
+  "altText": "Bento grid of the Plum Night palette: Ink, Plum, Violet, Lilac and Haze with hex codes, a type sample, a small card using the colors, and contrast checks."
+ },
+ {
+  "id": "ig36",
+  "dueAt": "2027-01-02T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig36-01.jpg"
+  ],
+  "caption": "A checkout form with six fields. One column or two?\n\nComment A or B before reading on.\n\nB, almost always. A single column gives one clear path straight down, so people don't skip fields or zigzag between columns. It also works on mobile without a separate layout.\n\nThe exceptions are short related pairs like city and postcode, which can sit side by side.\n\n#formdesign #uxdesign #uidesign #checkout #ecommerce #usability #productdesign #designtips",
+  "altText": "Two checkout forms. A has six fields in two columns. B has fields in a single column."
+ },
+ {
+  "id": "ig37",
+  "dueAt": "2027-01-03T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig37-01.jpg"
+  ],
+  "caption": "Three button sizes are enough for almost any product.\n\nSmall, 32 high, for tables and toolbars. Medium, 40 high, as the default for forms and pages. Large, 48 high, for primary actions and anything tapped on mobile.\n\nScale the padding and text size with the height so they always look like one family, and keep one primary button per screen.\n\nSave this for your next design system.\n\n#uidesign #designsystem #buttondesign #figma #uxdesign #uitips #productdesign #designtips",
+  "altText": "Cheat sheet of three button sizes: small 32 high, medium 40, large 48, each with an example button."
+ },
+ {
+  "id": "ig38",
+  "dueAt": "2027-01-03T17:00:00+05:00",
+  "kind": "type",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig38-01.jpg"
+  ],
+  "caption": "DM Serif Display and DM Sans: a font pairing for lifestyle, food and editorial brands.\n\nDM Serif Display is a high contrast serif that looks elegant at large sizes. DM Sans is its friendly sans serif sibling, so the two share proportions and sit together naturally.\n\nKeep the serif for big headlines only. At small sizes its thin strokes get hard to read.\n\nBoth are free on Google Fonts. Save this for your next brand.\n\n#fontpairing #typography #branding #webdesign #fonts #uidesign #designresources #editorialdesign",
+  "altText": "Bento grid of the DM Serif Display and DM Sans font pairing, with large Aa samples, a headline and paragraph in use, and suggested sizes."
+ },
+ {
+  "id": "ig39",
+  "dueAt": "2027-01-03T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig39-01.jpg"
+  ],
+  "caption": "The last step of a sign up form. Which button label is clearer?\n\nComment A or B before reading on.\n\nB. \"Submit\" describes what the system does. \"Create account\" describes what the person gets. Specific labels set expectations, reduce hesitation and read well for screen reader users who jump between buttons.\n\nA simple test: a button label should still make sense if it's the only thing someone reads.\n\n#uxwriting #uxdesign #uidesign #microcopy #buttondesign #formdesign #productdesign #designtips",
+  "altText": "Two sign up forms. A has a Submit button. B has a Create account button."
+ },
+ {
+  "id": "ig40",
+  "dueAt": "2027-01-04T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig40-01.jpg"
+  ],
+  "caption": "Breakpoints worth designing for, in real screen widths.\n\n360 for smaller Android phones, around 390 for recent iPhones, 768 for tablets in portrait, 1024 for small laptops and tablets in landscape, 1280 for most laptops, and 1440 for large screens, where the content width should stop growing.\n\nDesign the layout so it works between these widths too, not just at them.\n\nSave this for your next responsive project.\n\n#responsivedesign #webdesign #uidesign #breakpoints #figma #frontend #uxdesign #designtips",
+  "altText": "Cheat sheet of breakpoints: 360, 390, 768, 1024, 1280 and 1440, with the devices each one covers."
+ },
+ {
+  "id": "ig41",
+  "dueAt": "2027-01-04T17:00:00+05:00",
+  "kind": "carousel",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig41-01.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig41-02.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig41-03.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig41-04.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig41-05.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig41-06.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig41-07.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig41-08.jpg"
+  ],
+  "caption": "Every state a dropdown needs, one per slide.\n\nDropdowns hide a lot of states: closed, focused, open, the option under the cursor, selected and disabled. Leave any of them to chance and the form feels unfinished.\n\nOne extra tip: if there are fewer than five options, radio buttons are often faster because every choice is visible.\n\n#uidesign #designsystem #formdesign #uxdesign #figma #accessibility #uitips #productdesign",
+  "altText": "Carousel showing six dropdown states: closed, focus, open, option hover, selected and disabled, plus a summary slide."
+ },
+ {
+  "id": "ig42",
+  "dueAt": "2027-01-04T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig42-01.jpg"
+  ],
+  "caption": "A list of orders is loading. Spinner or skeleton?\n\nComment A or B before reading on.\n\nB for content like lists, feeds and dashboards. A skeleton shows the shape of what's coming, so the page feels faster and nothing jumps when the data arrives. Spinners still make sense for short actions, like saving or submitting.\n\nMatch the skeleton to the real layout, or it causes the same jump it was meant to prevent.\n\n#uxdesign #uidesign #loadingstate #skeletonscreen #productdesign #webapp #designtips #frontend",
+  "altText": "Two loading states for an orders list. A shows a single spinner. B shows a skeleton of four list rows."
+ }
 ]

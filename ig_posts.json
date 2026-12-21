@@ -687,5 +687,240 @@
   ],
   "caption": "The same text, two alignments. Which is easier to read?\n\nComment A or B before reading on.\n\nB. With left aligned text, every line starts in the same place, so eyes find the next line without searching. Centered text makes each line start somewhere new, which is fine for a short headline but tiring for a paragraph.\n\nCenter two lines or fewer. Left align everything longer.\n\n#typography #uidesign #webdesign #readability #uxdesign #designtips #landingpage #graphicdesign",
   "altText": "Two cards with the same paragraph about a design process. A is center aligned. B is left aligned."
+ },
+ {
+  "id": "ig64",
+  "dueAt": "2027-01-12T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig64-01.jpg"
+  ],
+  "caption": "Font weights and when to use each one.\n\nRegular 400 for body text. Medium 500 for labels, tabs and small interface text. Semibold 600 for headings inside apps and for buttons. Bold 700 for big headlines and the numbers people need to spot first.\n\nThree or four weights are plenty. Every extra weight is another file to load and another decision for the next designer.\n\n#typography #uidesign #fonts #designsystem #figma #uxdesign #webdesign #designtips",
+  "altText": "Cheat sheet of font weights: Regular 400 for body, Medium 500 for UI labels, Semibold 600 for headings and buttons, Bold 700 for headlines and key numbers."
+ },
+ {
+  "id": "ig65",
+  "dueAt": "2027-01-12T17:00:00+05:00",
+  "kind": "carousel",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig65-01.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig65-02.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig65-03.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig65-04.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig65-05.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig65-06.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig65-07.jpg"
+  ],
+  "caption": "Every state a segmented control needs, one per slide.\n\nSegmented controls are perfect for switching between two to five views of the same content, like day, week and month. One option is always selected, and the change happens instantly with no Apply button.\n\nIf the options are actions rather than views, use buttons instead.\n\n#uidesign #designsystem #uxdesign #figma #dashboarddesign #uitips #productdesign #iosdesign",
+  "altText": "Carousel showing five segmented control states for Day, Week and Month: default, hover, selected, focus and a disabled option, plus a summary slide."
+ },
+ {
+  "id": "ig66",
+  "dueAt": "2027-01-12T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig66-01.jpg"
+  ],
+  "caption": "A product card in an online store. Which rating is easier to trust?\n\nComment A or B before reading on.\n\nB. Four stars could mean 3.6 or 4.4, and from 3 reviews or 3,000. The exact number and the review count answer both questions in one line. People trust 4.6 from thousands of buyers more than a perfect score from five.\n\nKeep the stars if you like them, but always show the count.\n\n#ecommerce #uxdesign #uidesign #productdesign #shopify #conversion #designtips #webdesign",
+  "altText": "Two product cards for a $64 desk lamp. A shows only four star icons. B shows a star, 4.6 and 2,140 reviews."
+ },
+ {
+  "id": "ig67",
+  "dueAt": "2027-01-13T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig67-01.jpg"
+  ],
+  "caption": "The nested radius rule: outer radius equals inner radius plus padding.\n\nWhen a rounded box sits inside another, using the same radius for both makes the corners look uneven, thick at the corners and thin on the sides. Add the padding to the inner radius and the gap stays even all the way around.\n\nInner 12 with padding 8 means the outer radius should be 20.\n\n#uidesign #designtips #figma #designsystem #uitips #productdesign #webdesign #uxdesign",
+  "altText": "Cheat sheet of the nested radius rule with four examples: inner 8 plus padding 8 equals 16, inner 12 plus 8 equals 20, inner 12 plus 12 equals 24, inner 16 plus 16 equals 32."
+ },
+ {
+  "id": "ig68",
+  "dueAt": "2027-01-13T17:00:00+05:00",
+  "kind": "palette",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig68-01.jpg"
+  ],
+  "caption": "Neon Arcade: a five color palette for games, music and creator apps.\n\nA deep violet black and indigo for backgrounds, magenta for actions, electric cyan for highlights and live states, and a soft glow white for text. Two loud colors work here because the backgrounds stay very dark.\n\nEvery text pairing is contrast checked. Save it for your next app.\n\n#colorpalette #uidesign #gamedesign #darkui #designresources #appdesign #figma #branding",
+  "altText": "Bento grid of the Neon Arcade palette: Void, Indigo, Magenta, Cyan and Glow with hex codes, a type sample, a small card using the colors, and contrast checks."
+ },
+ {
+  "id": "ig69",
+  "dueAt": "2027-01-13T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig69-01.jpg"
+  ],
+  "caption": "A blog card in a list of articles. What should be clickable?\n\nComment A or B before reading on.\n\nB. People tap the image and the title first. If only a small \"Read more\" link works, those taps do nothing and the page feels broken. Make the whole card one link, with the title as the link text so screen readers announce something useful.\n\nIf the card has other buttons inside, like Save, keep them as separate targets.\n\n#uxdesign #uidesign #webdesign #mobiledesign #usability #accessibility #productdesign #designtips",
+  "altText": "Two blog cards. In A only a small Read more link is clickable. In B a dashed outline shows the whole card is clickable."
+ },
+ {
+  "id": "ig70",
+  "dueAt": "2027-01-14T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig70-01.jpg"
+  ],
+  "caption": "Letter spacing by text size.\n\nLarge headlines look loose at the default spacing, so pull them in: about minus 2 to minus 3 percent for display text and minus 1 percent for headings. Body text is already tuned by the font designer, so leave it alone. Small uppercase labels need the opposite, plus 4 to 8 percent, or the letters crowd together.\n\nSave this for your next type scale.\n\n#typography #uidesign #fonts #designtips #figma #webdesign #graphicdesign #uxdesign",
+  "altText": "Cheat sheet of letter spacing: minus 2 to 3 percent for display text, minus 1 percent for headings, 0 for body text, plus 4 to 8 percent for small uppercase labels."
+ },
+ {
+  "id": "ig71",
+  "dueAt": "2027-01-14T17:00:00+05:00",
+  "kind": "carousel",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig71-01.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig71-02.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig71-03.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig71-04.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig71-05.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig71-06.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig71-07.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig71-08.jpg"
+  ],
+  "caption": "Every state a search bar needs, one per slide.\n\nEmpty, focus, loading, results, no results and the clear button. The details that make it feel fast: a spinner inside the field so nothing jumps, bold letters on the part that matched, and arrow key support so people never need the mouse.\n\nWhen there are no results, repeat the search and suggest what to try next.\n\n#uidesign #searchux #designsystem #uxdesign #figma #uitips #productdesign #saas",
+  "altText": "Carousel showing six search bar states: empty with a shortcut hint, focus, loading spinner, results with highlighted matches, no results with a suggestion, and a clear button, plus a summary slide."
+ },
+ {
+  "id": "ig72",
+  "dueAt": "2027-01-14T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig72-01.jpg"
+  ],
+  "caption": "A sign up form for a global product. How should people pick their country?\n\nComment A or B before reading on.\n\nB. Scrolling through 195 countries in a dropdown is slow, especially on a phone. A field that filters as people type gets them there in three letters. Bonus points for matching other names too, so \"UK\", \"Britain\" and \"England\" all find the United Kingdom.\n\nEven better, preselect the likely country and let people change it.\n\n#formdesign #uxdesign #uidesign #signup #usability #productdesign #designtips #mobileux",
+  "altText": "Two country pickers. A is a long dropdown starting at Afghanistan with 195 options to scroll. B is a search field where typing pak shows Pakistan."
+ },
+ {
+  "id": "ig73",
+  "dueAt": "2027-01-15T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig73-01.jpg"
+  ],
+  "caption": "Name colors by their role, not by how they look.\n\nPrimary for actions and links. Surface for backgrounds and cards. Border for dividers and inputs. Text for primary and secondary text. Status for success, warning and danger.\n\nA token called \"lime 400\" has to be renamed when the brand changes. A token called \"primary\" just gets a new value, and every screen updates with it. It also makes dark mode much easier to add later.\n\n#designsystem #designtokens #uidesign #colorpalette #figma #darkmode #uxdesign #frontend",
+  "altText": "Cheat sheet of color roles with swatches: Primary for actions, Surface for backgrounds, Border for dividers, Text for primary and secondary text, Status for success, warning and danger."
+ },
+ {
+  "id": "ig74",
+  "dueAt": "2027-01-15T17:00:00+05:00",
+  "kind": "palette",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig74-01.jpg"
+  ],
+  "caption": "Ice Slate: a five color palette for health tech, SaaS and analytics.\n\nA cool slate and steel for backgrounds and surfaces, a deep teal for actions, ice blue for highlights and charts, and a frosty white for text. Cool tones read as calm and precise, which suits data and health.\n\nEvery text pairing is contrast checked. Save it for your next dashboard.\n\n#colorpalette #uidesign #healthtech #dashboarddesign #darkui #designresources #saas #figma",
+  "altText": "Bento grid of the Ice Slate palette: Slate, Steel, Teal, Ice and Frost with hex codes, a type sample, a small card using the colors, and contrast checks."
+ },
+ {
+  "id": "ig75",
+  "dueAt": "2027-01-15T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig75-01.jpg"
+  ],
+  "caption": "A cart where most people buy one or two. Stepper or dropdown for quantity?\n\nComment A or B before reading on.\n\nB. For small numbers, plus and minus buttons change the quantity in one tap and show the current value at a glance. A dropdown takes three taps and a scroll for the same result.\n\nFor large quantities, like ordering 250 units, a plain number field is faster than either.\n\n#ecommerce #uxdesign #uidesign #mobiledesign #checkout #productdesign #usability #designtips",
+  "altText": "Two cart items for coffee beans. A uses a dropdown for quantity. B uses a stepper with minus, 1 and plus buttons."
+ },
+ {
+  "id": "ig76",
+  "dueAt": "2027-01-16T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig76-01.jpg"
+  ],
+  "caption": "State layers: one way to make hover, focus and pressed states consistent everywhere.\n\nInstead of picking a new color for every state of every component, lay the text or icon color over the element at a set opacity: 8 percent for hover, 12 percent for focus and pressed, 16 percent while dragging. Disabled content drops to 38 percent.\n\nThese numbers come from Material Design and work on light and dark themes alike.\n\n#designsystem #uidesign #materialdesign #uxdesign #figma #microinteractions #uitips #designtips",
+  "altText": "Cheat sheet of state layer opacities: hover 8 percent, focus 12 percent with a ring, pressed 12 percent, dragged 16 percent, disabled content 38 percent."
+ },
+ {
+  "id": "ig77",
+  "dueAt": "2027-01-16T17:00:00+05:00",
+  "kind": "carousel",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig77-01.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig77-02.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig77-03.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig77-04.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig77-05.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig77-06.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig77-07.jpg"
+  ],
+  "caption": "Every state a card needs, one per slide.\n\nCards are often clickable, or used as options to choose from, so they need states like any button. Default, hover with a small lift, selected with a border and a check, disabled with a reason, and a loading skeleton in the exact same shape.\n\nIf the whole card is clickable, make it one link rather than a card full of separate tiny links.\n\n#uidesign #designsystem #uxdesign #figma #cards #webdesign #uitips #productdesign",
+  "altText": "Carousel showing five card states for a starter template card: default, hover with a lift, selected with a lime border and check, disabled with Available on Pro, and a loading skeleton, plus a summary slide."
+ },
+ {
+  "id": "ig78",
+  "dueAt": "2027-01-16T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig78-01.jpg"
+  ],
+  "caption": "Filters on a mobile shopping app. Which button is clearer?\n\nComment A or B before reading on.\n\nB. \"Show 124 results\" tells people what happens next and whether the filters went too far, before they leave the sheet. If the number drops to 0, they can loosen a filter right there instead of landing on an empty page.\n\nAdd a \"Clear all\" link once more than one filter is on.\n\n#ecommerce #mobiledesign #uxdesign #uidesign #filters #productdesign #uxwriting #designtips",
+  "altText": "Two mobile filter sheets with three filters selected. A ends with an Apply button. B has a Clear all link and a Show 124 results button."
+ },
+ {
+  "id": "ig79",
+  "dueAt": "2027-01-17T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig79-01.jpg"
+  ],
+  "caption": "A z-index scale that stays sane, so nobody types 9999 again.\n\nContent at 0 and sticky headers at 10. Dropdowns and popovers at 100. The modal backdrop at 200 and the modal at 300. Toasts at 400 and tooltips at 500, so they always appear on top.\n\nGive each layer a name in your design tokens, and leave gaps between them so new layers fit without renumbering everything.\n\n#frontend #css #designsystem #uidesign #webdevelopment #designtokens #uxdesign #designtips",
+  "altText": "Cheat sheet of a z-index scale: 0 to 10 for content and sticky headers, 100 for dropdowns, 200 to 300 for overlays and modals, 400 to 500 for toasts and tooltips."
+ },
+ {
+  "id": "ig80",
+  "dueAt": "2027-01-17T17:00:00+05:00",
+  "kind": "palette",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig80-01.jpg"
+  ],
+  "caption": "Terracotta Sand: a five color palette for home, interior and craft brands.\n\nA deep umber and warm clay for backgrounds, terracotta for actions, sand for highlights, and a soft linen for text. Earthy colors feel handmade and grounded, a nice change from the usual blue and purple.\n\nEvery text pairing is contrast checked. Save it for your next brand.\n\n#colorpalette #branding #uidesign #interiordesign #designresources #webdesign #figma #ecommerce",
+  "altText": "Bento grid of the Terracotta Sand palette: Umber, Clay, Terracotta, Sand and Linen with hex codes, a type sample, a small card using the colors, and contrast checks."
+ },
+ {
+  "id": "ig81",
+  "dueAt": "2027-01-17T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig81-01.jpg"
+  ],
+  "caption": "Same lime button, two label colors. Which would you ship?\n\nComment A or B before reading on.\n\nB. White text on a bright color like lime, yellow or light green almost disappears, about 1.1 to 1 contrast. Dark text on the same color passes easily. A simple rule: check the button label against its background, not against the page.\n\nBright brand colors work best with near black text.\n\n#accessibility #uidesign #colorcontrast #buttondesign #a11y #webdesign #designtips #branding",
+  "altText": "Two lime Get started buttons. A has white text with about 1.1 to 1 contrast. B has dark text with about 17 to 1 contrast."
+ },
+ {
+  "id": "ig82",
+  "dueAt": "2027-01-18T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig82-01.jpg"
+  ],
+  "caption": "How long should a toast message stay on screen?\n\nSimple confirmations like \"Saved\" or \"Copied\": about 4 seconds. Toasts with an action like Undo: 6 to 10 seconds, so people have time to react. Errors should stay until they are closed, because people need to read and act on them.\n\nAnd pause the timer while the cursor or keyboard focus is on the toast.\n\n#uxdesign #uidesign #microinteractions #designsystem #notifications #accessibility #productdesign #designtips",
+  "altText": "Cheat sheet of toast timing: 4 seconds for simple confirmations, 6 to 10 seconds with an action like Undo, errors stay until closed, and pause on hover or focus."
+ },
+ {
+  "id": "ig83",
+  "dueAt": "2027-01-18T17:00:00+05:00",
+  "kind": "carousel",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig83-01.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig83-02.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig83-03.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig83-04.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig83-05.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig83-06.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig83-07.jpg"
+  ],
+  "caption": "Every state a file upload needs, one per slide.\n\nIdle, drag over, uploading, done and error. Most upload problems are avoidable if the limits are shown up front: file types and maximum size, right in the drop zone.\n\nWhen something does fail, say exactly why, like \"Too large. Max 10 MB, this is 14 MB\", and keep a retry button next to the message.\n\n#uidesign #uxdesign #designsystem #fileupload #figma #saas #uitips #productdesign",
+  "altText": "Carousel showing five file upload states: idle drop zone with limits, drag over, uploading at 64 percent, done with a check, and an error saying the file is too large with Retry, plus a summary slide."
+ },
+ {
+  "id": "ig84",
+  "dueAt": "2027-01-18T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig84-01.jpg"
+  ],
+  "caption": "An inbox icon with lots of unread messages. How should the badge look?\n\nComment A or B before reading on.\n\nB. Past 99, the exact number stops being useful in a badge, and a long number covers the icon and breaks the layout. \"99+\" says \"a lot\" in a fixed width. The exact count can live inside the inbox, where there is room for it.\n\nFor some apps, a simple dot is enough.\n\n#uidesign #mobiledesign #uxdesign #notifications #appdesign #designtips #uitips #productdesign",
+  "altText": "Two inbox icons. A has a wide red badge reading 1,284 that covers the icon. B has a compact red badge reading 99 plus."
  }
 ]

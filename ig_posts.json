@@ -459,5 +459,233 @@
   ],
   "caption": "A list of orders is loading. Spinner or skeleton?\n\nComment A or B before reading on.\n\nB for content like lists, feeds and dashboards. A skeleton shows the shape of what's coming, so the page feels faster and nothing jumps when the data arrives. Spinners still make sense for short actions, like saving or submitting.\n\nMatch the skeleton to the actual layout, or it causes the same jump it was meant to prevent.\n\n#uxdesign #uidesign #loadingstate #skeletonscreen #productdesign #webapp #designtips #frontend",
   "altText": "Two loading states for an orders list. A shows a single spinner. B shows a skeleton of four list rows."
+ },
+ {
+  "id": "ig43",
+  "dueAt": "2027-01-05T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig43-01.jpg"
+  ],
+  "caption": "Avatar sizes for every layout: 24, 32, 40, 64 and 96.\n\n24 for mentions and dense tables, 32 for comments and chat, 40 for list rows and the top bar, 64 for profile cards, and 96 for the profile header itself.\n\nKeep initials at about 40 percent of the avatar size, and always design the fallback for people with no photo. Most profiles in a new product start without one.\n\n#uidesign #designsystem #uxdesign #figma #avatars #uitips #productdesign #designtips",
+  "altText": "Cheat sheet of avatar sizes: 24, 32, 40, 64 and 96, with where each one is used."
+ },
+ {
+  "id": "ig44",
+  "dueAt": "2027-01-05T17:00:00+05:00",
+  "kind": "carousel",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig44-01.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig44-02.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig44-03.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig44-04.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig44-05.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig44-06.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig44-07.jpg"
+  ],
+  "caption": "Every state a radio button needs, one per slide.\n\nRadios are for picking exactly one option from a short list, usually two to five. Design the unselected, selected, focus, disabled and error states, and make the whole label clickable.\n\nOne more detail: radios are round and checkboxes are square. Mixing them up tells people the wrong rule for how many they can pick.\n\n#uidesign #designsystem #formdesign #uxdesign #figma #accessibility #uitips #productdesign",
+  "altText": "Carousel showing five radio button states: unselected, selected, focus, disabled with a reason, and error, plus a summary slide."
+ },
+ {
+  "id": "ig45",
+  "dueAt": "2027-01-05T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig45-01.jpg"
+  ],
+  "caption": "A short contact form, halfway filled in. Labels or placeholders?\n\nComment A or B before reading on.\n\nB. Once people start typing, a placeholder disappears, so in A nobody can tell which field held what without deleting their answer. Placeholder grey text also usually fails contrast and can look like a field that is already filled.\n\nKeep the label above the field. Use placeholders only for an example of the format, if at all.\n\n#formdesign #uxdesign #uidesign #accessibility #usability #productdesign #designtips #webdesign",
+  "altText": "Two contact forms. A has no labels, only values inside the fields. B has Email, Phone and Company labels above each field."
+ },
+ {
+  "id": "ig46",
+  "dueAt": "2027-01-06T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig46-01.jpg"
+  ],
+  "caption": "Modal widths that fit the job: 400, 560 and 800.\n\n400 for confirmations and short messages, 560 for forms with a few fields, 800 for tables and previews. On mobile, a full width sheet from the bottom is easier to reach than a box in the middle.\n\nIf a modal needs more than 800, it probably wants to be its own page.\n\n#uidesign #modal #designsystem #uxdesign #figma #webdesign #uitips #designtips",
+  "altText": "Cheat sheet of modal widths: 400 small, 560 medium, 800 large, and a full width bottom sheet on mobile."
+ },
+ {
+  "id": "ig47",
+  "dueAt": "2027-01-06T17:00:00+05:00",
+  "kind": "palette",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig47-01.jpg"
+  ],
+  "caption": "Coral Reef: a five color palette for travel, food and lifestyle apps.\n\nA deep teal black and a dark lagoon for backgrounds, a warm coral for actions, seafoam for highlights and charts, and a soft shell white for text. Warm and cool together feels lively without getting loud.\n\nEvery text pairing is contrast checked. Save it for your next app.\n\n#colorpalette #uidesign #appdesign #travelapp #designresources #darkui #figma #branding",
+  "altText": "Bento grid of the Coral Reef palette: Abyss, Lagoon, Coral, Seafoam and Shell with hex codes, a type sample, a small card using the colors, and contrast checks."
+ },
+ {
+  "id": "ig48",
+  "dueAt": "2027-01-06T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig48-01.jpg"
+  ],
+  "caption": "An online store with 310 products. Infinite scroll or a load more button?\n\nComment A or B before reading on.\n\nB for most stores. Infinite scroll keeps pushing the footer away, makes it hard to come back to the same spot, and gives no sense of how much is left. A load more button keeps people in control and the count shows progress.\n\nInfinite scroll still suits feeds, where people browse without a goal.\n\n#uxdesign #ecommerce #uidesign #webdesign #productdesign #usability #designtips #shopify",
+  "altText": "Two product grids. A ends with a Loading more spinner. B ends with Showing 24 of 310 and a Load more button."
+ },
+ {
+  "id": "ig49",
+  "dueAt": "2027-01-07T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig49-01.jpg"
+  ],
+  "caption": "Image sizes for social posts, so nothing gets cropped.\n\nInstagram post: 1080 by 1350, the 4:5 portrait that takes up the most room in the feed. Stories and reels: 1080 by 1920. Link previews: 1200 by 630, the Open Graph size most sites use. YouTube thumbnails: 1280 by 720. X images: 1600 by 900.\n\nKeep text away from the edges. Apps add their own buttons and crop slightly on some screens.\n\n#socialmediadesign #instagramtips #graphicdesign #contentcreator #designtips #uidesign #figma #marketing",
+  "altText": "Cheat sheet of social image sizes: Instagram post 1080 by 1350, stories 1080 by 1920, link preview 1200 by 630, YouTube 1280 by 720, X 1600 by 900."
+ },
+ {
+  "id": "ig50",
+  "dueAt": "2027-01-07T17:00:00+05:00",
+  "kind": "type",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig50-01.jpg"
+  ],
+  "caption": "Fraunces and Inter: a font pairing for warm, friendly brands.\n\nFraunces is a serif with soft, rounded details that feel handmade, which suits bakeries, cafes, books and lifestyle products. Inter handles prices, buttons and long text without fuss.\n\nUse the serif for headlines and short quotes, and let Inter do everything else.\n\nBoth are free on Google Fonts. Save this for your next brand.\n\n#fontpairing #typography #branding #webdesign #fonts #uidesign #designresources #smallbusiness",
+  "altText": "Bento grid of the Fraunces and Inter font pairing, with large Aa samples, a headline and paragraph in use, and suggested sizes."
+ },
+ {
+  "id": "ig51",
+  "dueAt": "2027-01-07T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig51-01.jpg"
+  ],
+  "caption": "A form where most fields are required. How should they be marked?\n\nComment A or B before reading on.\n\nB. When most fields are required, mark the few optional ones instead. It is less visual noise, and the word \"optional\" is clearer than a small red symbol that needs a legend. The GOV.UK Design System follows this approach.\n\nBetter still, ask whether each optional field needs to be there at all.\n\n#formdesign #uxdesign #uidesign #usability #productdesign #accessibility #designtips #webdesign",
+  "altText": "Two forms. A marks three fields with an asterisk and has a legend. B has no asterisks and labels the last field Company (optional)."
+ },
+ {
+  "id": "ig52",
+  "dueAt": "2027-01-08T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig52-01.jpg"
+  ],
+  "caption": "The anatomy of a form field: label, hint, input and error.\n\nLabel: 14 to 16, semibold, 6 to 8 above the input. Hint: only when the format or the reason isn't obvious. Input: 40 to 48 high, with 16px text on mobile so iOS doesn't zoom in when someone taps it. Error: right under the input, saying how to fix it.\n\nKeep 20 to 24 between fields so each label clearly belongs to its own input.\n\n#formdesign #uidesign #uxdesign #designsystem #figma #mobiledesign #uitips #designtips",
+  "altText": "Cheat sheet of form field anatomy: label, optional hint, a 44 high input with 16px text on mobile, and an error message below."
+ },
+ {
+  "id": "ig53",
+  "dueAt": "2027-01-08T17:00:00+05:00",
+  "kind": "carousel",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig53-01.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig53-02.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig53-03.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig53-04.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig53-05.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig53-06.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig53-07.jpg"
+  ],
+  "caption": "Every state a filter chip needs, one per slide.\n\nChips are small, so their states have to be obvious. Off chips need a visible border, selected chips need a check icon and not just a color change, and a chip with no results should say so with a count.\n\nAdd a clear way to reset all filters once two or more are on.\n\n#uidesign #designsystem #uxdesign #figma #filters #ecommerce #uitips #productdesign",
+  "altText": "Carousel showing five filter chip states: default, hover, selected with check icons, focus, and disabled with a zero count, plus a summary slide."
+ },
+ {
+  "id": "ig54",
+  "dueAt": "2027-01-08T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig54-01.jpg"
+  ],
+  "caption": "Opening a business account takes 12 fields. One long form or steps?\n\nComment A or B before reading on.\n\nB, when the fields fall into clear groups. Steps make a long task feel manageable, let people focus on one topic at a time, and the progress bar shows how much is left. Each step can also be checked before moving on.\n\nFor short forms of five or six fields, one page is still faster.\n\n#formdesign #uxdesign #uidesign #onboarding #fintech #productdesign #usability #designtips",
+  "altText": "Two account forms. A shows nine fields stacked on one long page. B shows step 1 of 3 with a progress bar, three fields and a Continue button."
+ },
+ {
+  "id": "ig55",
+  "dueAt": "2027-01-09T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig55-01.jpg"
+  ],
+  "caption": "Table row heights that work: 36, 48 and 64.\n\n36 for data heavy tools where people scan many rows at once. 48 as the default for most admin panels. 64 for rows with avatars or two lines of text.\n\nTwo details that make any table easier to read: right align numbers, and turn on tabular figures so the digits line up in columns.\n\n#uidesign #dashboarddesign #tables #saasdesign #uxdesign #figma #designsystem #designtips",
+  "altText": "Cheat sheet of table row heights: 36 compact, 48 default, 64 comfortable, plus a tip to right align numbers with tabular figures."
+ },
+ {
+  "id": "ig56",
+  "dueAt": "2027-01-09T17:00:00+05:00",
+  "kind": "palette",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig56-01.jpg"
+  ],
+  "caption": "Graphite Amber: a five color palette for tools, finance and productivity apps.\n\nA neutral graphite and a slightly lighter iron for backgrounds, a deep amber for actions, honey for highlights and charts, and a warm linen for text. Neutral greys with one warm accent feel focused and grown up.\n\nEvery text pairing is contrast checked. Save it for your next dashboard.\n\n#colorpalette #uidesign #darkui #dashboarddesign #designresources #saas #figma #productdesign",
+  "altText": "Bento grid of the Graphite Amber palette: Graphite, Iron, Amber, Honey and Linen with hex codes, a type sample, a small card using the colors, and contrast checks."
+ },
+ {
+  "id": "ig57",
+  "dueAt": "2027-01-09T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig57-01.jpg"
+  ],
+  "caption": "Someone clicks Create account with one field empty. Disable the button, or let them click and explain?\n\nComment A or B before reading on.\n\nB. A disabled button gives no reason, so people hunt through the form or think it's broken. Keeping it active and pointing to the exact field that needs attention gets them unstuck in one step.\n\nAs a bonus, disabled buttons are often low contrast and skipped by keyboard focus.\n\n#uxdesign #uidesign #formdesign #buttondesign #accessibility #productdesign #usability #designtips",
+  "altText": "Two sign up forms with an empty phone field. A has a greyed out disabled Create account button. B has an active button and an error under Phone saying Enter your phone number."
+ },
+ {
+  "id": "ig58",
+  "dueAt": "2027-01-10T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig58-01.jpg"
+  ],
+  "caption": "A spacing scale in four steps, all built on 4 and 8.\n\n4 and 8 inside components, like the gap between an icon and its label. 12 and 16 between related items. 24 and 32 between groups and cards. 48 and 64 between sections of a page.\n\nThe rule behind it: things that belong together sit closer than things that don't. Get that right and most layouts sort themselves out.\n\n#uidesign #spacing #designsystem #layoutdesign #figma #uxdesign #webdesign #designtips",
+  "altText": "Cheat sheet of a spacing scale: 4 and 8 inside components, 12 and 16 between related items, 24 and 32 between groups, 48 and 64 between sections."
+ },
+ {
+  "id": "ig59",
+  "dueAt": "2027-01-10T17:00:00+05:00",
+  "kind": "palette",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig59-01.jpg"
+  ],
+  "caption": "Desert Rose: a five color palette for beauty, fashion and wellness brands.\n\nA warm near black and a dark clay for backgrounds, a deep rose for actions, blush for highlights, and a sandy white for text. It feels soft and premium without turning pastel.\n\nEvery text pairing is contrast checked. Save it for your next brand.\n\n#colorpalette #branding #uidesign #beautybrand #designresources #webdesign #figma #ecommerce",
+  "altText": "Bento grid of the Desert Rose palette: Night, Clay, Rose, Blush and Sand with hex codes, a type sample, a small card using the colors, and contrast checks."
+ },
+ {
+  "id": "ig60",
+  "dueAt": "2027-01-10T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig60-01.jpg"
+  ],
+  "caption": "A settings form that has a Save button. Toggles or checkboxes?\n\nComment A or B before reading on.\n\nB. A toggle works like a light switch: people expect the change to happen the moment they flip it. Put toggles in a form that still needs Save and some people will leave without saving. Checkboxes clearly mean \"choose, then confirm\".\n\nUse toggles when the change applies instantly, checkboxes when there is a Save step.\n\n#uxdesign #uidesign #formdesign #settings #productdesign #usability #designsystem #designtips",
+  "altText": "Two settings forms with a Save button. A uses toggles for three email preferences. B uses checkboxes for the same options."
+ },
+ {
+  "id": "ig61",
+  "dueAt": "2027-01-11T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig61-01.jpg"
+  ],
+  "caption": "Aspect ratios and where each one fits.\n\n1:1 for avatars, thumbnails and product grids. 4:5 for Instagram posts and product photos. 3:2 for blog images and cards. 16:9 for video and hero images. 9:16 for stories and full screen mobile.\n\nIn code, set aspect-ratio on the image box so the page saves the space before the image loads and nothing jumps.\n\n#uidesign #webdesign #imagery #responsivedesign #css #frontend #uxdesign #designtips",
+  "altText": "Cheat sheet of aspect ratios: 1:1, 4:5, 3:2, 16:9 and 9:16, with where each one is used."
+ },
+ {
+  "id": "ig62",
+  "dueAt": "2027-01-11T17:00:00+05:00",
+  "kind": "carousel",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig62-01.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig62-02.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig62-03.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig62-04.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig62-05.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig62-06.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig62-07.jpg"
+  ],
+  "caption": "Every state a text link needs, one per slide.\n\nDefault, hover, focus, visited and external. The easiest win: keep the underline. Color alone is hard to spot for people with color blindness, and it fails accessibility guidelines unless the contrast with the text around it is high enough.\n\nAnd write link text that makes sense on its own, so \"the setup guide\" instead of \"click here\".\n\n#webdesign #uidesign #accessibility #a11y #uxdesign #uxwriting #frontend #designtips",
+  "altText": "Carousel showing five text link states: default underlined, hover, focus outline, visited in a different color, and external with an icon, plus a summary slide."
+ },
+ {
+  "id": "ig63",
+  "dueAt": "2027-01-11T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig63-01.jpg"
+  ],
+  "caption": "The same text, two alignments. Which is easier to read?\n\nComment A or B before reading on.\n\nB. With left aligned text, every line starts in the same place, so eyes find the next line without searching. Centered text makes each line start somewhere new, which is fine for a short headline but tiring for a paragraph.\n\nCenter two lines or fewer. Left align everything longer.\n\n#typography #uidesign #webdesign #readability #uxdesign #designtips #landingpage #graphicdesign",
+  "altText": "Two cards with the same paragraph about a design process. A is center aligned. B is left aligned."
  }
 ]

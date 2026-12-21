@@ -1220,5 +1220,194 @@
   "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj22.jpg",
   "altText": "Two email fields. A shows a red error, Enter a valid email address, while the person has only typed sar. B shows sar with a neutral focus ring while typing, and a check mark with Looks good once the full email is entered.",
   "firstComment": null
+ },
+ {
+  "id": "lj23",
+  "type": "tip",
+  "dueAt": "2027-01-18T13:00:00+05:00",
+  "text": "\"The future of finance, reimagined\" next to a stock photo of people smiling at a laptop. Visitors still don't know what the product does.\n\nA plain headline that says what people get, plus a screenshot of the product doing it, answers the first question in a few seconds. The product is the most convincing image you have.\n\nWhat's in the hero of your homepage today?\n\n#LandingPage #WebDesign #ConversionRate",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj23.jpg",
+  "altText": "Two hero sections. A says The future of finance, reimagined, with a stock photo placeholder. B says Send invoices and get paid on time, with a screenshot of an invoice list showing paid and due invoices.",
+  "firstComment": null
+ },
+ {
+  "id": "lj24",
+  "type": "tip",
+  "dueAt": "2027-01-18T17:00:00+05:00",
+  "text": "\"Great service, highly recommend!\" could be about anything, from anyone.\n\nThe testimonials that convince people describe a before and after in the customer's own words, with a full name, a role and a company. When asking clients for a quote, ask what changed for them, not whether they liked it.\n\nWhat's the most specific thing a customer has said about your product?\n\n#Marketing #LandingPage #SaaS",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj24.jpg",
+  "altText": "Two testimonial cards. A says Great service, highly recommend, from John D. B says month end used to take three days and now it is done by Monday lunch, from Priya Raman, finance lead at Northwind Logistics.",
+  "firstComment": null
+ },
+ {
+  "id": "lj25",
+  "type": "tip",
+  "dueAt": "2027-01-18T20:00:00+05:00",
+  "text": "When someone taps a phone number field and gets a full letter keyboard, they have to switch to numbers for every single digit.\n\nEach field can ask the phone for the right keyboard: numbers for phone and card fields, an @ key for email, a .com key for web addresses. It's one attribute per field in the code, and it makes every form faster on mobile.\n\nWhich form on your site do people fill in most on a phone?\n\n#MobileDesign #FormDesign #UXDesign",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj25.jpg",
+  "altText": "Two phones with a phone number field. A shows a full letter keyboard. B shows a large number pad.",
+  "firstComment": null
+ },
+ {
+  "id": "lj26",
+  "type": "tip",
+  "dueAt": "2027-01-19T13:00:00+05:00",
+  "text": "A legend under a line chart makes people match colors back and forth: which green was Organic again?\n\nLabeling each line at its end lets people read the chart in one pass, and it still works for people who struggle to tell colors apart. Keep the legend only when lines overlap too much to label.\n\nDo the charts in your product use a legend or direct labels?\n\n#DataVisualization #DashboardDesign #UXDesign",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj26.jpg",
+  "altText": "Two line charts of sign ups by channel. A uses a legend below for Organic, Paid ads and Referral. B labels each line directly at its end.",
+  "firstComment": null
+ },
+ {
+  "id": "lj27",
+  "type": "tip",
+  "dueAt": "2027-01-19T17:00:00+05:00",
+  "text": "If a Pay button looks the same after it's clicked, impatient people click again. Sometimes that means two charges, two orders or two support tickets.\n\nThe button should react the moment it's pressed: show that it's working, stop accepting clicks, then confirm when it's done. The same goes for Send, Submit and Save anywhere in a product.\n\nHas a double click ever caused a problem in your product?\n\n#UXDesign #Checkout #ProductDesign",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj27.jpg",
+  "altText": "A Pay $49 button that does not change after a click leads to two $49 charges. Below, the better version changes to Paying with a spinner, then to Paid with a check.",
+  "firstComment": null
+ },
+ {
+  "id": "lj28",
+  "type": "tip",
+  "dueAt": "2027-01-19T20:00:00+05:00",
+  "text": "When a sync is delayed or a feature is down, silence is the worst option. People see odd numbers, assume their data is wrong and flood support.\n\nA short banner inside the product does most of the work: what's affected, whether their data is safe, and when the next update comes. Clear and calm beats perfect.\n\nHow does your product tell users when something isn't working?\n\n#SaaS #ProductDesign #CustomerExperience",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj28.jpg",
+  "altText": "Two dashboards with a balance last synced 6 hours ago. A shows no explanation. B shows a banner saying bank sync is delayed, money is safe, balances may be up to 6 hours old, next update 10:45.",
+  "firstComment": null
+ },
+ {
+  "id": "lj29",
+  "type": "tip",
+  "dueAt": "2027-01-20T13:00:00+05:00",
+  "text": "A form with seven fields looks like a lot of work, even if most of them have good defaults that almost nobody changes.\n\nShow the two or three fields everyone needs, and put the rest behind \"Advanced settings\" with a count of what's inside. Beginners get a short form, and experts are still one click from everything.\n\nWhich form in your product could lose half its fields?\n\n#FormDesign #UXDesign #SaaS",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj29.jpg",
+  "altText": "Two New project forms. A shows seven fields at once. B shows only Name and Template, with an Advanced settings row that says 5 options.",
+  "firstComment": null
+ },
+ {
+  "id": "lj30",
+  "type": "tip",
+  "dueAt": "2027-01-20T17:00:00+05:00",
+  "text": "Many email apps block images until the reader allows them. If the headline, the offer and the button are all inside one big image, those people see empty boxes.\n\nPut the headline, the main message and the button in live HTML text, with a background color behind them. Images then add to the email instead of carrying it.\n\nHave you ever looked at your newsletter with images turned off?\n\n#EmailMarketing #EmailDesign #Klaviyo",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj30.jpg",
+  "altText": "Two emails for a winter menu. A shows only blocked image placeholders. B shows the headline and text in HTML on a colored block and a Book a table button, with one blocked image between.",
+  "firstComment": null
+ },
+ {
+  "id": "lj31",
+  "type": "tip",
+  "dueAt": "2027-01-20T20:00:00+05:00",
+  "text": "A simple rule that clears up a lot of interface confusion.\n\nButtons change something on the current page: save, send, delete, open a dialog. Links take people somewhere else: another page, a section, a file. Mixing them up breaks things people rely on, like opening links in a new tab, and it confuses screen readers.\n\nWhich one do you see misused most often?\n\n#UXDesign #UIDesign #Accessibility",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj31.jpg",
+  "altText": "A card titled Buttons do with Save changes, Send invoice and Delete buttons, and a card titled Links go with View pricing, Read the docs and Download PDF links. A note warns that mixing them confuses screen readers and new tabs.",
+  "firstComment": null
+ },
+ {
+  "id": "lj32",
+  "type": "tip",
+  "dueAt": "2027-01-21T13:00:00+05:00",
+  "text": "Pie charts work for two or three parts of a whole. With nine slices, people can't compare the sizes and spend their time matching colors to a legend.\n\nA sorted bar chart shows the same data with the biggest item first, labels right next to each bar, and exact values people can read without guessing.\n\nWhere in your reports would a bar chart do better?\n\n#DataVisualization #DashboardDesign #Analytics",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj32.jpg",
+  "altText": "A pie chart with nine colored slices of sign up sources next to a sorted horizontal bar chart of the same data, from Search at 31 percent down to Other at 2 percent.",
+  "firstComment": null
+ },
+ {
+  "id": "lj33",
+  "type": "tip",
+  "dueAt": "2027-01-21T17:00:00+05:00",
+  "text": "Long plan comparison tables have one common problem: after a few rows, nobody remembers which column was Pro.\n\nMake the header row with plan names, prices and buttons stick to the top while the table scrolls. People can compare features and choose a plan at the exact row that convinced them.\n\nHow long is the comparison table on your pricing page?\n\n#PricingPage #SaaS #UXDesign",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj33.jpg",
+  "altText": "Two plan comparison tables. A has scrolled past the plan names. B keeps a sticky header with Starter at $9, Pro at $29 and Business at $79, each with a Choose button.",
+  "firstComment": null
+ },
+ {
+  "id": "lj34",
+  "type": "tip",
+  "dueAt": "2027-01-21T20:00:00+05:00",
+  "text": "A red Delete button sitting right beside Save is one quick tap away from a very bad day.\n\nMove destructive actions into their own section, often called a danger zone, away from the everyday buttons. Use an outline style rather than a big filled red button, and confirm with a clear description of what will be lost.\n\nWhere does Delete live in your product?\n\n#UXDesign #ProductDesign #SaaS",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj34.jpg",
+  "altText": "Two project settings cards. A has Delete, Cancel and Save in one row. B has Cancel and Save, and a separate Danger zone section below with an outlined Delete button.",
+  "firstComment": null
+ },
+ {
+  "id": "lj35",
+  "type": "tip",
+  "dueAt": "2027-01-22T13:00:00+05:00",
+  "text": "\"Invalid format\" on a phone number is the form's problem, not the customer's. People type spaces, dashes and brackets out of habit.\n\nAccept whatever they enter, strip the extra characters, and format it consistently behind the scenes. Show it back nicely formatted so they can check it. Fewer errors, fewer abandoned forms.\n\nWhat format does your form insist on today?\n\n#FormDesign #UXDesign #Ecommerce",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj35.jpg",
+  "altText": "A phone field showing an Invalid format error for +92 300 123 4567. Below, three different ways of typing the same number all turn into +92 300 1234567.",
+  "firstComment": null
+ },
+ {
+  "id": "lj36",
+  "type": "tip",
+  "dueAt": "2027-01-22T17:00:00+05:00",
+  "text": "\"What will you use it for first?\" takes five seconds to answer and changes everything that comes after it.\n\nSomeone who picks invoicing sees invoicing on their home screen and in their setup steps, instead of a tour of every feature. Keep it to one question, show why you're asking, and let people skip it.\n\nWhat's the one question your onboarding should ask?\n\n#Onboarding #SaaS #ProductDesign",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj36.jpg",
+  "altText": "An onboarding step asking What will you use it for first, with three cards: Send invoices selected, Track expenses and Run payroll, and a note that the home screen and setup steps will focus on invoicing.",
+  "firstComment": null
+ },
+ {
+  "id": "lj37",
+  "type": "tip",
+  "dueAt": "2027-01-22T20:00:00+05:00",
+  "text": "Title Case On Every Button And Menu Item makes an interface harder to scan, because every word competes for attention.\n\nSentence case, with only the first word and names capitalized, reads like normal writing and is easier to keep consistent across a team. Many large design systems, including Material and Atlassian, recommend it.\n\nWhich style does your product use?\n\n#UXWriting #UIDesign #DesignSystems",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj37.jpg",
+  "altText": "Two menus. A uses Title Case such as Create New Project From Template and a Save And Continue button. B uses sentence case such as Create new project from template and Save and continue.",
+  "firstComment": null
+ },
+ {
+  "id": "lj38",
+  "type": "tip",
+  "dueAt": "2027-01-23T13:00:00+05:00",
+  "text": "Uptime went from 96.2 to 98.4 percent. With the axis starting at 95, the last bar looks three times taller than the first, and the chart tells a story the data doesn't.\n\nBar lengths are read as amounts, so bars should start at zero. If the small change is the point, use a line chart or show the change as a number instead.\n\nHave you seen a chart like this in a board deck?\n\n#DataVisualization #Analytics #DashboardDesign",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj38.jpg",
+  "altText": "Two bar charts of quarterly uptime from 96.2 to 98.4 percent. A starts the axis at 95 and the last bar looks three times taller. B starts at 0 and shows a small, steady gain.",
+  "firstComment": null
+ },
+ {
+  "id": "lj39",
+  "type": "tip",
+  "dueAt": "2027-01-23T17:00:00+05:00",
+  "text": "A screen reader reading \"image underscore zero four two three dot png\" helps nobody.\n\nGood alt text describes what the image is for in that spot. For a chart, that's the takeaway: what grew, by how much, over what time. Decorative images can have empty alt text so screen readers skip them.\n\nDoes your CMS make alt text easy to add?\n\n#Accessibility #WebDesign #UXWriting",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj39.jpg",
+  "altText": "The same line chart twice. With A, a screen reader reads out the file name. With B, it reads Line chart: sign ups grew from 1,200 in January to 3,400 in June.",
+  "firstComment": null
+ },
+ {
+  "id": "lj40",
+  "type": "tip",
+  "dueAt": "2027-01-23T20:00:00+05:00",
+  "text": "People hesitate on a pricing page for the same few reasons: cancelling, extra fees, what happens to their data, and switching plans later.\n\nA short FAQ right beside or under the plans answers those questions at the moment they come up, instead of on a help page nobody visits. Keep the answers to one or two plain sentences.\n\nWhich question do your sales calls hear most often?\n\n#PricingPage #SaaS #ConversionRate",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj40.jpg",
+  "altText": "A $29 per month Pro plan card next to a short FAQ titled Questions before you start, with Can I cancel anytime answered as Yes, in two clicks from settings, plus three more questions.",
+  "firstComment": null
+ },
+ {
+  "id": "lj41",
+  "type": "tip",
+  "dueAt": "2027-01-24T13:00:00+05:00",
+  "text": "Phones and browsers already know most people's name, address and card details. Forms only need to tell them which field is which.\n\nCorrect field types and autocomplete labels let one tap fill five fields. Custom fields that confuse autofill, or turn it off, make people type everything by hand on a small screen.\n\nHave you tested your checkout with autofill on a phone?\n\n#Checkout #MobileDesign #Ecommerce",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj41.jpg",
+  "altText": "A phone showing a shipping address form with an autofill suggestion for a saved address under the Full name field, and a note that one tap fills all five fields.",
+  "firstComment": null
+ },
+ {
+  "id": "lj42",
+  "type": "tip",
+  "dueAt": "2027-01-24T17:00:00+05:00",
+  "text": "Power users keep many tabs open. If every page title is just the product name, they click through tabs one by one to find the invoice they were working on.\n\nPut the page or item name first and the product name last, and add unread counts where they matter. It's a one line change per page, and people notice it every day.\n\nWhat does your page title say right now?\n\n#WebDesign #SaaS #UXDesign",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj42.jpg",
+  "altText": "Two rows of browser tabs. In A, every tab says Acme. In B, the tabs say 3 Inbox, Invoice 2041, Reports and Settings, each followed by Acme.",
+  "firstComment": null
+ },
+ {
+  "id": "lj43",
+  "type": "tip",
+  "dueAt": "2027-01-24T20:00:00+05:00",
+  "text": "Style guides for essays say to spell out small numbers. Interfaces are different, because people scan them rather than read them.\n\n\"3 new messages\" is spotted faster than \"three new messages\", and digits are easier to compare and remember. Save words for the rare cases where a number starts a sentence or reads oddly as a digit.\n\nDoes your product write numbers as words anywhere?\n\n#UXWriting #UIDesign #ProductDesign",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/glass/lj43.jpg",
+  "altText": "Two notifications. A says You have three new messages and twelve tasks due in the next five days. B says 3 new messages and 12 tasks due in the next 5 days, with the numbers in bold.",
+  "firstComment": null
  }
 ]

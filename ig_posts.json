@@ -1161,5 +1161,215 @@
   ],
   "caption": "Sorting a list of products. Which sort button is clearer?\n\nComment A or B before reading on.\n\nB. \"Sort\" alone hides the current order, so people can't tell whether they're looking at the newest, the cheapest or the most popular items. Showing the current choice in the button answers that and still opens the same menu.\n\nThe same idea works for filters: show what's applied, not just the word \"Filter\".\n\n#ecommerce #uxdesign #uidesign #productdesign #usability #webdesign #designtips #shopify",
   "altText": "Two sort controls next to 124 products. A is a button that only says Sort. B says Sort: Newest first."
+ },
+ {
+  "id": "ig106",
+  "dueAt": "2027-01-26T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig106-01.jpg"
+  ],
+  "caption": "The anatomy of a button, in five specs.\n\nHeight: 44 to 48 so it's easy to tap. Side padding: 16 to 24. Icons at 20px with an 8px gap to the label. Labels in semibold sentence case that say what happens, like \"Create account\". And a corner radius that matches your input fields, so forms look like one family.\n\nSave this for your next design system.\n\n#uidesign #buttondesign #designsystem #figma #uxdesign #uitips #productdesign #designtips",
+  "altText": "Cheat sheet of button anatomy: height 44 to 48, side padding 16 to 24, 20px icon with an 8px gap, semibold sentence case label, and a radius that matches the inputs."
+ },
+ {
+  "id": "ig107",
+  "dueAt": "2027-01-26T17:00:00+05:00",
+  "kind": "carousel",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig107-01.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig107-02.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig107-03.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig107-04.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig107-05.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig107-06.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig107-07.jpg"
+  ],
+  "caption": "Every state a slider needs, one per slide.\n\nDefault with the value shown, dragging with a value bubble, keyboard focus, a two thumb range, and disabled with a reason. Sliders are great for rough ranges like price or distance.\n\nFor exact numbers, pair the slider with a small input field, because dragging to exactly $437 on a phone is close to impossible.\n\n#uidesign #designsystem #uxdesign #figma #filters #ecommerce #uitips #productdesign",
+  "altText": "Carousel showing five slider states for a max price filter: default, dragging with a value bubble, focus, a two thumb range from $200 to $700, and disabled, plus a summary slide."
+ },
+ {
+  "id": "ig108",
+  "dueAt": "2027-01-26T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig108-01.jpg"
+  ],
+  "caption": "A form asks a simple yes or no question. Dropdown or buttons?\n\nComment A or B before reading on.\n\nB. With two or three options, a dropdown hides choices that would easily fit on screen, and turns one tap into two. A segmented control or radio buttons show every option at once and make the answer obvious at a glance.\n\nSave dropdowns for lists that are too long to show.\n\n#formdesign #uxdesign #uidesign #usability #productdesign #mobileux #designtips #forms",
+  "altText": "Two versions of the question Are you VAT registered. A is a dropdown that says Select. B is a segmented control with Yes and No, with Yes selected."
+ },
+ {
+  "id": "ig109",
+  "dueAt": "2027-01-27T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig109-01.jpg"
+  ],
+  "caption": "Color rules for charts.\n\nDifferent categories: up to about six clearly different colors. Amounts: one color from light to dark. Values above and below a midpoint: two colors with a neutral middle. A single takeaway: everything grey and one accent color.\n\nAnd never rely on color alone. Labels on the data help everyone, including people who see color differently.\n\n#datavisualization #dashboarddesign #uidesign #colorpalette #analytics #accessibility #designtips #figma",
+  "altText": "Cheat sheet of chart color rules: up to 6 hues for categories, one hue light to dark for amounts, two hues with a neutral middle for above and below, grey with one accent to highlight, and labels as well as color."
+ },
+ {
+  "id": "ig110",
+  "dueAt": "2027-01-27T17:00:00+05:00",
+  "kind": "type",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig110-01.jpg"
+  ],
+  "caption": "Fraunces and Manrope: a font pairing for travel, lifestyle and friendly SaaS brands.\n\nFraunces is a soft serif that gives headlines warmth and character. Manrope is a modern geometric sans with wide, open letters, so it stays readable in buttons, forms and small labels.\n\nThe pairing works because they contrast: one has personality, the other stays out of the way.\n\nBoth are free on Google Fonts. Save this for your next project.\n\n#fontpairing #typography #branding #webdesign #fonts #uidesign #designresources #figma",
+  "altText": "Bento grid of the Fraunces and Manrope font pairing, with large Aa samples, a headline and paragraph in use, and suggested sizes."
+ },
+ {
+  "id": "ig111",
+  "dueAt": "2027-01-27T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig111-01.jpg"
+  ],
+  "caption": "An online store with photos from different sources. Which grid looks finished?\n\nComment A or B before reading on.\n\nB. When every image has its own shape, names and prices end up at different heights and the page looks messy, however good the photos are. Cropping everything to one aspect ratio, like 4:5 or 1:1, lines the grid up and makes products easier to compare.\n\nSet the ratio in code so new uploads follow it automatically.\n\n#ecommerce #webdesign #uidesign #productphotography #shopify #uxdesign #designtips #layout",
+  "altText": "Two product grids. A has images of different heights, so titles do not line up. B crops all images to the same 4 to 5 ratio."
+ },
+ {
+  "id": "ig112",
+  "dueAt": "2027-01-28T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig112-01.jpg"
+  ],
+  "caption": "A landing page, top to bottom, in the order visitors' questions come up.\n\nThe hero says what it is and who it's for, with one main button. Proof sits right under it: logos, ratings, a key number. Then how it works, features written as benefits, pricing with a short FAQ, and a final call to action that repeats the main button.\n\nNot every page needs every section, but this order rarely goes wrong.\n\n#landingpage #webdesign #uidesign #conversion #saas #marketing #uxdesign #designtips",
+  "altText": "Cheat sheet of landing page sections in order: hero, proof, how it works, features as benefits, pricing and FAQ, and a final call to action."
+ },
+ {
+  "id": "ig113",
+  "dueAt": "2027-01-28T17:00:00+05:00",
+  "kind": "carousel",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig113-01.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig113-02.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig113-03.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig113-04.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig113-05.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig113-06.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig113-07.jpg"
+  ],
+  "caption": "Every kind of avatar to design, one per slide.\n\nPhoto, initials, a fallback icon, an avatar with a status dot, and a group with a count. Initials matter most, because most people never upload a photo. Generate the background color from the name so each person keeps the same color everywhere.\n\nGive status dots a ring in the background color so they stay visible.\n\n#uidesign #designsystem #uxdesign #figma #avatars #appdesign #uitips #productdesign",
+  "altText": "Carousel showing five avatar types: photo, initials SK, fallback user icon, initials with a green status dot, and a group of four with plus 3, plus a summary slide."
+ },
+ {
+  "id": "ig114",
+  "dueAt": "2027-01-28T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig114-01.jpg"
+  ],
+  "caption": "A screen three levels deep in an app. What should the back button say?\n\nComment A or B before reading on.\n\nB. \"Back\" only says that you can leave. \"Orders\" also says where you will land, which helps people who arrived from a notification or a link and never saw the screen before.\n\nKeep the label short, usually the title of the previous screen.\n\n#mobiledesign #iosdesign #uxdesign #uidesign #navigation #appdesign #usability #designtips",
+  "altText": "Two app headers for Order 20418. A has a back button labeled Back. B has a back button labeled Orders."
+ },
+ {
+  "id": "ig115",
+  "dueAt": "2027-01-29T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig115-01.jpg"
+  ],
+  "caption": "Keyboard shortcuts every web app should support.\n\nSlash to jump to search. Escape to close any menu or dialog. Command K for a command menu. Command Enter to send or save from a text field. A question mark to show all shortcuts. And J and K to move through lists.\n\nPeople who use a tool every day learn these quickly, and they save minutes every single day.\n\n#uxdesign #saas #productdesign #webapp #uidesign #accessibility #productivity #designtips",
+  "altText": "Cheat sheet of keyboard shortcuts: slash for search, Escape to close, Command K for a command menu, Command Enter to send, question mark for the shortcut list, J and K to move through lists."
+ },
+ {
+  "id": "ig116",
+  "dueAt": "2027-01-29T17:00:00+05:00",
+  "kind": "carousel",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig116-01.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig116-02.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig116-03.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig116-04.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig116-05.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig116-06.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig116-07.jpg"
+  ],
+  "caption": "Every state a table row needs, one per slide.\n\nDefault, hover with row actions, selected with a checkbox and an edge marker, expanded with details in place, and disabled with a reason.\n\nTables are where people in SaaS products spend most of their day, so these small states make the product feel fast and predictable.\n\n#uidesign #dashboarddesign #saas #designsystem #uxdesign #tables #figma #productdesign",
+  "altText": "Carousel showing five table row states in an invoice table: default, hover with a menu button, selected, expanded with due date details, and disabled, plus a summary slide."
+ },
+ {
+  "id": "ig117",
+  "dueAt": "2027-01-29T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig117-01.jpg"
+  ],
+  "caption": "The main action on a mobile checkout screen. Small button or full width?\n\nComment A or B before reading on.\n\nB. On a phone, a full width button at the bottom is easy to reach with either thumb and impossible to miss. A small button in the corner is a harder target, especially one handed, and a vague label like \"Next\" hides what comes after.\n\nOn desktop, buttons can shrink back to fit their label.\n\n#mobiledesign #uxdesign #uidesign #checkout #ecommerce #buttondesign #mobileux #designtips",
+  "altText": "Two phone shipping forms. A has a small Next button in the bottom right corner. B has a full width Continue to payment button."
+ },
+ {
+  "id": "ig118",
+  "dueAt": "2027-01-30T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig118-01.jpg"
+  ],
+  "caption": "Five microcopy swaps that make an interface clearer.\n\n\"Submit\" becomes \"Create account\". \"Error occurred\" becomes \"Card declined. Try another card.\" \"Are you sure?\" becomes \"Delete 3 files?\". \"No data\" becomes \"No invoices yet\". And \"Click here\" becomes \"Read the setup guide\".\n\nThe same space on screen, but each one tells people exactly what is going on.\n\n#uxwriting #microcopy #uxdesign #uidesign #contentdesign #productdesign #designtips #saas",
+  "altText": "Cheat sheet of microcopy swaps: Submit to Create account, Error occurred to Card declined try another card, Are you sure to Delete 3 files, No data to No invoices yet, Click here to Read the setup guide."
+ },
+ {
+  "id": "ig119",
+  "dueAt": "2027-01-30T17:00:00+05:00",
+  "kind": "carousel",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig119-01.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig119-02.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig119-03.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig119-04.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig119-05.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig119-06.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig119-07.jpg"
+  ],
+  "caption": "Every state an action menu needs, one per slide.\n\nClosed, open, hover, the destructive item and shortcuts. A few details that matter: a trigger big enough to tap, the most used action first, Delete at the bottom after a divider and in red, and keyboard shortcuts shown on the right so people pick them up naturally.\n\nThe menu should close on Escape and return focus to the button.\n\n#uidesign #designsystem #uxdesign #figma #saas #accessibility #uitips #productdesign",
+  "altText": "Carousel showing five action menu states: closed three dot button, open menu, hover on Duplicate, Delete highlighted in red after a divider, and shortcuts shown on the right, plus a summary slide."
+ },
+ {
+  "id": "ig120",
+  "dueAt": "2027-01-30T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig120-01.jpg"
+  ],
+  "caption": "A field that asks for a weight. Where should the unit go?\n\nComment A or B before reading on.\n\nB. A unit inside the field, right after the number, is seen at the exact moment people type, and it stays visible while they check their answer. Units hidden in a long label get skipped, and people enter grams, pounds or the wrong currency.\n\nThe same goes for currency symbols, percentages and time units.\n\n#formdesign #uxdesign #uidesign #usability #productdesign #forms #designtips #ecommerce",
+  "altText": "Two weight fields with 2.5 entered. A puts the unit in the label, Parcel weight in kilograms. B shows kg inside the field after the number."
+ },
+ {
+  "id": "ig121",
+  "dueAt": "2027-01-31T13:00:00+05:00",
+  "kind": "cheat",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig121-01.jpg"
+  ],
+  "caption": "The anatomy of a KPI card, in five parts.\n\nA plain label for what is measured. A big, rounded value. The change, with a direction and a color. What that change is compared against, like last month. And a small sparkline so people see the trend at a glance.\n\nWithout the comparison, a number is just a number. With it, it's an answer.\n\n#dashboarddesign #datavisualization #uidesign #saas #analytics #uxdesign #designsystem #designtips",
+  "altText": "Cheat sheet of KPI card anatomy: label Revenue, value $48.2K, change plus 12 percent, comparison vs last month, and a small trend sparkline."
+ },
+ {
+  "id": "ig122",
+  "dueAt": "2027-01-31T17:00:00+05:00",
+  "kind": "carousel",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig122-01.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig122-02.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig122-03.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig122-04.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig122-05.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig122-06.jpg",
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig122-07.jpg"
+  ],
+  "caption": "Every state a date picker needs, one per slide.\n\nClosed, open with today marked, a selected date, a range, and unavailable days. Show the weekday with the date, because people plan by days of the week, and mark unavailable days before anyone picks one.\n\nFor dates people already know, like a birthday, skip the calendar and use simple text fields.\n\n#uidesign #designsystem #uxdesign #booking #figma #datepicker #uitips #productdesign",
+  "altText": "Carousel showing five date picker states: closed field, open calendar with today marked, a selected date, a range from 9 to 13 February, and weekends struck through as unavailable, plus a summary slide."
+ },
+ {
+  "id": "ig123",
+  "dueAt": "2027-01-31T20:00:00+05:00",
+  "kind": "ab",
+  "images": [
+   "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig123-01.jpg"
+  ],
+  "caption": "A notification setting in an app. Which toggle label is clearer?\n\nComment A or B before reading on.\n\nB. \"Disable email updates\" switched on is a double negative: on means off, and people have to stop and think. Name the thing being controlled, \"Email updates\", and let the toggle say whether it's on or off.\n\nThe same rule works for checkboxes: label them with what happens when they are ticked.\n\n#uxwriting #uidesign #uxdesign #settings #microcopy #productdesign #usability #designtips",
+  "altText": "Two toggles. A says Disable email updates with the toggle on. B says Email updates with the toggle off."
  }
 ]

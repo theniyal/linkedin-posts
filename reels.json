@@ -1,1 +1,56 @@
-[]
+[
+ {
+  "id": "li_invoice",
+  "channel": "li",
+  "dueAt": "2026-12-30T18:30:00+05:00",
+  "title": "Fixing a messy invoice in four steps",
+  "video": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/reels/li_invoice.mp4",
+  "thumb": 2500,
+  "text": "Same invoice before and after. I only moved things around.\n\nGroup what belongs together. Line up the edges. Make the total the biggest thing. Keep color for the button.\n\nTry it on your next invoice or receipt.\n\n#UIDesign #UXDesign"
+ },
+ {
+  "id": "ig_button",
+  "channel": "ig",
+  "dueAt": "2026-12-30T18:30:00+05:00",
+  "title": "Fixing a button in four steps",
+  "video": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/reels/ig_button.mp4",
+  "thumb": 2500,
+  "text": "A button is small but it can still look wrong.\n\nMore room around the label, text you can read, words that say what happens next, then your own corners and color.\n\nSave this one for later.\n\n#uidesign #buttondesign #uxdesign #webdesign #figma"
+ },
+ {
+  "id": "li_checkout",
+  "channel": "li",
+  "dueAt": "2026-12-31T18:30:00+05:00",
+  "title": "Making a checkout form shorter",
+  "video": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/reels/li_checkout.mp4",
+  "thumb": 2500,
+  "text": "This form asked for a fax number.\n\nI took out everything you don't need to charge a card, kept the labels visible, and made the button say the price.\n\nCount the fields in your checkout. How many do you use?\n\n#Checkout #UXDesign"
+ },
+ {
+  "id": "ig_cabin",
+  "channel": "ig",
+  "dueAt": "2026-12-31T18:30:00+05:00",
+  "title": "Cleaning up a booking card",
+  "video": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/reels/ig_cabin.mp4",
+  "thumb": 2500,
+  "text": "Everything on the first card is shouting at the same volume.\n\nLet the photo lead, then the name, then the price. The rest fits on one small line.\n\n#uidesign #appdesign #carddesign #uxdesign #mobiledesign"
+ },
+ {
+  "id": "li_chart",
+  "channel": "li",
+  "dueAt": "2027-01-01T18:30:00+05:00",
+  "title": "Making a bar chart easier to read",
+  "video": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/reels/li_chart.mp4",
+  "thumb": 2500,
+  "text": "You shouldn't have to match colors to a legend to read six bars.\n\nNames under the bars, biggest first, numbers on top. Then color only the one you want people to look at.\n\n#DataVisualization #DashboardDesign"
+ },
+ {
+  "id": "ig_empty",
+  "channel": "ig",
+  "dueAt": "2027-01-01T18:30:00+05:00",
+  "title": "Fixing an empty screen",
+  "video": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/reels/ig_empty.mp4",
+  "thumb": 2500,
+  "text": "\"No data\" is the first thing a new user sees in a lot of apps.\n\nTell them what goes here, why it helps, and give them one button to start.\n\n#emptystate #uxdesign #appdesign #uidesign #onboarding"
+ }
+]

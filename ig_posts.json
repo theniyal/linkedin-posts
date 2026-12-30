@@ -659,7 +659,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig61-01.jpg"
   ],
-  "caption": "Aspect ratios and where each one fits.\n\n1:1 for avatars, thumbnails and product grids. 4:5 for Instagram posts and product photos. 3:2 for blog images and cards. 16:9 for video and hero images. 9:16 for stories and full screen mobile.\n\nIn code, set aspect-ratio on the image box so the page saves the space before the image loads and nothing jumps.\n\n#uidesign #webdesign #imagery #responsivedesign #css #frontend #uxdesign #designtips",
+  "caption": "Aspect ratios and where each one fits.\n\n1:1 for avatars, thumbnails and product grids. 4:5 for Instagram posts and product photos. 3:2 for blog images and cards. 16:9 for video and hero images. 9:16 for stories and full screen mobile.\n\nIn code, set an aspect ratio on the image box in CSS so the page saves the space before the image loads and nothing jumps.\n\n#uidesign #webdesign #imagery #responsivedesign #css #frontend #uxdesign #designtips",
   "altText": "Cheat sheet of aspect ratios: 1:1, 4:5, 3:2, 16:9 and 9:16, with where each one is used."
  },
  {
@@ -864,7 +864,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/ig/ig79-01.jpg"
   ],
-  "caption": "A z-index scale that stays sane, so nobody types 9999 again.\n\nContent at 0 and sticky headers at 10. Dropdowns and popovers at 100. The modal backdrop at 200 and the modal at 300. Toasts at 400 and tooltips at 500, so they always appear on top.\n\nGive each layer a name in your design tokens, and leave gaps between them so new layers fit without renumbering everything.\n\n#frontend #css #designsystem #uidesign #webdevelopment #designtokens #uxdesign #designtips",
+  "caption": "A stacking order scale that stays sane, so nobody types 9999 again.\n\nContent at 0 and sticky headers at 10. Dropdowns and popovers at 100. The modal backdrop at 200 and the modal at 300. Toasts at 400 and tooltips at 500, so they always appear on top.\n\nGive each layer a name in your design tokens, and leave gaps between them so new layers fit without renumbering everything.\n\n#frontend #css #designsystem #uidesign #webdevelopment #designtokens #uxdesign #designtips",
   "altText": "Cheat sheet of a z-index scale: 0 to 10 for content and sticky headers, 100 for dropdowns, 200 to 300 for overlays and modals, 400 to 500 for toasts and tooltips."
  },
  {

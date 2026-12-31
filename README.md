@@ -14,8 +14,9 @@ Current graphics are in `images/v3/`.
 Polls run at most once a week (Dec 17: last poll is n17 on Dec 24, 8:00 PM Pakistan time).
 
 ## Advanced posts (Dec 31)
-- 20 posts (`adv01` to `adv23`, type `adv`) replace the tip and short posts from Jan 1 to Jan 10, in the same visual style. Graphics are in `images/v4/li/`.
-- Kept as they were: reviews r07, r08, r04, day05, case studies day27 and day30, and contact post c02. Posts from Jan 10, 1 PM (lj01 onward) are unchanged.
+- Jan 1 to 10 mixes advanced posts (type `adv`, graphics in `images/v4/li/`) with lighter tips, about one advanced post a day: adv01, adv12, adv02, adv03, adv04, adv05, adv06, adv08, adv09.
+- The other 11 advanced posts are saved, unscheduled, in `advanced_backlog.json`.
+- Kept as they were: reviews r07, r08, r04, day05, case studies day27 and day30, contact post c02. Dropped: the 98 posts recap (short30) and the old two tables tip (day17). Posts from Jan 10, 1 PM (lj01 onward) are unchanged.
 
 ## Shareable tech and design posts (Dec 17)
 - Five posts (`viral01` to `viral05`) on button states, AI dashboards, cancel flows, spacing scales and pricing tables, at 5:00 PM on Dec 21, 24, 27, 30 and 31.

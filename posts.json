@@ -754,9 +754,29 @@
   "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/day25.jpg"
  },
  {
+  "id": "day26",
+  "type": "main",
+  "dueAt": "2027-01-01T13:00:00+05:00",
+  "text": "Happy New Year.\n\nMy one rule for 2027 is clear over clever. Write \"Create account\", not \"Let's go!\". Put a label next to the icon. Say what the product does in the headline.\n\nWhat's yours?\n\n#UXDesign #ProductDesign",
+  "altText": "Choose clear over clever. Graphic by Daniyal, UI/UX designer",
+  "theme": "ink",
+  "firstComment": null,
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/day26.jpg"
+ },
+ {
+  "id": "r07",
+  "type": "review",
+  "dueAt": "2027-01-02T13:00:00+05:00",
+  "text": "\"End up with a much better looking app for sure.\"\n\nFrom a client in Portugal. Thank you.\n\nMost of what makes an app look better is boring stuff. Fewer buttons, even spacing, labels people understand.\n\n#AppDesign #UIDesign",
+  "altText": "A five-star Fiverr review from an app design client in Portugal: End up with a much better-looking app for sure.",
+  "theme": "paper",
+  "firstComment": null,
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/r07.jpg"
+ },
+ {
   "id": "adv01",
   "type": "adv",
-  "dueAt": "2027-01-01T13:00:00+05:00",
+  "dueAt": "2027-01-02T17:00:00+05:00",
   "text": "A while back I asked spinner or skeleton, and most of you picked the skeleton.\n\nThe catch: a skeleton only feels faster if it matches what loads. In A the placeholder is 60px and the photo is 130px, so the text jumps the moment data arrives and people lose their place.\n\nSize placeholders from the design, give images a fixed aspect ratio, and build the skeleton from the same component as the card.\n\nDo you design skeletons in Figma, or leave them to developers?\n\n#UXDesign #FrontendDevelopment #WebPerformance",
   "altText": "Two loading cards. In A the image placeholder is shorter than the photo, so the text moves 70px down after loading. In B the placeholder matches the photo and nothing moves.",
   "theme": "lime",
@@ -770,62 +790,24 @@
   "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv01.jpg"
  },
  {
-  "id": "r07",
-  "type": "review",
-  "dueAt": "2027-01-02T13:00:00+05:00",
-  "text": "\"End up with a much better looking app for sure.\"\n\nFrom a client in Portugal. Thank you.\n\nMost of what makes an app look better is boring stuff. Fewer buttons, even spacing, labels people understand.\n\n#AppDesign #UIDesign",
-  "altText": "A five-star Fiverr review from an app design client in Portugal: End up with a much better-looking app for sure.",
-  "theme": "paper",
-  "firstComment": null,
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/r07.jpg"
- },
- {
-  "id": "adv07",
-  "type": "adv",
-  "dueAt": "2027-01-02T17:00:00+05:00",
-  "text": "The close icon is 24px. The area you can tap shouldn't be.\n\nThumbs are wider than icons. When the tap area is the size of the icon, people miss and tap again, and it feels like the app ignored them.\n\nApple asks for 44 x 44 pt and Material Design for 48 x 48 dp. Keep the icon small and add padding around it, not a bigger icon.\n\nWhere do you see this most, close buttons or menu icons?\n\n#UXDesign #MobileDesign #Accessibility",
-  "altText": "Two phone headers with a close icon. In A the tap area is the size of the 24px icon and the thumb misses it. In B the tap area is 48px and the same thumb lands inside it.",
-  "theme": "lime",
-  "firstComment": null,
-  "native": null,
-  "poll": null,
-  "format": null,
-  "document": null,
-  "docTitle": null,
-  "note": null,
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv07.jpg"
- },
- {
-  "id": "adv12",
-  "type": "adv",
+  "id": "short26",
+  "type": "short",
   "dueAt": "2027-01-02T20:00:00+05:00",
-  "text": "\"Are you sure?\" gets clicked without being read. After the tenth time, it's a reflex.\n\nFor anything that can be restored, act straight away and show an undo for a few seconds. It's faster for people who meant it and safer for people who didn't.\n\nSave the confirm box for things that truly can't come back, like deleting an account.\n\nWhich one does your product use for delete?\n\n#UXDesign #ProductDesign #UIDesign",
-  "altText": "A: a dialog asking Delete this file with Cancel and Delete buttons. B: the file is removed straight away and a small message says File moved to Trash with an Undo link.",
-  "theme": "lime",
-  "firstComment": null,
-  "native": null,
-  "poll": null,
-  "format": null,
-  "document": null,
-  "docTitle": null,
-  "note": null,
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv12.jpg"
- },
- {
-  "id": "adv02",
-  "type": "adv",
-  "dueAt": "2027-01-03T13:00:00+05:00",
-  "text": "A color called Green 500 works until the brand changes.\n\nThen someone has to find every green button and leave alone every green success message.\n\nName colors by their job instead. Primitives hold the palette. Semantic tokens like action primary point to them. Components point to the semantic ones. A rebrand becomes one change, and dark mode is a second set of values.\n\nFigma variables and CSS variables both support this, so the names match on both sides of handoff.\n\nTwo layers or three in your system?\n\n#DesignSystems #DesignTokens #Figma",
-  "altText": "Three columns of color tokens. Primitive lime 400 points to semantic action primary, which points to component button bg. The same chain for grey 900 and red 500, with the matching CSS variables below.",
+  "text": "Something to try this week. Sign up for your own product on your phone, like a new user would.\n\nWrite down every time you stop and think. The list is usually longer than you expect.\n\n#Onboarding #UXDesign",
+  "altText": "Five onboarding screens: sign up, verify email, workspace, invite team and first project. Three have question marks with notes: Is the code coming? What’s a workspace? Can I skip this?",
   "theme": "ink",
   "firstComment": null,
-  "native": null,
-  "poll": null,
-  "format": null,
-  "document": null,
-  "docTitle": null,
-  "note": null,
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv02.jpg"
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/short26.jpg"
+ },
+ {
+  "id": "n14",
+  "type": "tip",
+  "dueAt": "2027-01-03T13:00:00+05:00",
+  "text": "Four steps feels endless when nobody tells you it's four steps.\n\nAdd \"Step 2 of 4\" and a rough time. That's it.\n\n#UXDesign #FormDesign",
+  "altText": "Two versions of the same form. One is a long list of fields with no sign of how long it is. The other shows Step 2 of 4, about 2 minutes left, and a progress bar.",
+  "theme": "paper",
+  "firstComment": null,
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/n14.jpg"
  },
  {
   "id": "c02",
@@ -838,12 +820,12 @@
   "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/c02.jpg"
  },
  {
-  "id": "adv13",
+  "id": "adv12",
   "type": "adv",
   "dueAt": "2027-01-03T20:00:00+05:00",
-  "text": "Typing one letter and seeing \"Enter a valid email\" in red feels like being told off.\n\nCheck the field when people leave it, not on every key. Then clear the error the moment the input becomes valid, so they see the fix work.\n\nOne exception: password rules can update live, because they help while you type.\n\nDo your forms check on blur or on every key?\n\n#UXDesign #FormDesign #FrontendDevelopment",
-  "altText": "A: an email field shows an error after typing one letter. B: no error while the person types, and the error Add the end, like .com shows only after they leave the field.",
-  "theme": "paper",
+  "text": "\"Are you sure?\" gets clicked without being read. After the tenth time, it's a reflex.\n\nFor anything that can be restored, act straight away and show an undo for a few seconds. It's faster for people who meant it and safer for people who didn't.\n\nSave the confirm box for things that truly can't come back, like deleting an account.\n\nWhich one does your product use for delete?\n\n#UXDesign #ProductDesign #UIDesign",
+  "altText": "A: a dialog asking Delete this file with Cancel and Delete buttons. B: the file is removed straight away and a small message says File moved to Trash with an Undo link.",
+  "theme": "lime",
   "firstComment": null,
   "native": null,
   "poll": null,
@@ -851,7 +833,7 @@
   "document": null,
   "docTitle": null,
   "note": null,
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv13.jpg"
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv12.jpg"
  },
  {
   "id": "day27",
@@ -874,11 +856,11 @@
   "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/r08.jpg"
  },
  {
-  "id": "adv05",
+  "id": "adv02",
   "type": "adv",
   "dueAt": "2027-01-04T20:00:00+05:00",
-  "text": "A like button shouldn't wait for the server.\n\nShow the change right away and send the request in the background. If it fails, put it back and say so with a retry. Most requests succeed, so most people never see a delay.\n\nThis works for likes, stars, toggles and reordering. Keep it away from payments and anything people can't easily undo.\n\nDo you design the failed state, or only the happy one?\n\n#UXDesign #FrontendDevelopment #React",
-  "altText": "A: a like button shows a spinner while waiting for the server. B: the heart fills straight away, and if the request fails it goes back to empty with a message that says Couldn't save your like, Retry.",
+  "text": "A color called Green 500 works until the brand changes.\n\nThen someone has to find every green button and leave alone every green success message.\n\nName colors by their job instead. Primitives hold the palette. Semantic tokens like action primary point to them. Components point to the semantic ones. A rebrand becomes one change, and dark mode is a second set of values.\n\nFigma variables and CSS variables both support this, so the names match on both sides of handoff.\n\nTwo layers or three in your system?\n\n#DesignSystems #DesignTokens #Figma",
+  "altText": "Three columns of color tokens. Primitive lime 400 points to semantic action primary, which points to component button bg. The same chain for grey 900 and red 500, with the matching CSS variables below.",
   "theme": "ink",
   "firstComment": null,
   "native": null,
@@ -887,7 +869,7 @@
   "document": null,
   "docTitle": null,
   "note": null,
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv05.jpg"
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv02.jpg"
  },
  {
   "id": "adv03",
@@ -906,36 +888,24 @@
   "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv03.jpg"
  },
  {
-  "id": "adv08",
-  "type": "adv",
+  "id": "short24",
+  "type": "short",
   "dueAt": "2027-01-05T17:00:00+05:00",
-  "text": "Light grey text looks clean in a mockup. On a phone in sunlight, a lot of people can't read it.\n\nThe top sample is 2.6 to 1 against white. WCAG AA asks for 4.5 to 1 for body text and 3 to 1 for large text, icons and input borders.\n\nThe fix is often small. Going from #A0A0A0 to #6B6B6B keeps the soft look and passes.\n\nDo you check contrast in Figma, or after it's built?\n\n#Accessibility #UIDesign #UXDesign",
-  "altText": "The same two lines of text in light grey #A0A0A0 with a contrast ratio of 2.6 to 1, and in darker grey #6B6B6B with 5.3 to 1. A note gives the WCAG AA targets of 4.5 to 1 for body text and 3 to 1 for large text and UI parts.",
-  "theme": "paper",
-  "firstComment": null,
-  "native": null,
-  "poll": null,
-  "format": null,
-  "document": null,
-  "docTitle": null,
-  "note": null,
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv08.jpg"
- },
- {
-  "id": "adv09",
-  "type": "adv",
-  "dueAt": "2027-01-05T20:00:00+05:00",
-  "text": "An empty screen can mean three different things.\n\nA new user who hasn't started needs one clear first step. A search with no matches needs a way out, like clearing filters. Someone who finished everything just needs to hear that they're done.\n\nOne generic \"No data\" covers none of them. Design all three, they're quick once the list is built.\n\nWhich one gets forgotten most in your product?\n\n#UXDesign #ProductDesign #EmptyStates",
-  "altText": "Three empty states for an invoices list. First visit: No invoices yet, with a Create invoice button. No results: Nothing matches acme, with a Clear filters button. All done: You're all caught up, with no button.",
+  "text": "Hiring a designer? Point at something in their portfolio and ask \"why did you change this?\"\n\n\"It looks more modern\" is a bad sign. \"People couldn't find Export\" is a good one.\n\n#HireADesigner #Startups",
+  "altText": "A before and after screen, then the question \"Why did you make this change?\" A weak answer: It looks more modern. A strong answer: People couldn’t find Export, so I moved it into the top bar.",
   "theme": "ink",
   "firstComment": null,
-  "native": null,
-  "poll": null,
-  "format": null,
-  "document": null,
-  "docTitle": null,
-  "note": null,
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv09.jpg"
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/short24.jpg"
+ },
+ {
+  "id": "short13",
+  "type": "short",
+  "dueAt": "2027-01-05T20:00:00+05:00",
+  "text": "Can people find your price without scrolling to the footer?\n\nIf they can't, they don't stop wondering. They go and check a competitor.\n\n#LandingPage #Conversion",
+  "altText": "A landing page with Pricing highlighted in the top navigation, and the same link small in the footer. Notes: in the top nav, found in two seconds; only in the footer, most visitors leave first.",
+  "theme": "paper",
+  "firstComment": null,
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/short13.jpg"
  },
  {
   "id": "adv04",
@@ -954,20 +924,14 @@
   "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv04.jpg"
  },
  {
-  "id": "adv20",
-  "type": "adv",
+  "id": "n01",
+  "type": "tip",
   "dueAt": "2027-01-06T17:00:00+05:00",
-  "text": "Spacing tells people what belongs together before they read a word.\n\nIn A every gap is the same, so the form reads as one long list. In B labels sit close to their field and groups sit far apart, so it reads as two short sections.\n\nSimple rule: the gap between groups should be clearly bigger than any gap inside one.\n\nWhich one would you rather fill in?\n\n#UIDesign #FormDesign #VisualDesign",
-  "altText": "Two versions of the same form. A has the same gap between every label, field and group. B keeps labels 8px from their field and puts 48px between the Name group and the Payment group.",
-  "theme": "ink",
+  "text": "Three buttons that look the same means nobody knows which one to press.\n\nMake one of them big. The others can be smaller, or just a link.\n\n#UXDesign #WebDesign",
+  "altText": "Two versions of the same hero section. A has three identical buttons: Start trial, Book a demo and Watch video. B has one bold Start free trial button and a small link to book a demo.",
+  "theme": "lime",
   "firstComment": null,
-  "native": null,
-  "poll": null,
-  "format": null,
-  "document": null,
-  "docTitle": null,
-  "note": null,
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv20.jpg"
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/n01.jpg"
  },
  {
   "id": "r04",
@@ -980,11 +944,11 @@
   "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/r04.jpg"
  },
  {
-  "id": "adv17",
+  "id": "adv05",
   "type": "adv",
   "dueAt": "2027-01-07T13:00:00+05:00",
-  "text": "Six letters typed, six requests sent. Five of them are thrown away.\n\nWaiting a short pause after the last key, often around 300ms, sends one request instead. Results also stop flickering while people type.\n\nIt's called debouncing, and it's a few lines in React. Designers can help by showing what the list looks like while it waits, so nobody thinks it's broken.\n\nDo you design the in between state for search?\n\n#FrontendDevelopment #React #UXDesign",
-  "altText": "The word design typed one letter at a time. A sends a request on every key, six requests. B waits 300ms after the last key and sends one request.",
+  "text": "A like button shouldn't wait for the server.\n\nShow the change right away and send the request in the background. If it fails, put it back and say so with a retry. Most requests succeed, so most people never see a delay.\n\nThis works for likes, stars, toggles and reordering. Keep it away from payments and anything people can't easily undo.\n\nDo you design the failed state, or only the happy one?\n\n#UXDesign #FrontendDevelopment #React",
+  "altText": "A: a like button shows a spinner while waiting for the server. B: the heart fills straight away, and if the request fails it goes back to empty with a message that says Couldn't save your like, Retry.",
   "theme": "ink",
   "firstComment": null,
   "native": null,
@@ -993,7 +957,7 @@
   "document": null,
   "docTitle": null,
   "note": null,
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv17.jpg"
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv05.jpg"
  },
  {
   "id": "day30",
@@ -1006,36 +970,24 @@
   "firstComment": null
  },
  {
-  "id": "adv18",
-  "type": "adv",
+  "id": "n22",
+  "type": "tip",
   "dueAt": "2027-01-07T20:00:00+05:00",
-  "text": "Your hover menu doesn't exist on a phone.\n\nTouch screens have no hover. Some phones fake it on the first tap, so a link needs two taps and people think it's broken.\n\nWrap hover only behaviour in a hover media query, and make every menu open on tap too. Then tell screen readers it's open with aria expanded.\n\nHave you ever found a menu on your site that phones can't open?\n\n#WebDesign #FrontendDevelopment #MobileDesign",
-  "altText": "A desktop navigation where a submenu opens on hover, and CSS that only applies the hover rule on devices that support hover, with a note to open the submenu on click for touch.",
+  "text": "The easiest form field is the one that's already filled in.\n\nGuess the country. Remember what they picked last time. Let them change it if you got it wrong.\n\n#UXDesign #FormDesign",
+  "altText": "A new invoice form where four of six fields are already filled in: country detected as United States, currency USD, due date Net 30 as usual, and tax 0% as last used.",
   "theme": "lime",
   "firstComment": null,
-  "native": null,
-  "poll": null,
-  "format": null,
-  "document": null,
-  "docTitle": null,
-  "note": null,
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv18.jpg"
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/n22.jpg"
  },
  {
-  "id": "adv14",
-  "type": "adv",
+  "id": "short10",
+  "type": "short",
   "dueAt": "2027-01-08T13:00:00+05:00",
-  "text": "One number, four ways to write it.\n\nGermany swaps the comma and the dot. France uses spaces. India groups by lakhs. If your design hardcodes \"$1,234.56\", it's wrong for a lot of your customers.\n\nThe browser already knows these rules. Intl.NumberFormat formats money for any locale in one call, so designers can spec \"format for locale\" instead of drawing every version.\n\nDoes your product format numbers by locale yet?\n\n#FrontendDevelopment #UXDesign #Localization",
-  "altText": "The number 123456.78 shown as money in four locales: en-US as $123,456.78, de-DE as 123.456,78 €, fr-FR as 123 456,78 €, en-IN as ₹1,23,456.78. Below, the JavaScript Intl.NumberFormat call.",
-  "theme": "ink",
+  "text": "If your headline needs a tooltip to explain it, rewrite the headline.\n\n\"Invoicing for small agencies\" is not exciting. But everyone gets it.\n\nWhat does yours say?\n\n#LandingPage #Copywriting",
+  "altText": "A landing page with the headline \"The future of work, reimagined\" and a tooltip explaining the product. Below, a clearer headline: Invoicing for small agencies.",
+  "theme": "paper",
   "firstComment": null,
-  "native": null,
-  "poll": null,
-  "format": null,
-  "document": null,
-  "docTitle": null,
-  "note": null,
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv14.jpg"
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/short10.jpg"
  },
  {
   "id": "adv06",
@@ -1054,20 +1006,14 @@
   "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv06.jpg"
  },
  {
-  "id": "adv23",
-  "type": "adv",
+  "id": "short22",
+  "type": "short",
   "dueAt": "2027-01-08T20:00:00+05:00",
-  "text": "Infinite scroll can hide your footer for good.\n\nHelp, careers and contact links live down there. Every time someone gets close, more items load and push it away.\n\nFor feeds, infinite scroll is fine. For search results, products and directories, a Load more button keeps the footer reachable and lets people remember where they stopped.\n\nWhich do you prefer as a user?\n\n#UXDesign #WebDesign #Ecommerce",
-  "altText": "Two phone lists. A uses infinite scroll and the footer keeps moving away under a spinner. B shows a Load 20 more button and the footer links Help, Careers and Contact underneath.",
-  "theme": "lime",
+  "text": "One primary action per screen.\n\nIt ends most arguments about buttons before they start. I'd put it on a sticky note.\n\n#UXDesign #UIDesign",
+  "altText": "A pinned note that reads: One primary action per screen. Below it, a toolbar with a text button, an outline button and one filled button.",
+  "theme": "paper",
   "firstComment": null,
-  "native": null,
-  "poll": null,
-  "format": null,
-  "document": null,
-  "docTitle": null,
-  "note": null,
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv23.jpg"
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/short22.jpg"
  },
  {
   "id": "day05",
@@ -1080,11 +1026,11 @@
   "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/day05.jpg"
  },
  {
-  "id": "adv16",
+  "id": "adv08",
   "type": "adv",
   "dueAt": "2027-01-09T17:00:00+05:00",
-  "text": "The same card can sit in a wide column and a narrow sidebar on the same screen. Screen size can't tell it which layout to use.\n\nContainer queries can. The card checks how much space its own container has and switches layout there, so one component works everywhere.\n\nFor handoff, design each component at its narrow and wide size instead of per page breakpoint.\n\nHave you started using container queries yet?\n\n#CSS #DesignSystems #ResponsiveDesign",
-  "altText": "The same Lisbon offsite card in a wide main column, laid out side by side, and in a narrow sidebar, stacked. Below, CSS using a container query at 480px.",
+  "text": "Light grey text looks clean in a mockup. On a phone in sunlight, a lot of people can't read it.\n\nThe top sample is 2.6 to 1 against white. WCAG AA asks for 4.5 to 1 for body text and 3 to 1 for large text, icons and input borders.\n\nThe fix is often small. Going from #A0A0A0 to #6B6B6B keeps the soft look and passes.\n\nDo you check contrast in Figma, or after it's built?\n\n#Accessibility #UIDesign #UXDesign",
+  "altText": "The same two lines of text in light grey #A0A0A0 with a contrast ratio of 2.6 to 1, and in darker grey #6B6B6B with 5.3 to 1. A note gives the WCAG AA targets of 4.5 to 1 for body text and 3 to 1 for large text and UI parts.",
   "theme": "paper",
   "firstComment": null,
   "native": null,
@@ -1093,23 +1039,17 @@
   "document": null,
   "docTitle": null,
   "note": null,
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv16.jpg"
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv08.jpg"
  },
  {
-  "id": "adv10",
-  "type": "adv",
+  "id": "short21",
+  "type": "short",
   "dueAt": "2027-01-09T20:00:00+05:00",
-  "text": "Wide paragraphs tire people out.\n\nWhen a line runs past about 75 characters, the eye struggles to find the start of the next one. Typographers usually aim for 45 to 75.\n\nOn big screens, cap text width instead of letting it fill the layout. In CSS a max width in ch or rem does it, and the extra space can go to margins or images.\n\nWhat's the widest text block on your site right now?\n\n#Typography #WebDesign #UIDesign",
-  "altText": "The same paragraph twice. A runs full width at about 85 characters a line. B is capped at about 60 characters a line.",
-  "theme": "paper",
+  "text": "Show the screen to someone new and ask them what they would do here.\n\nIf they have to think about it, it's not finished. Doesn't matter how good it looks.\n\n#UXDesign #Onboarding",
+  "altText": "A busy app screen with four filled buttons that all look equally important, and a user with a speech bubble asking: What should I do here?",
+  "theme": "ink",
   "firstComment": null,
-  "native": null,
-  "poll": null,
-  "format": null,
-  "document": null,
-  "docTitle": null,
-  "note": null,
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv10.jpg"
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/short21.jpg"
  },
  {
   "id": "lj01",
@@ -1121,27 +1061,11 @@
   "firstComment": null
  },
  {
-  "id": "adv19",
+  "id": "adv09",
   "type": "adv",
   "dueAt": "2027-01-10T17:00:00+05:00",
-  "text": "If your chart only works in color, it doesn't work for everyone.\n\nRed and green look alike to many people with color blindness, and a legend makes everyone match colors back and forth.\n\nWrite labels at the end of each line and give lines different styles, solid, dashed or lighter. Then color can highlight the one line that matters.\n\nWould chart A still work for you in black and white?\n\n#DataVisualization #Accessibility #DashboardDesign",
-  "altText": "Two line charts of traffic sources. A uses red, green and orange lines with a legend. B uses black, dashed black and grey lines with labels written at the end of each line.",
-  "theme": "paper",
-  "firstComment": null,
-  "native": null,
-  "poll": null,
-  "format": null,
-  "document": null,
-  "docTitle": null,
-  "note": null,
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv19.jpg"
- },
- {
-  "id": "adv22",
-  "type": "adv",
-  "dueAt": "2027-01-10T20:00:00+05:00",
-  "text": "A smooth animation in Figma can stutter in the browser.\n\nAnimating width, height or top makes the browser recalculate layout on every frame. Transform and opacity usually skip that, so the same motion stays smooth on slower phones.\n\nAnd respect prefers reduced motion. Some people get dizzy from movement, and it's one media query to turn it down.\n\nDo your motion specs say which property to animate?\n\n#FrontendDevelopment #MotionDesign #Accessibility",
-  "altText": "Two rows. A lists width, height, top and left, which recalculate layout every frame. B lists transform and opacity, usually handled by the compositor. Below, CSS that turns animations off for people who prefer reduced motion.",
+  "text": "An empty screen can mean three different things.\n\nA new user who hasn't started needs one clear first step. A search with no matches needs a way out, like clearing filters. Someone who finished everything just needs to hear that they're done.\n\nOne generic \"No data\" covers none of them. Design all three, they're quick once the list is built.\n\nWhich one gets forgotten most in your product?\n\n#UXDesign #ProductDesign #EmptyStates",
+  "altText": "Three empty states for an invoices list. First visit: No invoices yet, with a Create invoice button. No results: Nothing matches acme, with a Clear filters button. All done: You're all caught up, with no button.",
   "theme": "ink",
   "firstComment": null,
   "native": null,
@@ -1150,7 +1074,17 @@
   "document": null,
   "docTitle": null,
   "note": null,
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv22.jpg"
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv09.jpg"
+ },
+ {
+  "id": "short28",
+  "type": "short",
+  "dueAt": "2027-01-10T20:00:00+05:00",
+  "text": "What is your user doing right before they open your app?\n\nA receptionist on the phone with a patient has one free hand and about ten seconds. That tells you more than any style guide.\n\n#UXResearch #UXDesign",
+  "altText": "A user profile card for a clinic receptionist: right before, on the phone with a patient; has one free hand and ten seconds; needs to find today’s booking fast. Next to it, a phone with a large search field.",
+  "theme": "paper",
+  "firstComment": null,
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/short28.jpg"
  },
  {
   "id": "lj02",

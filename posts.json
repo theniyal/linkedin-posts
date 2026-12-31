@@ -1096,13 +1096,20 @@
   "firstComment": null
  },
  {
-  "id": "lj03",
-  "type": "tip",
+  "id": "adv07",
+  "type": "adv",
   "dueAt": "2027-01-11T17:00:00+05:00",
-  "text": "Put your mouse away and try to use your own site with just Tab, Shift and Enter.\n\nCan you see where you are? Can you get out of every popup? Some people use your site like this every day.\n\n#Accessibility #UXDesign",
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/lj03.jpg",
-  "altText": "A demo booking form with numbered focus order from 1 to 4 and a visible lime focus ring on the Team size field, next to keyboard keys for Tab, Shift plus Tab and Enter.",
-  "firstComment": null
+  "text": "The close icon is 24px. The area you can tap shouldn't be.\n\nThumbs are wider than icons. When the tap area is the size of the icon, people miss and tap again, and it feels like the app ignored them.\n\nApple asks for 44 x 44 pt and Material Design for 48 x 48 dp. Keep the icon small and add padding around it, not a bigger icon.\n\nWhere do you see this most, close buttons or menu icons?\n\n#UXDesign #MobileDesign #Accessibility",
+  "altText": "Two phone headers with a close icon. In A the tap area is the size of the 24px icon and the thumb misses it. In B the tap area is 48px and the same thumb lands inside it.",
+  "theme": "lime",
+  "firstComment": null,
+  "native": null,
+  "poll": null,
+  "format": null,
+  "document": null,
+  "docTitle": null,
+  "note": null,
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv07.jpg"
  },
  {
   "id": "lj04",
@@ -1141,13 +1148,20 @@
   "firstComment": null
  },
  {
-  "id": "lj08",
-  "type": "tip",
+  "id": "adv23",
+  "type": "adv",
   "dueAt": "2027-01-13T13:00:00+05:00",
-  "text": "I came for headphones. I didn't ask for a protection plan and gift wrapping.\n\nOffer the extras, just don't tick them for me. In a lot of places it's not even legal.\n\n#Ecommerce #UXDesign",
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/lj08.jpg",
-  "altText": "Two order summaries for $49.99 headphones. A has protection and gift wrapping ticked by default, making the total $58.48. B offers the same extras unticked, and the total stays $49.99.",
-  "firstComment": null
+  "text": "Infinite scroll can hide your footer for good.\n\nHelp, careers and contact links live down there. Every time someone gets close, more items load and push it away.\n\nFor feeds, infinite scroll is fine. For search results, products and directories, a Load more button keeps the footer reachable and lets people remember where they stopped.\n\nWhich do you prefer as a user?\n\n#UXDesign #WebDesign #Ecommerce",
+  "altText": "Two phone lists. A uses infinite scroll and the footer keeps moving away under a spinner. B shows a Load 20 more button and the footer links Help, Careers and Contact underneath.",
+  "theme": "lime",
+  "firstComment": null,
+  "native": null,
+  "poll": null,
+  "format": null,
+  "document": null,
+  "docTitle": null,
+  "note": null,
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv23.jpg"
  },
  {
   "id": "lj09",
@@ -1204,13 +1218,20 @@
   "firstComment": null
  },
  {
-  "id": "lj15",
-  "type": "tip",
+  "id": "adv20",
+  "type": "adv",
   "dueAt": "2027-01-15T17:00:00+05:00",
-  "text": "Everyone closes the \"What's new\" popup without reading it. You do it too.\n\nPut a small badge next to the feature. People will see it when they need it.\n\n#SaaS #ProductDesign",
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/lj15.jpg",
-  "altText": "Two app menus. A covers the screen with a What is new in 4.2 modal. B shows a small NEW badge on Reports with a tooltip saying Export to PDF is here.",
-  "firstComment": null
+  "text": "Spacing tells people what belongs together before they read a word.\n\nIn A every gap is the same, so the form reads as one long list. In B labels sit close to their field and groups sit far apart, so it reads as two short sections.\n\nSimple rule: the gap between groups should be clearly bigger than any gap inside one.\n\nWhich one would you rather fill in?\n\n#UIDesign #FormDesign #VisualDesign",
+  "altText": "Two versions of the same form. A has the same gap between every label, field and group. B keeps labels 8px from their field and puts 48px between the Name group and the Payment group.",
+  "theme": "ink",
+  "firstComment": null,
+  "native": null,
+  "poll": null,
+  "format": null,
+  "document": null,
+  "docTitle": null,
+  "note": null,
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv20.jpg"
  },
  {
   "id": "lj16",
@@ -1267,13 +1288,20 @@
   "firstComment": null
  },
  {
-  "id": "lj22",
-  "type": "tip",
+  "id": "adv13",
+  "type": "adv",
   "dueAt": "2027-01-17T20:00:00+05:00",
-  "text": "I typed three letters of my email and the form is already telling me it's wrong.\n\nWait until people leave the field. Then check it.\n\n#FormDesign #UXDesign",
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/lj22.jpg",
-  "altText": "Two email fields. A shows a red error, Enter a valid email address, while the person has only typed sar. B shows sar with a neutral focus ring while typing, and a check mark with Looks good once the full email is entered.",
-  "firstComment": null
+  "text": "Typing one letter and seeing \"Enter a valid email\" in red feels like being told off.\n\nCheck the field when people leave it, not on every key. Then clear the error the moment the input becomes valid, so they see the fix work.\n\nOne exception: password rules can update live, because they help while you type.\n\nDo your forms check on blur or on every key?\n\n#UXDesign #FormDesign #FrontendDevelopment",
+  "altText": "A: an email field shows an error after typing one letter. B: no error while the person types, and the error Add the end, like .com shows only after they leave the field.",
+  "theme": "paper",
+  "firstComment": null,
+  "native": null,
+  "poll": null,
+  "format": null,
+  "document": null,
+  "docTitle": null,
+  "note": null,
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv13.jpg"
  },
  {
   "id": "lj23",
@@ -1303,13 +1331,20 @@
   "firstComment": null
  },
  {
-  "id": "lj26",
-  "type": "tip",
+  "id": "adv19",
+  "type": "adv",
   "dueAt": "2027-01-19T13:00:00+05:00",
-  "text": "Which green line was Organic again?\n\nPut the label at the end of the line and nobody has to look down at the legend.\n\n#DataVisualization #DashboardDesign",
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/lj26.jpg",
-  "altText": "Two line charts of sign ups by channel. A uses a legend below for Organic, Paid ads and Referral. B labels each line directly at its end.",
-  "firstComment": null
+  "text": "If your chart only works in color, it doesn't work for everyone.\n\nRed and green look alike to many people with color blindness, and a legend makes everyone match colors back and forth.\n\nWrite labels at the end of each line and give lines different styles, solid, dashed or lighter. Then color can highlight the one line that matters.\n\nWould chart A still work for you in black and white?\n\n#DataVisualization #Accessibility #DashboardDesign",
+  "altText": "Two line charts of traffic sources. A uses red, green and orange lines with a legend. B uses black, dashed black and grey lines with labels written at the end of each line.",
+  "theme": "paper",
+  "firstComment": null,
+  "native": null,
+  "poll": null,
+  "format": null,
+  "document": null,
+  "docTitle": null,
+  "note": null,
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv19.jpg"
  },
  {
   "id": "lj27",
@@ -1357,13 +1392,20 @@
   "firstComment": null
  },
  {
-  "id": "lj32",
-  "type": "tip",
+  "id": "adv17",
+  "type": "adv",
   "dueAt": "2027-01-21T13:00:00+05:00",
-  "text": "Nine slices, nine colors, and I can't tell which one is bigger.\n\nA sorted bar chart says the same thing in two seconds. Pies are fine for two or three slices.\n\n#DataVisualization #DashboardDesign",
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/lj32.jpg",
-  "altText": "A pie chart with nine colored slices of sign up sources next to a sorted horizontal bar chart of the same data, from Search at 31 percent down to Other at 2 percent.",
-  "firstComment": null
+  "text": "Six letters typed, six requests sent. Five of them are thrown away.\n\nWaiting a short pause after the last key, often around 300ms, sends one request instead. Results also stop flickering while people type.\n\nIt's called debouncing, and it's a few lines in React. Designers can help by showing what the list looks like while it waits, so nobody thinks it's broken.\n\nDo you design the in between state for search?\n\n#FrontendDevelopment #React #UXDesign",
+  "altText": "The word design typed one letter at a time. A sends a request on every key, six requests. B waits 300ms after the last key and sends one request.",
+  "theme": "ink",
+  "firstComment": null,
+  "native": null,
+  "poll": null,
+  "format": null,
+  "document": null,
+  "docTitle": null,
+  "note": null,
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv17.jpg"
  },
  {
   "id": "lj33",
@@ -1411,13 +1453,20 @@
   "firstComment": null
  },
  {
-  "id": "lj38",
-  "type": "tip",
+  "id": "adv10",
+  "type": "adv",
   "dueAt": "2027-01-23T13:00:00+05:00",
-  "text": "Uptime went from 96.2 to 98.4. The first chart makes it look like it tripled.\n\nBars should start at zero. If the small change is your point, just write the number.\n\n#DataVisualization #Analytics",
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/lj38.jpg",
-  "altText": "Two bar charts of quarterly uptime from 96.2 to 98.4 percent. A starts the axis at 95 and the last bar looks three times taller. B starts at 0 and shows a small, steady gain.",
-  "firstComment": null
+  "text": "Wide paragraphs tire people out.\n\nWhen a line runs past about 75 characters, the eye struggles to find the start of the next one. Typographers usually aim for 45 to 75.\n\nOn big screens, cap text width instead of letting it fill the layout. In CSS a max width in ch or rem does it, and the extra space can go to margins or images.\n\nWhat's the widest text block on your site right now?\n\n#Typography #WebDesign #UIDesign",
+  "altText": "The same paragraph twice. A runs full width at about 85 characters a line. B is capped at about 60 characters a line.",
+  "theme": "paper",
+  "firstComment": null,
+  "native": null,
+  "poll": null,
+  "format": null,
+  "document": null,
+  "docTitle": null,
+  "note": null,
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv10.jpg"
  },
  {
   "id": "lj39",
@@ -1483,13 +1532,20 @@
   "firstComment": null
  },
  {
-  "id": "lj46",
-  "type": "tip",
+  "id": "adv14",
+  "type": "adv",
   "dueAt": "2027-01-25T20:00:00+05:00",
-  "text": "Someone in Berlin sees $49 and starts doing maths. Is tax included? What will my bank charge?\n\nShow €45, VAT included. Done.\n\n#PricingPage #SaaS",
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/lj46.jpg",
-  "altText": "Two pricing cards for a visitor in Berlin. A shows $49 per month with questions about tax and conversion fees. B shows €45 per month, VAT included, with an EUR currency switcher.",
-  "firstComment": null
+  "text": "One number, four ways to write it.\n\nGermany swaps the comma and the dot. France uses spaces. India groups by lakhs. If your design hardcodes \"$1,234.56\", it's wrong for a lot of your customers.\n\nThe browser already knows these rules. Intl.NumberFormat formats money for any locale in one call, so designers can spec \"format for locale\" instead of drawing every version.\n\nDoes your product format numbers by locale yet?\n\n#FrontendDevelopment #UXDesign #Localization",
+  "altText": "The number 123456.78 shown as money in four locales: en-US as $123,456.78, de-DE as 123.456,78 €, fr-FR as 123 456,78 €, en-IN as ₹1,23,456.78. Below, the JavaScript Intl.NumberFormat call.",
+  "theme": "ink",
+  "firstComment": null,
+  "native": null,
+  "poll": null,
+  "format": null,
+  "document": null,
+  "docTitle": null,
+  "note": null,
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv14.jpg"
  },
  {
   "id": "lj47",
@@ -1528,13 +1584,20 @@
   "firstComment": null
  },
  {
-  "id": "lj51",
-  "type": "tip",
+  "id": "adv18",
+  "type": "adv",
   "dueAt": "2027-01-27T17:00:00+05:00",
-  "text": "Rename, duplicate and delete show up when you hover over the row.\n\nOn a phone there is no hover. So for those users, they don't exist. Add a small menu button that's always there.\n\n#MobileDesign #UXDesign",
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/lj51.jpg",
-  "altText": "Two phone lists of documents. A has no visible actions because they only appear on hover. B has a menu button on each row, with Rename, Duplicate and Delete open on the first.",
-  "firstComment": null
+  "text": "Your hover menu doesn't exist on a phone.\n\nTouch screens have no hover. Some phones fake it on the first tap, so a link needs two taps and people think it's broken.\n\nWrap hover only behaviour in a hover media query, and make every menu open on tap too. Then tell screen readers it's open with aria expanded.\n\nHave you ever found a menu on your site that phones can't open?\n\n#WebDesign #FrontendDevelopment #MobileDesign",
+  "altText": "A desktop navigation where a submenu opens on hover, and CSS that only applies the hover rule on devices that support hover, with a note to open the submenu on click for touch.",
+  "theme": "lime",
+  "firstComment": null,
+  "native": null,
+  "poll": null,
+  "format": null,
+  "document": null,
+  "docTitle": null,
+  "note": null,
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv18.jpg"
  },
  {
   "id": "lj52",
@@ -1591,13 +1654,20 @@
   "firstComment": null
  },
  {
-  "id": "lj58",
-  "type": "tip",
+  "id": "adv16",
+  "type": "adv",
   "dueAt": "2027-01-29T20:00:00+05:00",
-  "text": "A lot of people land on a product page straight from Google. They never saw your homepage.\n\nBreadcrumbs show them where they are and what else you sell. Small thing, cheap to add.\n\n#Ecommerce #WebDesign",
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/lj58.jpg",
-  "altText": "Two product pages for Trail runner 4. A has no navigation context. B shows breadcrumbs: Home, Men, Shoes, Running, Trail runner 4.",
-  "firstComment": null
+  "text": "The same card can sit in a wide column and a narrow sidebar on the same screen. Screen size can't tell it which layout to use.\n\nContainer queries can. The card checks how much space its own container has and switches layout there, so one component works everywhere.\n\nFor handoff, design each component at its narrow and wide size instead of per page breakpoint.\n\nHave you started using container queries yet?\n\n#CSS #DesignSystems #ResponsiveDesign",
+  "altText": "The same Lisbon offsite card in a wide main column, laid out side by side, and in a narrow sidebar, stacked. Below, CSS using a container query at 480px.",
+  "theme": "paper",
+  "firstComment": null,
+  "native": null,
+  "poll": null,
+  "format": null,
+  "document": null,
+  "docTitle": null,
+  "note": null,
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv16.jpg"
  },
  {
   "id": "lj59",
@@ -1636,13 +1706,20 @@
   "firstComment": null
  },
  {
-  "id": "lj63",
-  "type": "tip",
+  "id": "adv22",
+  "type": "adv",
   "dueAt": "2027-01-31T17:00:00+05:00",
-  "text": "Two people editing the same plan and neither of them knows. That's how work gets lost.\n\nShow who's in the document and where they are. Figma got me used to this and now I miss it everywhere else.\n\n#ProductDesign #SaaS",
-  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/lj63.jpg",
-  "altText": "A shared document called Q1 launch plan with three avatars and 3 editing at the top, and named cursors for Omar and Maya in the text.",
-  "firstComment": null
+  "text": "A smooth animation in Figma can stutter in the browser.\n\nAnimating width, height or top makes the browser recalculate layout on every frame. Transform and opacity usually skip that, so the same motion stays smooth on slower phones.\n\nAnd respect prefers reduced motion. Some people get dizzy from movement, and it's one media query to turn it down.\n\nDo your motion specs say which property to animate?\n\n#FrontendDevelopment #MotionDesign #Accessibility",
+  "altText": "Two rows. A lists width, height, top and left, which recalculate layout every frame. B lists transform and opacity, usually handled by the compositor. Below, CSS that turns animations off for people who prefer reduced motion.",
+  "theme": "ink",
+  "firstComment": null,
+  "native": null,
+  "poll": null,
+  "format": null,
+  "document": null,
+  "docTitle": null,
+  "note": null,
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v4/li/adv22.jpg"
  },
  {
   "id": "lj64",

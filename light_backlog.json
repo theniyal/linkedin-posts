@@ -1,0 +1,101 @@
+[
+ {
+  "id": "lj03",
+  "type": "tip",
+  "dueAt": null,
+  "text": "Put your mouse away and try to use your own site with just Tab, Shift and Enter.\n\nCan you see where you are? Can you get out of every popup? Some people use your site like this every day.\n\n#Accessibility #UXDesign",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/lj03.jpg",
+  "altText": "A demo booking form with numbered focus order from 1 to 4 and a visible lime focus ring on the Team size field, next to keyboard keys for Tab, Shift plus Tab and Enter.",
+  "firstComment": null
+ },
+ {
+  "id": "lj08",
+  "type": "tip",
+  "dueAt": null,
+  "text": "I came for headphones. I didn't ask for a protection plan and gift wrapping.\n\nOffer the extras, just don't tick them for me. In a lot of places it's not even legal.\n\n#Ecommerce #UXDesign",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/lj08.jpg",
+  "altText": "Two order summaries for $49.99 headphones. A has protection and gift wrapping ticked by default, making the total $58.48. B offers the same extras unticked, and the total stays $49.99.",
+  "firstComment": null
+ },
+ {
+  "id": "lj15",
+  "type": "tip",
+  "dueAt": null,
+  "text": "Everyone closes the \"What's new\" popup without reading it. You do it too.\n\nPut a small badge next to the feature. People will see it when they need it.\n\n#SaaS #ProductDesign",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/lj15.jpg",
+  "altText": "Two app menus. A covers the screen with a What is new in 4.2 modal. B shows a small NEW badge on Reports with a tooltip saying Export to PDF is here.",
+  "firstComment": null
+ },
+ {
+  "id": "lj22",
+  "type": "tip",
+  "dueAt": null,
+  "text": "I typed three letters of my email and the form is already telling me it's wrong.\n\nWait until people leave the field. Then check it.\n\n#FormDesign #UXDesign",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/lj22.jpg",
+  "altText": "Two email fields. A shows a red error, Enter a valid email address, while the person has only typed sar. B shows sar with a neutral focus ring while typing, and a check mark with Looks good once the full email is entered.",
+  "firstComment": null
+ },
+ {
+  "id": "lj26",
+  "type": "tip",
+  "dueAt": null,
+  "text": "Which green line was Organic again?\n\nPut the label at the end of the line and nobody has to look down at the legend.\n\n#DataVisualization #DashboardDesign",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/lj26.jpg",
+  "altText": "Two line charts of sign ups by channel. A uses a legend below for Organic, Paid ads and Referral. B labels each line directly at its end.",
+  "firstComment": null
+ },
+ {
+  "id": "lj32",
+  "type": "tip",
+  "dueAt": null,
+  "text": "Nine slices, nine colors, and I can't tell which one is bigger.\n\nA sorted bar chart says the same thing in two seconds. Pies are fine for two or three slices.\n\n#DataVisualization #DashboardDesign",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/lj32.jpg",
+  "altText": "A pie chart with nine colored slices of sign up sources next to a sorted horizontal bar chart of the same data, from Search at 31 percent down to Other at 2 percent.",
+  "firstComment": null
+ },
+ {
+  "id": "lj38",
+  "type": "tip",
+  "dueAt": null,
+  "text": "Uptime went from 96.2 to 98.4. The first chart makes it look like it tripled.\n\nBars should start at zero. If the small change is your point, just write the number.\n\n#DataVisualization #Analytics",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/lj38.jpg",
+  "altText": "Two bar charts of quarterly uptime from 96.2 to 98.4 percent. A starts the axis at 95 and the last bar looks three times taller. B starts at 0 and shows a small, steady gain.",
+  "firstComment": null
+ },
+ {
+  "id": "lj46",
+  "type": "tip",
+  "dueAt": null,
+  "text": "Someone in Berlin sees $49 and starts doing maths. Is tax included? What will my bank charge?\n\nShow €45, VAT included. Done.\n\n#PricingPage #SaaS",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/lj46.jpg",
+  "altText": "Two pricing cards for a visitor in Berlin. A shows $49 per month with questions about tax and conversion fees. B shows €45 per month, VAT included, with an EUR currency switcher.",
+  "firstComment": null
+ },
+ {
+  "id": "lj51",
+  "type": "tip",
+  "dueAt": null,
+  "text": "Rename, duplicate and delete show up when you hover over the row.\n\nOn a phone there is no hover. So for those users, they don't exist. Add a small menu button that's always there.\n\n#MobileDesign #UXDesign",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/lj51.jpg",
+  "altText": "Two phone lists of documents. A has no visible actions because they only appear on hover. B has a menu button on each row, with Rename, Duplicate and Delete open on the first.",
+  "firstComment": null
+ },
+ {
+  "id": "lj58",
+  "type": "tip",
+  "dueAt": null,
+  "text": "A lot of people land on a product page straight from Google. They never saw your homepage.\n\nBreadcrumbs show them where they are and what else you sell. Small thing, cheap to add.\n\n#Ecommerce #WebDesign",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/lj58.jpg",
+  "altText": "Two product pages for Trail runner 4. A has no navigation context. B shows breadcrumbs: Home, Men, Shoes, Running, Trail runner 4.",
+  "firstComment": null
+ },
+ {
+  "id": "lj63",
+  "type": "tip",
+  "dueAt": null,
+  "text": "Two people editing the same plan and neither of them knows. That's how work gets lost.\n\nShow who's in the document and where they are. Figma got me used to this and now I miss it everywhere else.\n\n#ProductDesign #SaaS",
+  "image": "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/li/lj63.jpg",
+  "altText": "A shared document called Q1 launch plan with three avatars and 3 editing at the top, and named cursors for Omar and Maya in the text.",
+  "firstComment": null
+ }
+]

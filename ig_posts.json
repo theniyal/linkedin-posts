@@ -386,7 +386,7 @@
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b01-05.jpg",
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b01-06.jpg"
   ],
-  "caption": "Figma auto layout to CSS flexbox, the full map in one carousel.\n\nIf you design with auto layout you are already writing flexbox. Direction is flex direction, gap and padding copy over with the same numbers, the alignment box sets justify and align, and Auto spacing is space between.\n\nOne gotcha: Fill container means flex 1 along the main axis, but on the cross axis it behaves like align self stretch.\n\nSave this for your next handoff. Which setting confuses devs most on your team?\n\n#figma #autolayout #flexbox #uidesign #designtocode",
+  "caption": "figma auto layout is basically css flexbox, here's the full map 👇\n\nDirection is flex direction, gap and padding copy over as is, the alignment box sets justify and align, and Auto spacing is space between.\n\nOne gotcha: Fill container is flex 1 on the main axis but align self stretch on the cross axis 😅\n\n#figma #autolayout #flexbox #uidesign #designtocode",
   "altText": "A six slide carousel showing how each Figma auto layout setting maps to a CSS flexbox property.",
   "dueAt": "2027-01-02T13:00:00+05:00"
  },
@@ -396,7 +396,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b02-01.jpg"
   ],
-  "caption": "Pricing card design: the eight details I check before a pricing page goes live.\n\nSay the yearly saving in plain words, not just a percent. Under the price, say what it covers and show the total that actually gets billed. Each card gets one button, with a short line under it that answers the doubt, like no card needed. Highlight one plan, and list only what each tier adds on top of the last.\n\nWhich one is your pricing page missing?\n\n#pricingpage #uidesign #saasdesign #webdesign #uxdesign",
+  "caption": "Pricing card stuff I check before a page goes live 👀\n\nYearly saving in plain words, not just a percent. What it covers and the total that gets billed. One button per card with a small line like no card needed. One highlighted plan, each tier only lists what it adds.\n\nwhich one is yours missing?\n\n#pricingpage #uidesign #saasdesign #webdesign #uxdesign",
   "altText": "Two pricing cards, Starter and Pro, with letters A to H marking eight details explained in a legend below.",
   "dueAt": "2027-01-02T17:00:00+05:00"
  },
@@ -407,7 +407,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/ig/ig30-01.jpg"
   ],
-  "caption": "When should a booking app ask to send notifications?\n\nB. On first launch nobody knows what your app does yet, so they tap Don't allow. Ask right after they book something and it makes sense.\n\n#mobiledesign #uxdesign #appdesign #notifications #uidesign",
+  "caption": "when should a booking app ask for notifications? I'd go with B 🙌\n\nOn first launch nobody knows what your app does yet, so they just hit Don't allow. Ask right after they book something and it actually makes sense.\n\n#mobiledesign #uxdesign #appdesign #notifications #uidesign",
   "altText": "Two phones. A shows a system notification permission dialog on first launch. B shows a booking confirmation with a card offering reminders."
  },
  {
@@ -417,7 +417,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/ig/ig31-01.jpg"
   ],
-  "caption": "Most UI animations are too slow.\n\nHovers 100 to 150ms. Dropdowns 150 to 250. Modals 250 to 350. Full pages up to 500.\n\nLonger than half a second and people are just waiting for your animation.\n\n#motiondesign #uidesign #microinteractions #uxdesign #animation",
+  "caption": "Most UI animations are way too slow tbh 😅\n\nHovers 100 to 150ms, dropdowns 150 to 250, modals 250 to 350, full pages up to 500.\n\nAnything past half a second and people are just sitting there waiting on your animation.\n\n#motiondesign #uidesign #microinteractions #uxdesign #animation",
   "altText": "Cheat sheet of animation durations: 100 to 150ms for micro, 150 to 250 for small, 250 to 350 for medium, 350 to 500 for large."
  },
  {
@@ -426,7 +426,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b05-01.jpg"
   ],
-  "caption": "Settings page design: eight details that stop people getting lost.\n\nA search box that finds any setting. Group the nav by who a setting affects, your account or the whole workspace. Every setting gets a label plus one line of help. Toggles apply right away, while fields that need a save show a save bar only after something changes. Show the current value, keep the danger zone at the end, and give people a way back to defaults.\n\nSave this for your next settings screen.\n\n#uxdesign #saasdesign #uidesign #productdesign #figma",
+  "caption": "Settings page details that keep people from getting lost.\n\nSearch that finds any setting. Nav grouped by your account vs the whole workspace. A label and one line of help on each setting. Toggles apply right away, fields show a save bar only once something changes. Danger zone last, and a way back to defaults.\n\n#uxdesign #saasdesign #uidesign #productdesign #figma",
   "altText": "A notifications settings page with letters A to H marking eight details, explained in a legend below.",
   "dueAt": "2027-01-03T17:00:00+05:00"
  },
@@ -441,7 +441,7 @@
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b03-05.jpg",
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b03-06.jpg"
   ],
-  "caption": "Checkout page redesign, a concept in three UX decisions.\n\nThe old flow asked for an account, fourteen fields and a coupon code before anyone saw the full price. I let people check out as a guest and offer the account after the order, show shipping and tax from the first step, and tuck the coupon box behind a small link so it only shows for people who have a code.\n\nWhich change would you ship first?\n\n#checkoutdesign #uxdesign #uidesign #ecommercedesign #productdesign",
+  "caption": "Checkout page redesign concept, three UX calls I made 🛒\n\nThe old flow wanted an account, fourteen fields and a coupon code before you saw the full price. So guest checkout first with the account offered after, shipping and tax shown from step one, and the coupon tucked behind a small link.\n\n#checkoutdesign #uxdesign #uidesign #ecommercedesign #productdesign",
   "altText": "Concept redesign of an online store checkout page, showing the cluttered before, three UX decisions and the cleaner after.",
   "dueAt": "2027-01-03T20:00:00+05:00"
  },
@@ -456,7 +456,7 @@
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b04-05.jpg",
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b04-06.jpg"
   ],
-  "caption": "Figma variants to React props: design the component API before a dev ever opens the file.\n\nEvery variant property becomes a prop and its values become a union type. Booleans stay booleans, the text layer becomes children, and instance swap becomes a slot you pass an icon into.\n\nHover, pressed and focus are not props. Design them as variants so devs can see them, then build them with CSS states. Disabled stays a prop.\n\nDo your Figma property names match the code on your team?\n\n#figma #reactjs #designsystems #uidesign #designtocode",
+  "caption": "Figma variants to React props, aka design the component API before a dev opens the file.\n\nVariant properties become props, values become a union type. Booleans stay booleans, text is children, instance swap is an icon slot.\n\nHover, pressed and focus aren't props though. Design them as variants, build them with CSS states.\n\n#figma #reactjs #designsystems #uidesign #designtocode",
   "altText": "A six slide carousel showing how Figma component variants and properties map to a React props API for a button.",
   "dueAt": "2027-01-04T13:00:00+05:00"
  },
@@ -466,7 +466,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b08-01.jpg"
   ],
-  "caption": "Modal, drawer or new page? This is how I pick, based on how big the task is.\n\nA modal is for one short decision, like confirming a delete. It blocks the page, so keep it small. A drawer opens details next to a list, so people keep their place and can move to the next row. A new page is for long or complex work, and it gets its own URL, so it can be shared and the back button works.\n\nWhich one does your team overuse?\n\n#uxdesign #uidesign #productdesign #saasdesign #interactiondesign",
+  "caption": "modal, drawer or new page? I pick by how big the task is 👇\n\nModal for one short decision like confirming a delete, so keep it small. Drawer for details next to a list so people keep their place. New page for long work, with its own URL and a working back button.\n\n#uxdesign #uidesign #productdesign #saasdesign #interactiondesign",
   "altText": "Three app mockups comparing a modal, a drawer and a new page, each with when to use it and when to skip it.",
   "dueAt": "2027-01-04T17:00:00+05:00"
  },
@@ -477,7 +477,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/ig/ig33-01.jpg"
   ],
-  "caption": "Date of birth. A or B?\n\nB is faster. Nobody wants to scroll through 100 years to find theirs. Three small fields and a number keypad and it's done.\n\nKeep the calendar for dates people have to choose, like a booking.\n\n#formdesign #uxdesign #uidesign #signup #usability",
+  "caption": "Date of birth, A or B? B every time ✌️\n\nNobody wants to scroll through 100 years to find theirs. Three small fields with a number keypad and you're done. Save the calendar for dates people actually pick, like a booking.\n\n#formdesign #uxdesign #uidesign #signup #usability",
   "altText": "Two date of birth fields. A uses three dropdowns for day, month and year. B uses three short text fields filled with 14, 03 and 1995."
  },
  {
@@ -487,7 +487,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/ig/ig34-01.jpg"
   ],
-  "caption": "Easing without the theory.\n\nSomething comes in, use ease out. Something leaves, use ease in. Something moves across the screen, use ease in out.\n\nLinear is for spinners.\n\n#motiondesign #uidesign #animation #uxdesign #microinteractions",
+  "caption": "easing without all the theory\n\nSomething coming in gets ease out. Something leaving gets ease in. Something moving across the screen gets ease in out. And linear is pretty much just for spinners.\n\n#motiondesign #uidesign #animation #uxdesign #microinteractions",
   "altText": "Cheat sheet of easing curves: ease out for entering, ease in for leaving, ease in out for moving, linear only for loaders."
  },
  {
@@ -496,7 +496,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b11-01.jpg"
   ],
-  "caption": "SaaS sidebar design: eight details that keep navigation calm as the product grows.\n\nWorkspace switcher at the top. Search with a keyboard shortcut. One active state that's easy to spot. Counts only where people act on them, like an inbox. Groups such as Favorites that collapse. Settings and help at the bottom, account menu last, and a way to collapse the whole thing to icons.\n\nWhat's the first thing you put in a sidebar?\n\n#saasdesign #uidesign #uxdesign #dashboarddesign #navigation",
+  "caption": "SaaS sidebar details that keep nav calm as the product grows 😌\n\nWorkspace switcher up top, search with a shortcut, one active state that's easy to spot. Counts only where people act on them, like an inbox. Collapsible groups like Favorites. Settings and help at the bottom, account menu last.\n\nwhat goes in yours first?\n\n#saasdesign #uidesign #uxdesign #dashboarddesign #navigation",
   "altText": "A SaaS sidebar next to a projects page, with letters A to H marking eight details explained in a legend below.",
   "dueAt": "2027-01-05T17:00:00+05:00"
  },
@@ -511,7 +511,7 @@
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b06-05.jpg",
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b06-06.jpg"
   ],
-  "caption": "Onboarding flow redesign for a habit app, a concept in three UX decisions.\n\nThe old flow showed five feature slides, a wall of text and a sign up wall before anyone saw the app. I let people pick a habit first, ask for notifications only when they set a reminder, and keep setup to three short steps with visible progress. The account comes after day one starts.\n\nWould this keep you past day one?\n\n#onboardingdesign #uxdesign #mobileappdesign #uidesign #productdesign",
+  "caption": "Onboarding redesign concept for a habit app 🙌\n\nThe old one had five feature slides, a wall of text and a sign up wall. Now you pick a habit first, notifications get asked when you set a reminder, and setup is three short steps. Account comes after day one starts.\n\nwould this keep you around?\n\n#onboardingdesign #uxdesign #mobileappdesign #uidesign #productdesign",
   "altText": "Concept redesign of a habit app onboarding flow, from a text heavy sign up wall to a short setup that shows value first.",
   "dueAt": "2027-01-05T20:00:00+05:00"
  },
@@ -526,7 +526,7 @@
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b07-05.jpg",
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b07-06.jpg"
   ],
-  "caption": "Responsive type with CSS clamp(), straight from your mobile and desktop Figma frames.\n\nTake the heading size from each frame, 32px at 375 and 64px at 1440. Find the slope between the two points, add the base, then clamp it so it never goes past your design.\n\nKeep a rem value in the formula. Pure vw text ignores browser zoom, which hurts accessibility. Values assume 1rem is 16px.\n\nDo you set type per breakpoint or fluid?\n\n#figma #css #typography #webdesign #designtocode",
+  "caption": "Responsive type with CSS clamp(), straight from your mobile and desktop Figma frames 💡\n\nGrab the heading size from each, like 32px at 375 and 64px at 1440. Work out the slope, add the base, clamp it to your design.\n\nKeep a rem in there, pure vw text ignores browser zoom.\n\n#figma #css #typography #webdesign #designtocode",
   "altText": "A six slide carousel showing how to turn a mobile and a desktop Figma heading size into one fluid CSS clamp value.",
   "dueAt": "2027-01-06T13:00:00+05:00"
  },
@@ -536,7 +536,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b14-01.jpg"
   ],
-  "caption": "Empty states come in five kinds, and each one needs a different next step.\n\nFirst use invites people to start, or to bring their data in. No results helps them fix the search, so suggest a spelling or let them clear filters. Cleared is a small win, so no button is needed. Error says what went wrong and offers a retry. No access says who can help and lets people ask.\n\nWhich of these does your product treat as one screen?\n\n#uxdesign #emptystate #uidesign #productdesign #saasdesign",
+  "caption": "Empty states aren't one screen, there are five kinds and each needs its own next step.\n\nFirst use invites people to start or bring data in. No results helps fix the search. Cleared is a small win, no button needed. Error offers a retry. No access says who can help.\n\nwhich do you lump together?\n\n#uxdesign #emptystate #uidesign #productdesign #saasdesign",
   "altText": "Five empty state examples: first use, no results, cleared, error and no access, each with its own message and next step.",
   "dueAt": "2027-01-06T17:00:00+05:00"
  },
@@ -547,7 +547,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/ig/ig36-01.jpg"
   ],
-  "caption": "One column or two for a checkout form?\n\nOne, so B. Your eyes go straight down and you don't miss a field. City and postcode can sit next to each other, that's fine.\n\n#formdesign #uxdesign #uidesign #checkout #ecommerce",
+  "caption": "one column or two for a checkout form? One, so B 👀\n\nYour eyes go straight down and you don't miss a field. City and postcode sitting next to each other is totally fine though.\n\n#formdesign #uxdesign #uidesign #checkout #ecommerce",
   "altText": "Two checkout forms. A has six fields in two columns. B has fields in a single column."
  },
  {
@@ -557,7 +557,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/ig/ig37-01.jpg"
   ],
-  "caption": "You only need three button sizes.\n\n32 for tables and toolbars. 40 for most things. 48 for the main action and anything on mobile.\n\n#uidesign #designsystem #buttondesign #figma #uxdesign",
+  "caption": "Honestly you only need three button sizes 🤝\n\n32 for tables and toolbars, 40 for most things, 48 for the main action and pretty much anything on mobile.\n\n#uidesign #designsystem #buttondesign #figma #uxdesign",
   "altText": "Cheat sheet of three button sizes: small 32 high, medium 40, large 48, each with an example button."
  },
  {
@@ -566,7 +566,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b17-01.jpg"
   ],
-  "caption": "Toast, banner or inline message? Match the message to how long it matters.\n\nA banner is for something that affects the whole account and should stay until it's fixed, like a trial ending. An inline message is for one field and sits right next to it. A toast confirms an action, then goes away.\n\nOne rule I never break: an error that needs action never goes in a toast. It disappears before people read it.\n\nSave this one.\n\n#uxdesign #uidesign #microcopy #productdesign #designsystem",
+  "caption": "Toast, banner or inline message? Depends on how long it matters.\n\nBanner for account wide stuff that stays till it's fixed, like a trial ending. Inline sits next to the one field it's about. Toast confirms an action and goes away.\n\nAnd errors that need action never go in a toast, they vanish too fast 🙃\n\n#uxdesign #uidesign #microcopy #productdesign #designsystem",
   "altText": "A payment settings screen showing a banner, an inline field error and a toast, with a legend on when to use each.",
   "dueAt": "2027-01-07T17:00:00+05:00"
  },
@@ -581,7 +581,7 @@
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b09-05.jpg",
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b09-06.jpg"
   ],
-  "caption": "Pricing page redesign for a SaaS help desk, a concept in three UX decisions.\n\nThe old page had five lookalike plans, a long feature list on every card and the yearly price hidden in fine print. I cut it to three plans with one clear recommendation, named each plan after who it is for, and put the yearly saving right on the toggle. The full comparison still lives one click away.\n\nWhich plan would you click first?\n\n#pricingpage #uxdesign #saasdesign #webdesign #uidesign",
+  "caption": "Pricing page redesign concept for a SaaS help desk.\n\nThe old page had five lookalike plans, long feature lists on every card and the yearly price buried in fine print. I cut it to three plans with one clear pick, named each after who it's for, and put the yearly saving on the toggle.\n\n#pricingpage #uxdesign #saasdesign #webdesign #uidesign",
   "altText": "Concept redesign of a SaaS pricing page, from five lookalike plans to three clear plans with a yearly toggle.",
   "dueAt": "2027-01-07T20:00:00+05:00"
  },
@@ -596,7 +596,7 @@
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b10-05.jpg",
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b10-06.jpg"
   ],
-  "caption": "Dark mode with Figma variable modes, switched in code with one attribute on the html tag.\n\nI keep one Theme collection with Light and Dark modes. Every color has the same name in both, only the value changes. Set the mode on a frame and every layer inside follows.\n\nIn CSS those names become custom properties, with dark values under a data theme selector. A small script in the head stops the wrong theme flashing on load.\n\nStill building dark variants by hand?\n\n#figma #darkmode #css #designsystems #designtocode",
+  "caption": "Dark mode with Figma variable modes, switched with one attribute on the html tag 🌙\n\nOne Theme collection, Light and Dark modes, same color names, only the values change. In CSS they become custom properties with dark values under a data theme selector, plus a tiny script in the head so the wrong theme doesn't flash.\n\n#figma #darkmode #css #designsystems #designtocode",
   "altText": "A six slide carousel showing how Figma variable modes become a light and dark theme in CSS switched by one data attribute.",
   "dueAt": "2027-01-08T13:00:00+05:00"
  },
@@ -606,7 +606,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b20-01.jpg"
   ],
-  "caption": "Onboarding checklist design: seven details that get people to the finish.\n\nShow progress, and start people with a step already done, like creating the workspace. Keep one step open at a time, and put the action inside it so nobody has to hunt for the right page. Give an honest time for each step, mark optional steps and let people skip them. And let them hide the list for now without losing it.\n\nWhat's the first step in your product's setup?\n\n#onboarding #uxdesign #saasdesign #productdesign #uidesign",
+  "caption": "Onboarding checklist details that actually get people to the finish 🙌\n\nShow progress and start them with one step already done, like creating the workspace. One step open at a time with the action right inside it. Honest time for each step, optional ones marked and skippable. And let people hide the list without losing it.\n\n#onboarding #uxdesign #saasdesign #productdesign #uidesign",
   "altText": "An onboarding checklist with progress, done steps, an open step with its button and optional steps, marked A to G.",
   "dueAt": "2027-01-08T17:00:00+05:00"
  },
@@ -617,7 +617,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/ig/ig39-01.jpg"
   ],
-  "caption": "Submit or Create account?\n\nB. \"Submit\" tells me what the form does. \"Create account\" tells me what I get.\n\n#uxwriting #uxdesign #uidesign #microcopy #buttondesign",
+  "caption": "Submit or Create account on a sign up button? I'd pick B 👇\n\n\"Submit\" just tells me what the form does. \"Create account\" tells me what I actually get out of it.\n\n#uxwriting #uxdesign #uidesign #microcopy #buttondesign",
   "altText": "Two sign up forms. A has a Submit button. B has a Create account button."
  },
  {
@@ -627,7 +627,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/ig/ig40-01.jpg"
   ],
-  "caption": "The screen widths I'd design for.\n\n360 for small Androids, 390 for iPhones, 768 for tablets, 1024 for small laptops, 1280 for most laptops and 1440 for big screens.\n\nThen drag the window and see what breaks in between.\n\n#responsivedesign #webdesign #uidesign #breakpoints #figma",
+  "caption": "screen widths I'd actually design for\n\n360 for small Androids, 390 for iPhones, 768 for tablets, 1024 for small laptops, 1280 for most laptops and 1440 for big screens.\n\nThen just drag the window around and see what breaks in between.\n\n#responsivedesign #webdesign #uidesign #breakpoints #figma",
   "altText": "Cheat sheet of breakpoints: 360, 390, 768, 1024, 1280 and 1440, with the devices each one covers."
  },
  {
@@ -636,7 +636,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b23-01.jpg"
   ],
-  "caption": "Chart selection guide: pick the chart by the question people are asking.\n\nComparison gets sorted bars that start at zero. Change over time gets a line, labelled at the end instead of a legend. Part of a whole works best as one stacked bar or a donut with few slices. Distribution needs a histogram so people see the shape, not just an average.\n\nSave this for the next dashboard you design.\n\n#dataviz #dashboarddesign #uxdesign #uidesign #productdesign",
+  "caption": "Chart selection guide, pick the chart by the question people are asking 📊\n\nComparison gets sorted bars starting at zero. Change over time gets a line labelled at the end. Part of a whole is one stacked bar or a donut with few slices. Distribution needs a histogram so you see the shape.\n\n#dataviz #dashboarddesign #uxdesign #uidesign #productdesign",
   "altText": "Four small charts answering four questions: sorted bars for comparison, a line for change over time, a stacked bar for part of a whole and a histogram for distribution, with letters A to F explained below.",
   "dueAt": "2027-01-09T17:00:00+05:00"
  },
@@ -651,7 +651,7 @@
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b12-05.jpg",
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b12-06.jpg"
   ],
-  "caption": "Mobile banking home screen redesign, a concept in three UX decisions.\n\nThe old home led with a card promo, hid the balance behind a tap and gave twelve services the same weight, so recent activity fell below the fold. I put the balance first with a hide option for privacy, kept four main actions up front and moved the rest into More, then grouped activity by day with clear amounts and pending tags.\n\nWhat do you check first in your bank app?\n\n#fintechdesign #mobileappdesign #uxdesign #uidesign #bankingapp",
+  "caption": "Mobile banking home screen redesign concept 👀\n\nThe old one led with a card promo, hid the balance behind a tap and gave twelve services the same weight. Now the balance comes first with a hide option, four main actions up front, the rest in More, and activity grouped by day.\n\nwhat do you check first?\n\n#fintechdesign #mobileappdesign #uxdesign #uidesign #bankingapp",
   "altText": "Concept redesign of a mobile banking home screen, from a promo heavy grid of icons to a balance first layout with clear recent activity.",
   "dueAt": "2027-01-09T20:00:00+05:00"
  },
@@ -666,7 +666,7 @@
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b13-05.jpg",
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b13-06.jpg"
   ],
-  "caption": "A button component devs build once, then reuse on every screen.\n\nPlan three sizes on one scale so height, padding and text move together. Design all six states in Figma, and do not skip focus and loading. Use icon slots instead of a variant for every icon, and give icon only buttons an aria label.\n\nThen the props match what you designed: variant, size, iconStart, iconEnd, loading, disabled.\n\nWhat does your button component still miss?\n\n#figma #uidesign #designsystems #reactjs #designtocode",
+  "caption": "A button component devs build once and reuse everywhere.\n\nThree sizes on one scale so height, padding and text move together. All six states in Figma, don't skip focus and loading. Icon slots instead of a variant per icon, and an aria label on icon only buttons. Props then match the design.\n\n#figma #uidesign #designsystems #reactjs #designtocode",
   "altText": "A six slide carousel planning a reusable button component with sizes, states, icon slots and React props.",
   "dueAt": "2027-01-10T13:00:00+05:00"
  },
@@ -676,7 +676,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b26-01.jpg"
   ],
-  "caption": "Form layout design: eight details I check before any form ships.\n\nLabels sit above the fields and hints go before the input, so people read them first. Keep it one column. Group fields under short headings, pair only short related ones like city and postcode, and size each field to the answer it expects. Mark what's optional instead of starring everything, and make the button say what happens.\n\nWhich one do you see skipped the most?\n\n#formdesign #uxdesign #uidesign #webdesign #productdesign",
+  "caption": "Form layout stuff I check before any form ships ✌️\n\nLabels above fields, hints before the input. Keep it to one column. Group with short headings, only pair short related fields like city and postcode, and size each field to the answer. Mark what's optional instead of starring everything.\n\n#formdesign #uxdesign #uidesign #webdesign #productdesign",
   "altText": "A billing details form with letters A to H marking eight layout details, listed in a legend beside it.",
   "dueAt": "2027-01-10T17:00:00+05:00"
  },
@@ -687,7 +687,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/ig/ig42-01.jpg"
   ],
-  "caption": "Spinner or skeleton for a list of orders?\n\nB, the skeleton. You can see what's coming and nothing jumps when it loads. Spinners are fine for small things like saving.\n\n#uxdesign #uidesign #loadingstate #skeletonscreen #productdesign",
+  "caption": "Spinner or skeleton for a list of orders? B, the skeleton 😌\n\nYou can see what's coming and nothing jumps around when it loads. Spinners are still fine for small stuff like saving.\n\n#uxdesign #uidesign #loadingstate #skeletonscreen #productdesign",
   "altText": "Two loading states for an orders list. A shows a single spinner. B shows a skeleton of four list rows."
  },
  {
@@ -697,7 +697,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/ig/ig43-01.jpg"
   ],
-  "caption": "Avatar sizes. 24, 32, 40, 64 and 96.\n\nTables, comments, lists, profile cards, profile header. In that order.\n\nAnd please design the version with no photo. Most people never add one.\n\n#uidesign #designsystem #uxdesign #figma #avatars",
+  "caption": "Avatar sizes I use: 24, 32, 40, 64 and 96.\n\nThat's tables, comments, lists, profile cards and the profile header, in that order. And please design the no photo version too, most people never add one.\n\n#uidesign #designsystem #uxdesign #figma #avatars",
   "altText": "Cheat sheet of avatar sizes: 24, 32, 40, 64 and 96, with where each one is used."
  },
  {
@@ -706,7 +706,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b29-01.jpg"
   ],
-  "caption": "Error message design: what a helpful one is made of.\n\nEvery message answers two things, what went wrong and what to do next, in plain words with no codes. Put it right under the field, keep what the person typed, and pair the red with an icon so it never relies on color alone. On longer forms add a summary at the top that links to each field, and move focus there when they submit.\n\nSave this for your next form review.\n\n#uxwriting #uxdesign #formdesign #accessibility #uidesign",
+  "caption": "Error message design, what a helpful one is made of 💡\n\nIt says what went wrong and what to do next, in plain words with no codes. Put it right under the field, keep what they typed, and pair the red with an icon so it's not color alone.\n\nsave this for your next form review\n\n#uxwriting #uxdesign #formdesign #accessibility #uidesign",
   "altText": "A payment form with two fields in an error state and letters A to G marking the parts of a helpful error message, explained in a legend below.",
   "dueAt": "2027-01-11T17:00:00+05:00"
  },
@@ -721,7 +721,7 @@
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b15-05.jpg",
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b15-06.jpg"
   ],
-  "caption": "Invoice page redesign, a concept in three UX decisions.\n\nThe old invoice had no clear status, the due date sat in fine print, the table had eight columns and the pay button was grey. I put the amount, due date and status at the top with one clear pay button, gave each status a color plus a word so it still reads without color, and cut the table to item, qty and amount with tabular numbers aligned right.\n\nWould your clients pay this one faster?\n\n#invoicedesign #uxdesign #uidesign #saasdesign #webdesign",
+  "caption": "Invoice page redesign concept, three UX calls 🧾\n\nThe old one had no clear status, a tiny due date, eight table columns and a grey pay button. Now amount, due date and status sit up top with one clear pay button, statuses get a color plus a word, and the table's cut to three columns.\n\n#invoicedesign #uxdesign #uidesign #saasdesign #webdesign",
   "altText": "Concept redesign of an invoice page, from a dense table with hidden details to a clear amount due, status and pay button.",
   "dueAt": "2027-01-11T20:00:00+05:00"
  },
@@ -736,7 +736,7 @@
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b16-05.jpg",
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b16-06.jpg"
   ],
-  "caption": "A 4 point spacing system, from Figma variables to CSS custom properties.\n\nI keep one short scale and name each step by its multiple of 4, so space 4 is 16px. In Figma they are number variables bound to gap and padding. In code the same names become CSS variables, so nobody guesses if a gap was 14 or 16.\n\nOne rule helps a lot: spacing inside a group is tighter than spacing between groups.\n\nDo you design on a 4 or an 8 point grid?\n\n#figma #uidesign #designsystems #css #designtocode",
+  "caption": "4 point spacing system, from Figma variables to CSS custom properties.\n\neach step is named by its multiple of 4, so space 4 is 16px. same names in code, so nobody's guessing if a gap was 14 or 16 😅\n\nspacing inside a group stays tighter than between groups.\n\n4 or 8 point grid?\n\n#figma #uidesign #designsystems #css #designtocode",
   "altText": "A six slide carousel showing a 4 point spacing scale set up as Figma number variables and mapped to CSS variables.",
   "dueAt": "2027-01-12T13:00:00+05:00"
  },
@@ -746,7 +746,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b32-01.jpg"
   ],
-  "caption": "Search results page design: seven details that help people narrow down instead of starting over.\n\nKeep the query in the box so it's easy to edit. Fix obvious typos but offer the original search. Show applied filters as chips with a clear all, put the result count next to sort, and add counts to facets so nobody clicks into zero results. Highlight the matched words and give each result the facts people compare.\n\nWhich one does your search skip?\n\n#searchux #uxdesign #ecommercedesign #uidesign #productdesign",
+  "caption": "Search results page design, 7 small things that help people narrow down instead of starting over 👇\n\nkeep the query editable, fix typos but offer the original, show filters as chips with clear all, add counts to facets so nobody hits zero results, and highlight the matched words.\n\nwhich one does yours skip?\n\n#searchux #uxdesign #ecommercedesign #uidesign #productdesign",
   "altText": "A furniture store search results page for linen sofa with letters A to G marking seven details, explained in a legend below.",
   "dueAt": "2027-01-12T17:00:00+05:00"
  },
@@ -757,7 +757,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/ig/ig45-01.jpg"
   ],
-  "caption": "Labels or placeholders?\n\nB, labels. In A you start typing and the hint is gone, so now you have to guess which field was which.\n\n#formdesign #uxdesign #uidesign #accessibility #usability",
+  "caption": "Labels or placeholders in forms?\n\nI'd go with B, labels every time. with A the hint disappears the second you start typing and then you're guessing which field was which 👀\n\n#formdesign #uxdesign #uidesign #accessibility #usability",
   "altText": "Two contact forms. A has no labels, only values inside the fields. B has Email, Phone and Company labels above each field."
  },
  {
@@ -767,7 +767,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/ig/ig46-01.jpg"
   ],
-  "caption": "How wide should a modal be?\n\n400 for a confirmation. 560 for a small form. 800 for a table or preview.\n\nWider than 800 and it should probably be a page.\n\n#uidesign #modal #designsystem #uxdesign #figma",
+  "caption": "How wide should a modal be? my usual numbers:\n\n400 for a confirmation, 560 for a small form, 800 for a table or preview.\n\nif it needs more than 800 it probably wants to be its own page 💡\n\n#uidesign #modal #designsystem #uxdesign #figma",
   "altText": "Cheat sheet of modal widths: 400 small, 560 medium, 800 large, and a full width bottom sheet on mobile."
  },
  {
@@ -776,7 +776,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b35-01.jpg"
   ],
-  "caption": "Mobile bottom sheet design: seven details that make one feel native on iOS and Android.\n\nA visible grab handle and a close button, so both swipe and tap work. Dim the page behind so focus is clear. Give it set heights like half and full instead of free dragging. Let the list scroll inside the sheet, pin the main action at the bottom and keep it clear of the home indicator with safe area padding.\n\nSave this for your next app flow.\n\n#mobiledesign #appdesign #uxdesign #uidesign #iosdesign",
+  "caption": "Mobile bottom sheet design, 7 details that feel native on iOS and Android 🙌\n\ngrab handle and a close button so swipe and tap both work. dim the background, use set heights like half and full, let the list scroll inside, and pin the main action above the home indicator.\n\nsave this for later\n\n#mobiledesign #appdesign #uxdesign #uidesign #iosdesign",
   "altText": "A phone showing a ride booking bottom sheet over a dimmed map, with letters A to G marking seven details explained in a list beside it.",
   "dueAt": "2027-01-13T17:00:00+05:00"
  },
@@ -791,7 +791,7 @@
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b18-05.jpg",
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b18-06.jpg"
   ],
-  "caption": "SaaS sign up flow redesign, a concept in three UX decisions.\n\nThe old form asked for ten fields, hid the password rules and only showed errors after submit. I start with one email field plus SSO and move name and team to step two, show password rules live (length and a common password check beat symbol rules), and validate each field on blur with aria attributes so screen readers hear the error too.\n\nHow many fields would you keep?\n\n#signupflow #uxdesign #saasdesign #uidesign #webdesign",
+  "caption": "SaaS sign up flow redesign, a concept in three UX calls.\n\nthe old form had ten fields, hidden password rules and errors after submit. now it's email plus SSO, name and team on step two, live password rules, and errors on blur with aria attributes for screen readers.\n\nhow many fields would you keep?\n\n#signupflow #uxdesign #saasdesign #uidesign #webdesign",
   "altText": "Concept redesign of a SaaS sign up flow, from a ten field form to an email first step with live password rules and inline validation.",
   "dueAt": "2027-01-13T20:00:00+05:00"
  },
@@ -806,7 +806,7 @@
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b19-05.jpg",
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b19-06.jpg"
   ],
-  "caption": "Layout grids in Figma vs CSS grid, and how to turn one into the other.\n\nA Figma layout grid only draws columns, nothing is placed by it. CSS grid uses the same numbers to place things: count becomes repeat(12, 1fr), gutter becomes column gap, margin becomes inline padding.\n\nIn code you say how many columns an item spans, then change the count per breakpoint. Use minmax(0, 1fr) if long content stretches a column.\n\nDo you hand your grid settings to devs?\n\n#figma #cssgrid #webdesign #uidesign #designtocode",
+  "caption": "Figma layout grids vs CSS grid, and how one turns into the other 🤝\n\nin Figma the grid just draws columns. in CSS the same numbers place things: count becomes repeat(12, 1fr), gutter becomes column gap, margin becomes inline padding. then you set spans per breakpoint.\n\ndo you hand your grid settings to devs?\n\n#figma #cssgrid #webdesign #uidesign #designtocode",
   "altText": "A six slide carousel comparing Figma layout grids with CSS grid and showing how column count, gutter and margin map to code.",
   "dueAt": "2027-01-14T13:00:00+05:00"
  },
@@ -816,7 +816,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b38-01.jpg"
   ],
-  "caption": "Landing page hero design: what I put above the fold on every site I build.\n\nA short nav with one call to action. A headline that names the outcome, not the feature, and one line that says who it's for. One main button with a softer second option, and a small line under it that answers the first doubt, like price or a card. Proof sits right by the button, and the product itself is on screen.\n\nWhich part does your hero miss?\n\n#landingpage #webdesign #uidesign #conversiondesign #uxdesign",
+  "caption": "Landing page hero design, what I put above the fold on every site I build.\n\na nav with one call to action, a headline about the outcome instead of the feature, one line on who it's for, one main button plus a softer option, proof right next to it and the product on screen 🔥\n\n#landingpage #webdesign #uidesign #conversiondesign #uxdesign",
   "altText": "A landing page hero for an invoicing app concept with letters A to G marking seven details, explained in a legend below.",
   "dueAt": "2027-01-14T17:00:00+05:00"
  },
@@ -827,7 +827,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/ig/ig48-01.jpg"
   ],
-  "caption": "310 products. Infinite scroll or load more?\n\nB for a store. With infinite scroll you never reach the footer, and you lose your place when you go back. Infinite scroll is for feeds.\n\n#uxdesign #ecommerce #uidesign #webdesign #productdesign",
+  "caption": "310 products in a store. infinite scroll or load more?\n\nB for me, load more. with infinite scroll you never reach the footer and you lose your spot when you go back 😅 keep infinite scroll for feeds.\n\n#uxdesign #ecommerce #uidesign #webdesign #productdesign",
   "altText": "Two product grids. A ends with a Loading more spinner. B ends with Showing 24 of 310 and a Load more button."
  },
  {
@@ -841,7 +841,7 @@
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b21-05.jpg",
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b21-06.jpg"
   ],
-  "caption": "Login screen redesign for a mobile app, a concept in three UX decisions.\n\nThe old screen had two equal buttons, no way to see the password, a tiny forgot link and a vague error. I gave it one primary action with sign up as a text link, added a show toggle and set autoComplete to current password so password managers fill it, and wrote an error that says what to do next while staying vague about which field was wrong, for security.\n\nWhat annoys you most on login screens?\n\n#loginscreen #mobileappdesign #uxdesign #uidesign #productdesign",
+  "caption": "Mobile app login screen redesign, a concept in three UX decisions.\n\nthe old one had two equal buttons, a tiny forgot link and a vague error. now it's one primary action, sign up as a link, a show toggle, autoComplete for password managers and an error that says what to do.\n\nwhat bugs you most?\n\n#loginscreen #mobileappdesign #uxdesign #uidesign #productdesign",
   "altText": "Concept redesign of a mobile login screen, from two equal buttons and a vague error to one clear action, a show password toggle and a helpful error.",
   "dueAt": "2027-01-15T13:00:00+05:00"
  },
@@ -852,7 +852,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/c01-01.jpg"
   ],
-  "caption": "Product card design for online stores: eight details shoppers scan before they click.\n\nKeep it to one badge, like New or Sale. Let people save to a wishlist and see more photos on hover without leaving the grid. Show colors on the card, then the name with the variant under it. Put stars next to the review count, the sale price beside the old one, and an add to cart button that works right there.\n\nWhich one does your store skip?\n\n#ecommercedesign #productcard #uidesign #webdesign #uxdesign",
+  "caption": "Product card design for online stores, 8 things shoppers scan before they click 👀\n\none badge max, wishlist and extra photos on hover, colors on the card, variant under the name, stars by the review count, sale price next to the old one, and add to cart right there.\n\nwhich one do you skip?\n\n#ecommercedesign #productcard #uidesign #webdesign #uxdesign",
   "altText": "Two product cards for a water bottle in an online store, with letters A to H marking eight details explained in a legend below."
  },
  {
@@ -862,7 +862,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/ig/ig49-01.jpg"
   ],
-  "caption": "Social media sizes so nothing gets cropped.\n\nInstagram post 1080 by 1350. Story and reel 1080 by 1920. Link preview 1200 by 630. YouTube thumbnail 1280 by 720. X image 1600 by 900.\n\nKeep the text away from the edges.\n\n#socialmediadesign #instagramtips #graphicdesign #contentcreator #designtips",
+  "caption": "Social media sizes I keep saved so nothing gets cropped:\n\nInstagram post 1080 by 1350\nstory and reel 1080 by 1920\nlink preview 1200 by 630\nYouTube thumbnail 1280 by 720\nX image 1600 by 900\n\nand keep your text away from the edges 🙌\n\n#socialmediadesign #instagramtips #graphicdesign #contentcreator #designtips",
   "altText": "Cheat sheet of social image sizes: Instagram post 1080 by 1350, stories 1080 by 1920, link preview 1200 by 630, YouTube 1280 by 720, X 1600 by 900."
  },
  {
@@ -876,7 +876,7 @@
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b22-05.jpg",
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b22-06.jpg"
   ],
-  "caption": "Figma handoff spec that developers actually read. I stopped writing long handoff docs and started annotating four things right on the frame.\n\nEvery state as a variant, spacing named by token instead of loose pixels, one note per breakpoint saying what changes, and the messy data cases like long names, missing photos and empty results. Dev Mode shows the measurements, the notes explain the decisions.\n\nWhat do your developers ask you for most?\n\n#figma #uidesign #designhandoff #designsystems #frontend",
+  "caption": "Figma handoff specs that developers read. I dropped the long docs and just annotate four things on the frame.\n\nevery state as a variant, spacing by token, one note per breakpoint, and messy data cases like long names or empty results. Dev Mode covers the measurements.\n\nwhat do your devs ask for most?\n\n#figma #uidesign #designhandoff #designsystems #frontend",
   "altText": "Carousel about writing a Figma handoff spec that covers states, spacing tokens, breakpoints and edge cases.",
   "dueAt": "2027-01-16T13:00:00+05:00"
  },
@@ -887,7 +887,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/c02-01.jpg"
   ],
-  "caption": "Website navigation bar design: eight details that help people find their way without thinking.\n\nThe logo goes home, the current page is marked, and a chevron tells people a menu opens. Inside the menu, give each item one short line so nobody has to guess. Keep Log in as a plain link and save the button style for one primary action. On scroll the bar sticks and gets slimmer, and on mobile it folds into a menu icon.\n\nSave this for your next landing page.\n\n#webdesign #navigation #uidesign #uxdesign #landingpage",
+  "caption": "Website navigation bar design, 8 details that help people find their way.\n\nlogo goes home, current page is marked, chevrons for menus, and each menu item gets a short line. Log in stays a plain link so the button goes to one main action. sticky and slimmer on scroll, menu icon on mobile ✌️\n\n#webdesign #navigation #uidesign #uxdesign #landingpage",
   "altText": "A website nav bar with an open product menu, a slim sticky version on scroll and a mobile version, with letters A to H explained in a legend."
  },
  {
@@ -897,7 +897,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/ig/ig51-01.jpg"
   ],
-  "caption": "Most fields are required. How do you mark them?\n\nB. Don't put a red star on every field, just write \"optional\" on the few that are.\n\nThen ask yourself if you need those at all.\n\n#formdesign #uxdesign #uidesign #usability #productdesign",
+  "caption": "Most of your form fields are required. how do you mark them?\n\nI'd pick B. skip the red star on every field and just write \"optional\" on the few that are. then ask yourself if you even need those ones 😌\n\n#formdesign #uxdesign #uidesign #usability #productdesign",
   "altText": "Two forms. A marks three fields with an asterisk and has a legend. B has no asterisks and labels the last field Company (optional)."
  },
  {
@@ -911,7 +911,7 @@
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b24-05.jpg",
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b24-06.jpg"
   ],
-  "caption": "Product page redesign for an online store, a concept in three decisions.\n\nBig photos with thumbnails you can tap do more selling than any paragraph. Every capacity shows as a button, and sold out ones stay visible but crossed out, so nobody opens a dropdown just to find out. Delivery date and returns sit right under Add to cart, because surprise shipping costs at checkout lose sales.\n\nWhich change would you test first?\n\n#ecommercedesign #productpage #uxdesign #uidesign #webdesign",
+  "caption": "Product page redesign, a concept in three decisions.\n\nbig photos with tappable thumbnails say more than any paragraph. every capacity is a button, sold out ones stay visible but crossed out. delivery and returns sit under Add to cart, since surprise shipping at checkout loses sales.\n\nwhich one would you test first? 👇\n\n#ecommercedesign #productpage #uxdesign #uidesign #webdesign",
   "altText": "A concept redesign of an online store product page, from a cluttered layout with dropdowns and two competing buttons to a big gallery, visible capacity buttons and delivery info under one Add to cart button.",
   "dueAt": "2027-01-17T13:00:00+05:00"
  },
@@ -922,7 +922,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/c03-01.jpg"
   ],
-  "caption": "KPI card design for dashboards: eight details that make one number worth trusting.\n\nName the metric in plain words and put the time range on the card itself. One big number, then the change next to what it is compared with. A small trend line shows where it is heading, and a goal bar shows how far is left. Add when it last updated.\n\nAnd color by good or bad, not by up or down. Churn going down is green.\n\nWhat's on your main dashboard card?\n\n#dashboarddesign #uidesign #saasdesign #dataviz #uxdesign",
+  "caption": "KPI card design for dashboards, 8 details that make one number worth trusting 👇\n\nplain metric name, time range on the card, one big number with its change and comparison, a trend line, a goal bar and last updated.\n\ncolor by good or bad, not up or down. churn going down is green.\n\n#dashboarddesign #uidesign #saasdesign #dataviz #uxdesign",
   "altText": "A dashboard KPI card for monthly recurring revenue plus two smaller cards, with letters A to H marking eight details explained in a legend."
  },
  {
@@ -932,7 +932,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/ig/ig52-01.jpg"
   ],
-  "caption": "What goes into a form field.\n\nLabel on top, 14 to 16. Input 40 to 48 high. Use 16px text on mobile or the iPhone zooms in when you tap. Error right under the field, and say how to fix it.\n\n#formdesign #uidesign #uxdesign #designsystem #figma",
+  "caption": "What goes into a form field, the numbers I use:\n\nlabel on top at 14 to 16, input 40 to 48 high, 16px text on mobile or the iPhone zooms in when you tap. error goes right under the field and says how to fix it 💡\n\n#formdesign #uidesign #uxdesign #designsystem #figma",
   "altText": "Cheat sheet of form field anatomy: label, optional hint, a 44 high input with 16px text on mobile, and an error message below."
  },
  {
@@ -946,7 +946,7 @@
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b25-05.jpg",
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b25-06.jpg"
   ],
-  "caption": "Loading, empty and error states in React, designed as one component. I make them variants of the same component in Figma, so they get designed before the build, not patched in after.\n\nIn code I keep one status value instead of separate loading and error flags, so two states can never be true at once. Empty is just success with zero rows, and skeletons copy the final layout so nothing shifts.\n\nWhich state usually gets forgotten in your projects?\n\n#reactjs #figma #uidesign #frontend #designsystems",
+  "caption": "Loading, empty and error states in React, designed as one component.\n\nin Figma they're variants, so they get designed before the build. in code I keep one status value instead of separate flags, so two states can't both be true. empty is just success with zero rows.\n\nwhich one gets forgotten most? 😅\n\n#reactjs #figma #uidesign #frontend #designsystems",
   "altText": "Carousel about designing loading, empty and error states in Figma and modelling them as one status value in React.",
   "dueAt": "2027-01-18T13:00:00+05:00"
  },
@@ -957,7 +957,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/c04-01.jpg"
   ],
-  "caption": "Delete confirmation dialog design: eight details that stop people losing work by accident.\n\nName the exact thing being deleted and say what goes with it. Say plainly that it can't be undone. For big deletes, ask people to type the name. Start keyboard focus on Cancel, put the verb on the red button, and offer a softer option like archive. Esc and the X should both close it.\n\nWhich of these does your app have?\n\n#uxdesign #uidesign #productdesign #saasdesign #interactiondesign",
+  "caption": "Delete confirmation dialog design, 8 details that stop accidental data loss.\n\nname the exact thing and what goes too, say it can't be undone, ask for the name on big deletes, focus Cancel first, verb on the red button, offer archive instead, and let Esc or X close it.\n\nhow many does yours have?\n\n#uxdesign #uidesign #productdesign #saasdesign #interactiondesign",
   "altText": "A delete project dialog over a dimmed app, with letters A to H marking eight details explained in a legend below."
  },
  {
@@ -967,7 +967,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/ig/ig54-01.jpg"
   ],
-  "caption": "12 fields to open a business account. One page or steps?\n\nB, steps. It feels shorter and you can see how much is left. For five or six fields I'd keep it on one page.\n\n#formdesign #uxdesign #uidesign #onboarding #fintech",
+  "caption": "12 fields to open a business account. one page or steps?\n\nB for this one, steps. it feels shorter and you can see how much is left 🙌 for five or six fields I'd keep it all on one page.\n\n#formdesign #uxdesign #uidesign #onboarding #fintech",
   "altText": "Two account forms. A shows nine fields stacked on one long page. B shows step 1 of 3 with a progress bar, three fields and a Continue button."
  },
  {
@@ -981,7 +981,7 @@
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b27-05.jpg",
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b27-06.jpg"
   ],
-  "caption": "Notification center redesign, a concept for a team app in three decisions.\n\nSimilar updates get grouped into one row so mentions and requests rise to the top. People can approve access or reply without leaving the panel. And every notification type gets its own setting, so the badge stops saying 99+ and starts meaning something.\n\nWhat would you add to this panel?\n\n#uxdesign #productdesign #saasdesign #uidesign #notifications",
+  "caption": "Notification center redesign, a concept for a team app in three decisions.\n\nsimilar updates get grouped so mentions and requests float up. you can approve access or reply without leaving the panel. every type gets its own setting, so the badge stops saying 99+ and starts meaning something 👀\n\nwhat would you add?\n\n#uxdesign #productdesign #saasdesign #uidesign #notifications",
   "altText": "A concept redesign of a notification center, from eight identical unread rows with a 99+ badge to grouped updates, inline Approve and Reply buttons and per type settings.",
   "dueAt": "2027-01-19T13:00:00+05:00"
  },
@@ -992,7 +992,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/c05-01.jpg"
   ],
-  "caption": "User profile page design: eight details people check before they reach out.\n\nA cover that fits the work, with the photo sitting over it. A name, then a role in one line. Say if you're open to projects, and show where you are and the local time so clients know when you'll reply. Keep one main action, back it with a few small numbers, and split the rest into tabs.\n\nWhat do you look at first on a profile?\n\n#uxdesign #uidesign #profiledesign #productdesign #webdesign",
+  "caption": "User profile page design, 8 details people check before they reach out.\n\na cover that fits the work, photo over it, name and role in one line, open to projects, location and local time so clients know when you'll reply, one main action, a few numbers, then tabs.\n\nwhat do you check first?\n\n#uxdesign #uidesign #profiledesign #productdesign #webdesign",
   "altText": "A designer profile page with a cover, photo, availability tag, actions, stats and tabs, with letters A to H explained in a legend."
  },
  {
@@ -1002,7 +1002,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/ig/ig55-01.jpg"
   ],
-  "caption": "Table row heights. 36, 48 and 64.\n\n36 when there's a lot of data. 48 for most admin panels. 64 if the row has a photo or two lines.\n\nAlso, put your numbers on the right. Always.\n\n#uidesign #dashboarddesign #tables #saasdesign #uxdesign",
+  "caption": "Table row heights I keep coming back to: 36, 48 and 64.\n\n36 when there's a lot of data, 48 for most admin panels, 64 when a row has a photo or two lines.\n\nand numbers go on the right, always 😌\n\n#uidesign #dashboarddesign #tables #saasdesign #uxdesign",
   "altText": "Cheat sheet of table row heights: 36 compact, 48 default, 64 comfortable, plus a tip to right align numbers with tabular figures."
  },
  {
@@ -1016,7 +1016,7 @@
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b28-05.jpg",
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b28-06.jpg"
   ],
-  "caption": "SVG icon component in React, one component instead of hundreds of exports. I draw every icon on the same 24 grid in Figma with a 2px stroke, and export each once.\n\nIn code the SVG uses stroke=\"currentColor\", so the icon takes the text color around it, and a size prop sets width and height. Decorative icons stay hidden from screen readers, icon only buttons get a label. Tools like SVGR turn the SVG files into components.\n\nHow do you handle icons in your projects?\n\n#reactjs #figma #iconography #uidesign #frontend",
+  "caption": "SVG icon component in React, one component instead of hundreds of exports.\n\nevery icon is drawn on the same 24 grid with a 2px stroke. in code the SVG uses currentColor for the text color, a size prop sets width and height, and SVGR turns files into components 🔥\n\nhow do you handle icons?\n\n#reactjs #figma #iconography #uidesign #frontend",
   "altText": "Carousel about replacing many exported icon files with one React icon component that uses currentColor and a size prop.",
   "dueAt": "2027-01-20T13:00:00+05:00"
  },
@@ -1027,7 +1027,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/c06-01.jpg"
   ],
-  "caption": "Tabs, segmented control or dropdown? I pick based on how many options there are and what they change.\n\nTabs split a page into separate views, like Overview and Settings. A segmented control is for 2 to 5 short options that change how the same content is shown, like Day, Week and Month. A dropdown fits many options in a small space, but it hides them, so skip it when there are only 2 or 3 choices.\n\nSave this one for later.\n\n#uidesign #uxdesign #designsystem #productdesign #uicomponents",
+  "caption": "Tabs, segmented control or dropdown? I pick by how many options and what they change.\n\ntabs split a page into separate views. segmented controls are for 2 to 5 short options like Day, Week, Month. dropdowns fit lots of options but hide them, so skip one for 2 or 3.\n\nsave this for later\n\n#uidesign #uxdesign #designsystem #productdesign #uicomponents",
   "altText": "Three mockups comparing tabs, a segmented control and a dropdown, each with when to use it and when to skip it."
  },
  {
@@ -1037,7 +1037,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/ig/ig57-01.jpg"
   ],
-  "caption": "One field is empty. Do you disable the button or let people click?\n\nB, let them click and show what's missing. A grey button doesn't explain anything. People think your form is broken.\n\n#uxdesign #uidesign #formdesign #buttondesign #accessibility",
+  "caption": "One field is empty. do you disable the button or let people click?\n\nB, let them click and show what's missing 👇 a grey button doesn't explain anything, and people just think your form is broken.\n\n#uxdesign #uidesign #formdesign #buttondesign #accessibility",
   "altText": "Two sign up forms with an empty phone field. A has a greyed out disabled Create account button. B has an active button and an error under Phone saying Enter your phone number."
  },
  {
@@ -1051,7 +1051,7 @@
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b30-05.jpg",
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b30-06.jpg"
   ],
-  "caption": "Analytics report page redesign, a concept in three decisions.\n\nThe page now opens with one plain sentence that says what happened, then the chart that proves it. Each chart matches its question: a line with last month in grey for change over time, sorted bars for where signups came from. The table drops to four columns with a small trend line, because nobody compares nine at once.\n\nWould your team read this one?\n\n#dashboarddesign #dataviz #saasdesign #uxdesign #productdesign",
+  "caption": "Analytics report page redesign, a concept in three decisions.\n\nit opens with one plain sentence on what happened, then the chart behind it. each chart fits its question, a line with last month in grey or sorted bars for signup sources. the table goes down to four columns.\n\nwould your team read this?\n\n#dashboarddesign #dataviz #saasdesign #uxdesign #productdesign",
   "altText": "A concept redesign of an analytics report page, from filters, random chart types and a nine column table to a one sentence summary, a trend line against last month and a short table with trend lines.",
   "dueAt": "2027-01-21T13:00:00+05:00"
  },
@@ -1062,7 +1062,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/c07-01.jpg"
   ],
-  "caption": "Chat screen design: eight details I check in every messaging UI.\n\nShow status in words, add date dividers, and group messages by sender so the avatar shows once per group. Reactions sit on the edge of the bubble, and a reply quotes the message it answers. Show the read state only under the last message, keep the typing indicator small, and put the composer where the thumb already rests.\n\nWhich one does your app skip?\n\n#mobiledesign #uxdesign #uidesign #appdesign #chatui",
+  "caption": "Chat screen design, 8 details I check in every messaging UI 👀\n\nstatus in words, date dividers, messages grouped by sender so the avatar shows once, reactions on the bubble edge, replies that quote the message, read state only on the last one, a small typing indicator and the composer where your thumb already sits.\n\n#mobiledesign #uxdesign #uidesign #appdesign #chatui",
   "altText": "A mobile chat screen with letters A to H marking eight details, listed beside the phone."
  },
  {
@@ -1072,7 +1072,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/ig/ig58-01.jpg"
   ],
-  "caption": "4, 8, 12, 16, 24, 32, 48, 64.\n\nSmall ones inside a component, middle ones between related things, big ones between sections. Things that belong together sit closer. That's most of layout.\n\n#uidesign #spacing #designsystem #layoutdesign #figma",
+  "caption": "My spacing scale: 4, 8, 12, 16, 24, 32, 48, 64.\n\nsmall ones inside a component, middle ones between related things, big ones between sections. stuff that belongs together sits closer, and honestly that's most of layout 🤝\n\n#uidesign #spacing #designsystem #layoutdesign #figma",
   "altText": "Cheat sheet of a spacing scale: 4 and 8 inside components, 12 and 16 between related items, 24 and 32 between groups, 48 and 64 between sections."
  },
  {
@@ -1086,7 +1086,7 @@
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b31-05.jpg",
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b31-06.jpg"
   ],
-  "caption": "Motion tokens in Figma and CSS, so animation stops being a guess on every screen. I keep a few named durations, picked by how big the thing is, and an easing for things arriving, leaving and moving.\n\nIn Figma they live as variables in a Motion collection, numbers for time and strings for the curves. In CSS they become custom properties, and the reduced motion media query turns them down in one place.\n\nDo you name your motion values yet?\n\n#motiondesign #figma #css #uidesign #designsystems",
+  "caption": "motion tokens in Figma and CSS, so animation stops being a guess 👀\n\nA few named durations picked by size, plus easings for arriving, leaving and moving. Variables in a Motion collection in Figma, custom properties in CSS, and reduced motion turns them down in one spot.\n\ndo you name your motion values yet?\n\n#motiondesign #figma #css #uidesign #designsystems",
   "altText": "Carousel about turning animation durations and easing curves into named tokens in Figma variables and CSS custom properties.",
   "dueAt": "2027-01-22T13:00:00+05:00"
  },
@@ -1097,7 +1097,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/c08-01.jpg"
   ],
-  "caption": "Calendar event card design: eight details that stop double bookings.\n\nLead with the title, then the start and end time written out. Colour each event by its calendar, and add the guest's local time when people sit in other time zones. Flag overlaps right on the card, give the call link one big button, show who said yes, and let people answer with one tap.\n\nWhat's missing from your calendar app?\n\n#uxdesign #uidesign #productdesign #saasdesign #calendar",
+  "caption": "Calendar event card design, eight details that stop double bookings 📅\n\nTitle first, then start and end time written out. Colour by calendar, guest's local time across zones, overlaps flagged on the card. A big call link button, who said yes, and one tap to answer.\n\nwhat's missing from your calendar app?\n\n#uxdesign #uidesign #productdesign #saasdesign #calendar",
   "altText": "A day calendar next to an open event card, with letters A to H marking eight details explained in a legend below."
  },
  {
@@ -1107,7 +1107,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/ig/ig60-01.jpg"
   ],
-  "caption": "This form has a Save button. Toggles or checkboxes?\n\nB, checkboxes. A toggle feels like a light switch, so people flip it and leave. They never press Save.\n\n#uxdesign #uidesign #formdesign #settings #productdesign",
+  "caption": "This form has a Save button, so toggles or checkboxes? 🤔\n\nI'd go B, checkboxes. A toggle feels like a light switch, so people flip it and leave without ever hitting Save.\n\n#uxdesign #uidesign #formdesign #settings #productdesign",
   "altText": "Two settings forms with a Save button. A uses toggles for three email preferences. B uses checkboxes for the same options."
  },
  {
@@ -1121,7 +1121,7 @@
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b33-05.jpg",
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b33-06.jpg"
   ],
-  "caption": "Booking flow redesign for picking a date and time, a concept in three decisions.\n\nA week strip with small dots shows which days are open, so nobody types a date and hopes. Every time slot stays on screen and taken ones are crossed out, which means no error after you hit submit. The chosen day, time and time zone stay pinned above Continue until you confirm.\n\nWould you book with this?\n\n#uxdesign #mobileappdesign #bookingapp #uidesign #productdesign",
+  "caption": "booking flow redesign for picking a date and time, three decisions\n\nA week strip with dots shows which days are open, so nobody types a date and hopes. Taken slots stay visible but crossed out, so no error after submit. Day, time and time zone stay pinned above Continue 🙌\n\nwould you book with this?\n\n#uxdesign #mobileappdesign #bookingapp #uidesign #productdesign",
   "altText": "A concept redesign of a mobile booking flow, from a typed date field and a plain time dropdown to a week strip with availability dots, a grid of time slots with taken ones crossed out and a sticky summary above Continue.",
   "dueAt": "2027-01-23T13:00:00+05:00"
  },
@@ -1132,7 +1132,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/c09-01.jpg"
   ],
-  "caption": "Cookie banner design: how I build one people don't hate.\n\nSay plainly why you use cookies, and make Reject all as easy to press as Accept all. Essential cookies stay on, everything else stays off until people choose, with no pre ticked boxes. Let them save just some, keep the policy one tap away, and never block the page behind it. A Cookie settings link in the footer lets them change their mind later.\n\nSave this for your next launch.\n\n#uxdesign #webdesign #privacy #uidesign #gdpr",
+  "caption": "Cookie banner design people don't hate 🍪\n\nSay plainly why you use cookies and make Reject all as easy as Accept all. Only essentials on by default, no pre ticked boxes, save just some, never block the page. A footer link lets them change their mind later.\n\nsave this for your next launch\n\n#uxdesign #webdesign #privacy #uidesign #gdpr",
   "altText": "A website with a cookie banner over the corner of the page, with letters A to H marking eight details explained in a legend below."
  },
  {
@@ -1142,7 +1142,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/ig/ig61-01.jpg"
   ],
-  "caption": "Which ratio goes where.\n\n1:1 for avatars and products. 4:5 for Instagram. 3:2 for blog cards. 16:9 for video. 9:16 for stories.\n\nSet the ratio in your code too, so the page doesn't jump while images load.\n\n#uidesign #webdesign #imagery #responsivedesign #css",
+  "caption": "Which aspect ratio goes where, a little cheat sheet\n\n1:1 for avatars and products, 4:5 for Instagram, 3:2 for blog cards, 16:9 for video, 9:16 for stories.\n\nSet the ratio in your code too so the page doesn't jump while images load.\n\n#uidesign #webdesign #imagery #responsivedesign #css",
   "altText": "Cheat sheet of aspect ratios: 1:1, 4:5, 3:2, 16:9 and 9:16, with where each one is used."
  },
  {
@@ -1156,7 +1156,7 @@
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b34-05.jpg",
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b34-06.jpg"
   ],
-  "caption": "Form validation UX, designed in Figma and coded in React. I check a field when the user leaves it, not on every keystroke, then clear the error as soon as it is fixed.\n\nThe message sits right under the field with an icon and words, never color alone. In code aria invalid marks the field and aria describedby links the message, so screen readers hear it. On submit, move focus to the first field that needs a fix.\n\nWhen do you show errors in your forms?\n\n#uxdesign #formdesign #accessibility #reactjs #figma",
+  "caption": "Form validation UX, designed in Figma and coded in React 🛠️\n\nCheck a field when you leave it, not every keystroke, and clear the error once fixed. Message under the field with an icon and words, never just color. aria invalid plus aria describedby for screen readers, and submit jumps focus to the first fix.\n\n#uxdesign #formdesign #accessibility #reactjs #figma",
   "altText": "Carousel about when to validate form fields, where to place error text and how to wire it with aria attributes in React.",
   "dueAt": "2027-01-24T13:00:00+05:00"
  },
@@ -1167,7 +1167,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/c10-01.jpg"
   ],
-  "caption": "Website footer design: eight details that keep the last screen working.\n\nStart it with one last call to action for people who scrolled all the way down. Say what you do in one line, show a contact email, and group links under short headings. If there's a newsletter, promise how often it comes. Keep social links small, legal links together in the bottom row, and add a language picker if you serve more than one market.\n\nWhat's in your footer right now?\n\n#webdesign #uidesign #uxdesign #websitedesign #figma",
+  "caption": "website footer design, eight things that keep the last screen working\n\nOne last call to action for people who scrolled all the way. A one line pitch, a contact email, links under short headings. Say how often the newsletter lands. Small socials, legal links at the bottom, a language picker for other markets.\n\n#webdesign #uidesign #uxdesign #websitedesign #figma",
   "altText": "A website footer with letters A to H marking eight details explained in a legend below."
  },
  {
@@ -1177,7 +1177,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/ig/ig63-01.jpg"
   ],
-  "caption": "Same text, two alignments. A or B?\n\nB. Your eye goes back to the same spot for every line. Centered is fine for a headline, but not for a paragraph.\n\n#typography #uidesign #webdesign #readability #uxdesign",
+  "caption": "Same text, two alignments. A or B? 👀\n\nI'd pick B every time. Your eye goes back to the same spot on every line. Centered is fine for a headline, just not for a paragraph.\n\n#typography #uidesign #webdesign #readability #uxdesign",
   "altText": "Two cards with the same paragraph about a design process. A is center aligned. B is left aligned."
  },
  {
@@ -1191,7 +1191,7 @@
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b36-05.jpg",
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b36-06.jpg"
   ],
-  "caption": "Team members page redesign for a SaaS admin, a concept in three decisions.\n\nRoles get a one line description right in the picker, so nobody guesses what Editor can do. Remove moves into a menu, sits last in red and asks to confirm, instead of a trash icon on every row. Pending invites get their own tab with the expiry date and a Resend button.\n\nWhat would you add here?\n\n#saasdesign #uxdesign #productdesign #uidesign #webappdesign",
+  "caption": "Team members page redesign for a SaaS admin, three decisions\n\nRoles get a one line description in the picker, so nobody guesses what Editor can do. Remove sits last in a menu, red, with a confirm. Pending invites get their own tab with expiry and Resend.\n\nwhat would you add?\n\n#saasdesign #uxdesign #productdesign #uidesign #webappdesign",
   "altText": "A concept redesign of a team members page, from a table with role dropdowns and delete icons on every row to a cleaner list with role chips, a role picker that explains each role, a confirm before removing someone and a separate tab for pending invites.",
   "dueAt": "2027-01-25T13:00:00+05:00"
  },
@@ -1202,7 +1202,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/c11-01.jpg"
   ],
-  "caption": "Testimonial section design: eight details that make proof believable.\n\nLead with the outcome the client got, not a vague compliment. Give the full name, role and company, with a photo of the person. Say what you made for them, link to the full case study, and add a short video for the doubters. Keep each quote to one idea, and back it all up with a row of client logos.\n\nWhich of these is your site missing?\n\n#webdesign #uxdesign #uidesign #landingpage #socialproof",
+  "caption": "testimonial section design, eight details that make proof believable\n\nLead with the outcome, not a vague compliment. Full name, role, company and a photo. Say what you made, link the case study, add a short video for doubters. One idea per quote, backed by a row of client logos.\n\nwhat's your site missing?\n\n#webdesign #uxdesign #uidesign #landingpage #socialproof",
   "altText": "A testimonial section with a featured quote, a video, a short quote and a logo row, with letters A to H marking eight details explained in a legend below."
  },
  {
@@ -1212,7 +1212,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/ig/ig64-01.jpg"
   ],
-  "caption": "Font weights and what they're for.\n\n400 for body text. 500 for labels. 600 for headings and buttons. 700 for big headlines and big numbers.\n\nYou don't need more than four.\n\n#typography #uidesign #fonts #designsystem #figma",
+  "caption": "font weights and what each one is for ✍️\n\n400 for body text, 500 for labels, 600 for headings and buttons, 700 for big headlines and big numbers.\n\nHonestly you don't need more than four.\n\n#typography #uidesign #fonts #designsystem #figma",
   "altText": "Cheat sheet of font weights: Regular 400 for body, Medium 500 for UI labels, Semibold 600 for headings and buttons, Bold 700 for headlines and key numbers."
  },
  {
@@ -1226,7 +1226,7 @@
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b37-05.jpg",
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b37-06.jpg"
   ],
-  "caption": "Accessibility annotations in Figma that become aria in React. I add three notes on the frame before handoff: a label for every control without text, the role of any custom part, and the focus order.\n\nNative HTML first, so a button stays a button and a modal can be a dialog element. Roles are for custom pieces like a switch. When the UI changes, focus has to move with it, and showModal does most of it.\n\nDo you add a11y notes to your handoffs?\n\n#accessibility #a11y #figma #reactjs #uxdesign",
+  "caption": "Accessibility annotations in Figma that turn into aria in React 💡\n\nBefore handoff I note labels for controls without text, roles for custom parts, and focus order. Native HTML first, so a modal can be a dialog. Roles only for custom stuff like a switch, and showModal handles most focus.\n\ndo you add a11y notes?\n\n#accessibility #a11y #figma #reactjs #uxdesign",
   "altText": "Carousel about adding accessibility notes in Figma for labels, roles and focus order, and how they map to aria and native HTML in React.",
   "dueAt": "2027-01-26T13:00:00+05:00"
  },
@@ -1237,7 +1237,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/c12-01.jpg"
   ],
-  "caption": "Progress stepper design: eight details that keep long forms moving.\n\nDone steps get a check, the current step stands out, and every step has a short label. Mark optional steps so people know they can skip them. Going back should never wipe answers, and a small saved note calms people down. Name the next step on the button, and on mobile collapse the stepper into a step count and a slim bar.\n\nHow many steps is your longest form?\n\n#uxdesign #formdesign #uidesign #productdesign #webdesign",
+  "caption": "progress stepper design, eight details that keep long forms moving 👇\n\nChecks on done steps, a clear current step, short labels, optional ones marked. Going back never wipes answers and a small saved note calms people. Name the next step on the button, and on mobile shrink it to a step count and slim bar.\n\n#uxdesign #formdesign #uidesign #productdesign #webdesign",
   "altText": "A four step form stepper with a billing form and a mobile version, with letters A to H marking eight details explained in a legend below."
  },
  {
@@ -1247,7 +1247,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/ig/ig66-01.jpg"
   ],
-  "caption": "Which rating do you trust more?\n\nB for me. Four stars from 3 reviews and four stars from 3,000 are not the same thing. Show the number and the count.\n\n#ecommerce #uxdesign #uidesign #productdesign #shopify",
+  "caption": "Which star rating do you trust more? 😅\n\nB for me. Four stars from 3 reviews isn't the same as four stars from 3,000, so show the number and the count.\n\n#ecommerce #uxdesign #uidesign #productdesign #shopify",
   "altText": "Two product cards for a $64 desk lamp. A shows only four star icons. B shows a star, 4.6 and 2,140 reviews."
  },
  {
@@ -1261,7 +1261,7 @@
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b39-05.jpg",
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/b39-06.jpg"
   ],
-  "caption": "File upload flow redesign for a web app, a concept in three decisions.\n\nThe whole area becomes a drop target, and the file types and size limit sit inside it instead of in fine print. Each file gets its own progress bar, size and cancel button, so one slow file never hides behind a spinner. When a file fails, the row says exactly why and offers the fix right there.\n\nHow does your app handle failed uploads?\n\n#uxdesign #uidesign #webappdesign #productdesign #saasdesign",
+  "caption": "File upload flow redesign for a web app, three decisions\n\nThe whole area is a drop target, with file types and size limit shown inside it. Each file gets its own progress bar and cancel, so one slow file never hides behind a spinner. Failed rows say why and offer the fix right there.\n\n#uxdesign #uidesign #webappdesign #productdesign #saasdesign",
   "altText": "A concept redesign of a file upload modal, from a tiny file button, fine print rules, a spinner and a vague error to a large drop area with limits shown, progress bars per file and a clear error with a fix.",
   "dueAt": "2027-01-27T13:00:00+05:00"
  },
@@ -1272,7 +1272,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/c13-01.jpg"
   ],
-  "caption": "Feature section design: six details I check on every landing page before it goes live.\n\nThe heading says what people get, not what the feature is called. One short line backs it up. Then show the product doing the thing, and let the active feature row change the visual next to it, so people can scan three rows and see each one working. Keep one secondary link for anyone who wants more.\n\nWhich of these is your landing page missing?\n\n#landingpage #webdesign #uidesign #uxdesign #figma",
+  "caption": "feature section design, six things I check before a landing page goes live ✅\n\nThe heading says what people get, not the feature's name, with one short line under it. Show the product doing the thing and let the active row swap the visual. Keep one secondary link for the curious.\n\nwhat's yours missing?\n\n#landingpage #webdesign #uidesign #uxdesign #figma",
   "altText": "A landing page feature section with letters A to F marking six design details explained in a legend below."
  },
  {
@@ -1282,7 +1282,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/ig/ig67-01.jpg"
   ],
-  "caption": "If your nested corners look off, this is why.\n\nOuter radius is the inner radius plus the padding. So 12 inside with 8 of padding means 20 outside.\n\n#uidesign #designtips #figma #designsystem #uitips",
+  "caption": "if your nested corners look off, this is why 👀\n\nOuter radius is the inner radius plus the padding. So 12 inside with 8 of padding means 20 outside.\n\n#uidesign #designtips #figma #designsystem #uitips",
   "altText": "Cheat sheet of the nested radius rule with four examples: inner 8 plus padding 8 equals 16, inner 12 plus 8 equals 20, inner 12 plus 12 equals 24, inner 16 plus 16 equals 32."
  },
  {
@@ -1297,7 +1297,7 @@
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/c18-05.jpg",
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/c18-06.jpg"
   ],
-  "caption": "Figma components to React components, how one component set becomes one folder.\n\nI name variant properties in Figma the way I want them in code. Variant becomes a string union prop, Boolean becomes a boolean, Text becomes a string and Instance swap becomes a ReactNode. The default variant in Figma is the default value in the function.\n\nEach component gets its own folder with the component, its styles, its stories and an index file.\n\nSave this for your next build. How do you structure yours?\n\n#figma #reactjs #designsystem #designtocode #uidesign",
+  "caption": "Figma components to React components, one component set becomes one folder\n\nI name variant properties like I want them in code. Variant is a string union, Boolean a boolean, Text a string, Instance swap a ReactNode. Figma's default is the function default, and each folder holds the component, styles, stories and an index.\n\n#figma #reactjs #designsystem #designtocode #uidesign",
   "altText": "A six slide carousel showing how a Figma button component set with variants and properties maps to a React component folder."
  },
  {
@@ -1307,7 +1307,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/c14-01.jpg"
   ],
-  "caption": "Mobile tab bar design: seven details for the part of the app people touch most.\n\nKeep it to five tabs or fewer, and give every tab an icon and a label. Make the active tab obvious with more than color. Badges are for counts, not for decoration. Each tab needs at least a 44pt touch target, and the bar should sit clear of the home indicator. Let content blur underneath so people know there is more to scroll.\n\nSave this for your next app.\n\n#mobileappdesign #appdesign #uidesign #uxdesign #iosdesign",
+  "caption": "Mobile tab bar design, seven details for the part people touch most 📱\n\nFive tabs max, each with an icon and label, and an active state that's more than color. Badges are for counts only. 44pt touch targets, clear of the home indicator, with content blurring underneath to hint there's more.\n\nsave this for later\n\n#mobileappdesign #appdesign #uidesign #uxdesign #iosdesign",
   "altText": "A phone screen with a floating glass tab bar, letters A to G marking seven tab bar details explained in a legend below."
  },
  {
@@ -1317,7 +1317,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/ig/ig69-01.jpg"
   ],
-  "caption": "What should be clickable on a blog card?\n\nB, the whole card. Everyone taps the image or the title first. If only \"Read more\" works, it feels broken.\n\n#uxdesign #uidesign #webdesign #mobiledesign #usability",
+  "caption": "What should be clickable on a blog card?\n\nB, the whole thing. Everyone taps the image or the title first, and if only \"Read more\" works it just feels broken.\n\n#uxdesign #uidesign #webdesign #mobiledesign #usability",
   "altText": "Two blog cards. In A only a small Read more link is clickable. In B a dashed outline shows the whole card is clickable."
  },
  {
@@ -1332,7 +1332,7 @@
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/c19-05.jpg",
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/c19-06.jpg"
   ],
-  "caption": "Settings page redesign, a concept in three UX decisions.\n\nThe old page stacked profile, notifications, security, billing and integrations on one long scroll, with unlabeled toggles and Delete sitting right next to Save. I split it into sections with a side nav, made toggles save the moment you flip them with a small Saved note, and moved delete into its own danger zone with a typed confirm.\n\nAutosave or a Save button, which do you trust?\n\n#uxdesign #uidesign #saasdesign #productdesign #webdesign",
+  "caption": "Settings page redesign, a concept in three UX decisions\n\nThe old page was one long scroll with unlabeled toggles and Delete next to Save 😬 Now it has sections with a side nav, toggles that save when flipped, and delete in a danger zone with a typed confirm.\n\nautosave or a Save button?\n\n#uxdesign #uidesign #saasdesign #productdesign #webdesign",
   "altText": "Concept redesign of a web app settings page, from one long cluttered scroll to sectioned settings with autosave and a separate danger zone."
  },
  {
@@ -1342,7 +1342,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/c15-01.jpg"
   ],
-  "caption": "Filter panel design for online stores: eight details that help shoppers get to the product.\n\nShow applied filters as chips people can remove one by one, plus a clear all. Update the result count as filters change. Put the groups people use most at the top and collapse the long ones. Show how many items sit behind each option, and dim the ones with zero. For price, pair a slider with inputs, and use swatches for color.\n\nWhich one does your store skip?\n\n#ecommercedesign #uxdesign #uidesign #webdesign #productdesign",
+  "caption": "Filter panel design for online stores, eight details that get shoppers to the product 🛍️\n\nApplied filters as removable chips plus clear all. A live result count. Most used groups on top, long ones collapsed. Counts on each option, zeros dimmed. Price slider with inputs, swatches for color.\n\nwhich one does your store skip?\n\n#ecommercedesign #uxdesign #uidesign #webdesign #productdesign",
   "altText": "A store filter panel next to a product grid, with letters A to H marking eight filter details explained in a legend below."
  },
  {
@@ -1352,7 +1352,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/ig/ig70-01.jpg"
   ],
-  "caption": "Letter spacing is simpler than it looks.\n\nBig headlines, pull them in by 2 or 3 percent. Body text, leave it alone. Small uppercase labels, open them up by 4 to 8 percent.\n\n#typography #uidesign #fonts #designtips #figma",
+  "caption": "letter spacing is simpler than it looks 🔤\n\nBig headlines, pull them in by 2 or 3 percent. Body text, just leave it alone. Small uppercase labels, open them up by 4 to 8 percent.\n\n#typography #uidesign #fonts #designtips #figma",
   "altText": "Cheat sheet of letter spacing: minus 2 to 3 percent for display text, minus 1 percent for headings, 0 for body text, plus 4 to 8 percent for small uppercase labels."
  },
  {
@@ -1367,7 +1367,7 @@
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/c20-05.jpg",
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/c20-06.jpg"
   ],
-  "caption": "Figma prototype interactions to CSS transitions, the motion handoff in one carousel.\n\nWhile hovering maps to :hover and While pressing maps to :active, both revert when the pointer leaves. Smart animate tweens matching layers, and in code I keep that to transform and opacity because they skip layout and stay smooth. Copy the easing and duration straight from the interaction panel.\n\nWrap it in a prefers reduced motion query for people who turn motion off.\n\nSave this for your next handoff.\n\n#figma #prototyping #css #microinteractions #designtocode",
+  "caption": "Figma prototype interactions to CSS transitions, the motion handoff 🙌\n\nWhile hovering is :hover and While pressing is :active. Smart animate tweens matching layers, and in code I stick to transform and opacity since they skip layout. Copy easing and duration straight from the panel, then wrap it in a prefers reduced motion query.\n\n#figma #prototyping #css #microinteractions #designtocode",
   "altText": "A six slide carousel showing how Figma prototype interactions map to CSS hover, active and transition code with durations."
  },
  {
@@ -1377,7 +1377,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/c16-01.jpg"
   ],
-  "caption": "Order tracking screen design: seven details that save a support ticket.\n\nGive a delivery window, not just a date. Show each step with the time it happened. Bring in the live map once the courier is close, and make the courier one tap away. Updates should reach people outside the app too, like a lock screen card. And if the order is running late, say it early with the new window.\n\nSave this if you design for delivery or ecommerce.\n\n#appdesign #uxdesign #uidesign #mobileappdesign #ecommercedesign",
+  "caption": "Order tracking screen design, seven details that save a support ticket 📦\n\nA delivery window, not just a date. Each step with its time. Live map once the courier is close, courier one tap away, updates on the lock screen too. If it's running late, say so early with the new window.\n\n#appdesign #uxdesign #uidesign #mobileappdesign #ecommercedesign",
   "altText": "An order tracking screen and a lock screen with delivery updates, letters A to G marking seven details explained in a legend below."
  },
  {
@@ -1387,7 +1387,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/ig/ig72-01.jpg"
   ],
-  "caption": "Pick your country. A or B?\n\nB. There are 195 of them and yours is always somewhere in the middle. Let people type three letters.\n\nMake \"UK\" and \"Britain\" both work while you're at it.\n\n#formdesign #uxdesign #uidesign #signup #usability",
+  "caption": "pick your country. A or B? 😌\n\nDefinitely B here. There are 195 of them and yours is always somewhere in the middle, so let people type three letters. And make UK and Britain both work while you're at it.\n\n#formdesign #uxdesign #uidesign #signup #usability",
   "altText": "Two country pickers. A is a long dropdown starting at Afghanistan with 195 options to scroll. B is a search field where typing pak shows Pakistan."
  },
  {
@@ -1402,7 +1402,7 @@
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/c21-05.jpg",
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/c21-06.jpg"
   ],
-  "caption": "Restaurant website menu page redesign, a concept in three UX decisions.\n\nThe old page hid the menu inside an 8 MB PDF, so people had to download it and pinch to read tiny text, with no dietary info and booking three taps away. I turned it into a live HTML menu with category tabs, added vegetarian and gluten free filters with clear labels, and kept Book a table in a sticky bar while you scroll.\n\nWhat do you check first on a menu?\n\n#restaurantwebsite #uxdesign #webdesign #mobiledesign #uidesign",
+  "caption": "Restaurant website menu page redesign, three UX decisions\n\nThe old menu was an 8 MB PDF to download and pinch, no dietary info, booking three taps away. Now it's a live HTML menu with category tabs, vegetarian and gluten free filters, and a sticky Book a table bar.\n\nwhat do you check first?\n\n#restaurantwebsite #uxdesign #webdesign #mobiledesign #uidesign",
   "altText": "Concept redesign of a restaurant website menu page on mobile, from a downloadable PDF to a live menu with filters and a sticky booking bar."
  },
  {
@@ -1412,7 +1412,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/adv/c17-01.jpg"
   ],
-  "caption": "Contact form design: seven details that get more people to hit send.\n\nPut labels above the fields, not inside them, and mark the optional ones. Let people pick what they need from chips instead of typing it. When something is wrong, the error should say how to fix it. Tell people when you will reply, write a button that says what it does, and give an email address for anyone who would rather skip the form.\n\nWhich detail does your contact page need?\n\n#webdesign #uxdesign #uidesign #formdesign #landingpage",
+  "caption": "Contact form design, seven details that get more people to hit send ✉️\n\nLabels above fields, not inside, with optional ones marked. Chips instead of typing. Errors that say how to fix it. Say when you'll reply, use a button that says what it does, and give an email for anyone skipping the form.\n\n#webdesign #uxdesign #uidesign #formdesign #landingpage",
   "altText": "A contact section with a form, letters A to G marking seven form details explained in a legend below."
  },
  {
@@ -1422,7 +1422,7 @@
   "images": [
    "https://raw.githubusercontent.com/theniyal/linkedin-posts/main/images/v2/ig/ig73-01.jpg"
   ],
-  "caption": "Name your colors by what they do.\n\nPrimary, surface, border, text, status. If you call it \"lime 400\" and the brand turns blue next year, you have a problem.\n\nDark mode gets easier too.\n\n#designsystem #designtokens #uidesign #colorpalette #figma",
+  "caption": "name your colors by what they do 🎨\n\nPrimary, surface, border, text, status. Call it lime 400 and when the brand turns blue next year, you've got a problem.\n\nDark mode gets way easier too.\n\n#designsystem #designtokens #uidesign #colorpalette #figma",
   "altText": "Cheat sheet of color roles with swatches: Primary for actions, Surface for backgrounds, Border for dividers, Text for primary and secondary text, Status for success, warning and danger."
  }
 ]
